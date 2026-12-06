@@ -1,6 +1,6 @@
 # Bot Production Readiness
 
-Generated: `2026-11-29T15:30:14.738101+00:00`
+Generated: `2026-12-06T15:37:18.502836+00:00`
 Mode: **apply**
 
 ## Summary
