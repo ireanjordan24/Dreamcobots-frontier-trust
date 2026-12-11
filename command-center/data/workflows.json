@@ -94,6 +94,18 @@
     },
     {
       "evidence_refs": [
+        ".github/workflows/autonomous-systems-builder.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "autonomous-systems-builder",
+      "name": "Autonomous Systems Builder",
+      "source_refs": [
+        ".github/workflows/autonomous-systems-builder.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
         ".github/workflows/benchmark-65-orchestrator.yml"
       ],
       "execution_status": "not_checked_by_offline_generator",
@@ -190,6 +202,30 @@
     },
     {
       "evidence_refs": [
+        ".github/workflows/bot-production-readiness.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "bot-production-readiness",
+      "name": "Bot Production Readiness",
+      "source_refs": [
+        ".github/workflows/bot-production-readiness.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/branch-health-daily.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "branch-health-daily",
+      "name": "Daily branch health and conflict team",
+      "source_refs": [
+        ".github/workflows/branch-health-daily.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
         ".github/workflows/buddy-1000-source-learning.yml"
       ],
       "execution_status": "not_checked_by_offline_generator",
@@ -197,6 +233,18 @@
       "name": "Buddy 1000-Source Learning",
       "source_refs": [
         ".github/workflows/buddy-1000-source-learning.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/buddy-24h-sandbox-soak.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "buddy-24h-sandbox-soak",
+      "name": "Buddy 24h Sandbox Soak",
+      "source_refs": [
+        ".github/workflows/buddy-24h-sandbox-soak.yml"
       ],
       "status": "implemented"
     },
@@ -274,6 +322,30 @@
     },
     {
       "evidence_refs": [
+        ".github/workflows/buddy-hub-learning-packages.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "buddy-hub-learning-packages",
+      "name": "Buddy Hub Learning Packages",
+      "source_refs": [
+        ".github/workflows/buddy-hub-learning-packages.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/buddy-learning-proof.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "buddy-learning-proof",
+      "name": "Buddy Learning Proof",
+      "source_refs": [
+        ".github/workflows/buddy-learning-proof.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
         ".github/workflows/buddy-learning-regression.yml"
       ],
       "execution_status": "not_checked_by_offline_generator",
@@ -310,6 +382,18 @@
     },
     {
       "evidence_refs": [
+        ".github/workflows/buddy-repository-intake.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "buddy-repository-intake",
+      "name": "Buddy Specialist Repository Intake",
+      "source_refs": [
+        ".github/workflows/buddy-repository-intake.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
         ".github/workflows/buddy-sandbox-bootcamp.yml"
       ],
       "execution_status": "not_checked_by_offline_generator",
@@ -317,6 +401,30 @@
       "name": "Buddy Sandbox Bootcamp",
       "source_refs": [
         ".github/workflows/buddy-sandbox-bootcamp.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/buddy-task-outcome-verifier.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "buddy-task-outcome-verifier",
+      "name": "Buddy Task Outcome Verifier",
+      "source_refs": [
+        ".github/workflows/buddy-task-outcome-verifier.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/build-updates-now.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "build-updates-now",
+      "name": "Build Updates Now",
+      "source_refs": [
+        ".github/workflows/build-updates-now.yml"
       ],
       "status": "implemented"
     },
@@ -382,6 +490,18 @@
     },
     {
       "evidence_refs": [
+        ".github/workflows/compile-md-bots.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "compile-md-bots",
+      "name": "Compile Markdown Bots",
+      "source_refs": [
+        ".github/workflows/compile-md-bots.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
         ".github/workflows/consolidation-integrity-gate.yml"
       ],
       "execution_status": "not_checked_by_offline_generator",
@@ -422,7 +542,7 @@
       ],
       "execution_status": "not_checked_by_offline_generator",
       "id": "deploy-buddy-pages",
-      "name": "Deploy Buddy Website",
+      "name": "Buddy Website Build Validation",
       "source_refs": [
         ".github/workflows/deploy-buddy-pages.yml"
       ],
@@ -538,6 +658,18 @@
     },
     {
       "evidence_refs": [
+        ".github/workflows/frontier-claim-trust-gate.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "frontier-claim-trust-gate",
+      "name": "Frontier Claim Trust Gate",
+      "source_refs": [
+        ".github/workflows/frontier-claim-trust-gate.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
         ".github/workflows/full-system-certification.yml"
       ],
       "execution_status": "not_checked_by_offline_generator",
@@ -581,6 +713,54 @@
       "name": "DreamCo Greenkeeper Root Cause",
       "source_refs": [
         ".github/workflows/greenkeeper-root-cause.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/grok-owner-systems.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "grok-owner-systems",
+      "name": "Grok Owner Systems",
+      "source_refs": [
+        ".github/workflows/grok-owner-systems.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/grok-team.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "grok-team",
+      "name": "Grok Team Registry",
+      "source_refs": [
+        ".github/workflows/grok-team.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/grok-twins-hf-study.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "grok-twins-hf-study",
+      "name": "Grok Twins and HF Study",
+      "source_refs": [
+        ".github/workflows/grok-twins-hf-study.yml"
+      ],
+      "status": "implemented"
+    },
+    {
+      "evidence_refs": [
+        ".github/workflows/intelligent-issue-cleaner.yml"
+      ],
+      "execution_status": "not_checked_by_offline_generator",
+      "id": "intelligent-issue-cleaner",
+      "name": "Intelligent Issue Cleaner",
+      "source_refs": [
+        ".github/workflows/intelligent-issue-cleaner.yml"
       ],
       "status": "implemented"
     },
@@ -658,13 +838,13 @@
     },
     {
       "evidence_refs": [
-        ".github/workflows/pages.yml"
+        ".github/workflows/original-bot-placement.yml"
       ],
       "execution_status": "not_checked_by_offline_generator",
-      "id": "pages",
-      "name": "Publish DreamCo AI Research Pages",
+      "id": "original-bot-placement",
+      "name": "Original Bot Placement",
       "source_refs": [
-        ".github/workflows/pages.yml"
+        ".github/workflows/original-bot-placement.yml"
       ],
       "status": "implemented"
     },
@@ -874,9 +1054,9 @@
     }
   ],
   "schema": "dreamco.command_center.workflows.v1",
-  "source_sha256": "e16bb86b93fc975cb0e2055167f0507fa005eae2518773be25efe8871f3968e2",
+  "source_sha256": "54116dbe629d80119779c5e57a631904da162e368abd85f35aa1ba2ee58d93ff",
   "summary": {
     "live_runs_checked": 0,
-    "workflow_definitions": 72
+    "workflow_definitions": 87
   }
 }

@@ -6,9 +6,9 @@
 
 DreamCo is a governed AI workbench with 1,051 specialist profiles across 45 divisions. Buddy routes requests, prepares testable task packets, and pauses before external writes, publishing, outreach, account changes, or spending.
 
-## Buddy on GitHub Pages
+## Buddy website source (not published)
 
-Original Buddy chrome plus the desks from the latest Grok chat. Static HTML. No API keys. Hugging Face public cards work. Grok teacher stays on the hosted app.
+Original Buddy chrome plus the desks from the latest Grok chat. These are local source files and preview assets, not a published website. GitHub Pages deployment is disabled until explicitly approved. Static HTML. No API keys. Hugging Face public cards work. Grok teacher stays on the hosted app.
 
 - [Original Buddy chat](website/buddy.html)
 - [This chat → Pages](website/chat-sync.html)

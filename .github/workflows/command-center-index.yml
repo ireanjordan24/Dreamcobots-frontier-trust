@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   deterministic-data:
@@ -25,12 +25,32 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          persist-credentials: false
+          persist-credentials: true
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Verify generator tests
         run: python3 -m unittest tests.test_command_center_data
+      - name: Regenerate command-center data on owner PR
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
+        run: python3 tools/generate_command_center_data.py
+      - name: Commit generated command-center data to owner PR branch
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
+        env:
+          HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git add command-center/data/*.json website/data/command-center/*.json
+          if git diff --cached --quiet -- command-center/data/ website/data/command-center/; then
+            echo "Command-center data is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: regenerate canonical command-center data"
+          git fetch origin "${HEAD_BRANCH}"
+          git rebase FETCH_HEAD
+          git push origin "HEAD:${HEAD_BRANCH}"
+
       - name: Verify generated data is current
         run: python3 tools/generate_command_center_data.py --check
       - name: Verify command-center route and controls

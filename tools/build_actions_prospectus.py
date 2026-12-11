@@ -2,6 +2,7 @@
 """Build the public-safe investor/operator Actions prospectus."""
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
@@ -55,12 +56,24 @@ out = {
     "truth_boundary": "This prospectus explains intent and static evidence. GitHub run results, retained artifacts, benchmarks, and production observations are required to prove operation. Duplicate candidates are never deleted automatically.",
 }
 repository_output = ROOT / "config/generated/actions-prospectus.json"
-repository_output.parent.mkdir(parents=True, exist_ok=True)
-repository_output.write_text(json.dumps(out, indent=2) + "\n")
 public_output = ROOT / "website/data/actions-prospectus.json"
-public_output.parent.mkdir(parents=True, exist_ok=True)
 public_out = {key: value for key, value in out.items() if key != "workflows"}
 public_out["workflow_catalog_url"] = "data/actions-health-report.json"
 public_out["workflow_count"] = len(rows)
-public_output.write_text(json.dumps(public_out, separators=(",", ":")) + "\n")
-print(f"Generated Actions prospectus: {len(rows)} workflows, {len(controls)} controls, {summary.get('possible_duplicate_groups', 0)} possible duplicate groups")
+expected = {
+    repository_output: json.dumps(out, indent=2) + "\n",
+    public_output: json.dumps(public_out, separators=(",", ":")) + "\n",
+}
+parser = argparse.ArgumentParser()
+parser.add_argument("--check", action="store_true", help="Fail if committed Actions prospectus outputs are stale")
+args = parser.parse_args()
+if args.check:
+    stale = [str(path.relative_to(ROOT)) for path, content in expected.items() if not path.exists() or path.read_text(encoding="utf-8") != content]
+    if stale:
+        print("Actions prospectus outputs are stale:", *stale, sep="\n- ")
+        raise SystemExit(1)
+else:
+    for path, content in expected.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8")
+print(f"Actions prospectus {'validated' if args.check else 'generated'}: {len(rows)} workflows, {len(controls)} controls")
