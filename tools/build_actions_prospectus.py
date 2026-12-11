@@ -61,8 +61,8 @@ public_out = {key: value for key, value in out.items() if key != "workflows"}
 public_out["workflow_catalog_url"] = "data/actions-health-report.json"
 public_out["workflow_count"] = len(rows)
 expected = {
-    repository_output: json.dumps(out, indent=2) + "\\n",
-    public_output: json.dumps(public_out, separators=(",", ":")) + "\\n",
+    repository_output: json.dumps(out, indent=2) + "\n",
+    public_output: json.dumps(public_out, separators=(",", ":")) + "\n",
 }
 parser = argparse.ArgumentParser()
 parser.add_argument("--check", action="store_true", help="Fail if committed Actions prospectus outputs are stale")
@@ -70,7 +70,7 @@ args = parser.parse_args()
 if args.check:
     stale = [str(path.relative_to(ROOT)) for path, content in expected.items() if not path.exists() or path.read_text(encoding="utf-8") != content]
     if stale:
-        print("Actions prospectus outputs are stale:", *stale, sep="\\n- ")
+        print("Actions prospectus outputs are stale:", *stale, sep="\n- ")
         raise SystemExit(1)
 else:
     for path, content in expected.items():
