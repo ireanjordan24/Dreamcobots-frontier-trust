@@ -6,7 +6,7 @@ import { buildFleetCatalog } from "../tools/generate_bot_fleet_catalog";
 test("maps every division profile to a verified Buddy route and sandbox blueprint", () => {
   const catalog = buildFleetCatalog();
   assert.equal(catalog.summary.profiles, 1101);
-  assert.equal(catalog.summary.divisions, 45);
+  assert.equal(catalog.summary.divisions, 55);
   assert.equal(catalog.summary.runtime_routed_profiles, 1101);
   assert.equal(catalog.summary.executable_runtime_instances_evidenced, 1101);
   assert.equal(catalog.summary.per_bot_sandbox_blueprints, 1101);
