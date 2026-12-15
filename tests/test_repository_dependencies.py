@@ -24,6 +24,13 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
 
 
 class GeneratedSystemPackageSourceTests(unittest.TestCase):
+    def test_branch_health_workflow_dispatch_contract_is_yaml_compatible(self):
+        workflow = Path(__file__).resolve().parents[1] / ".github" / "workflows" / "branch-health-daily.yml"
+        source = workflow.read_text(encoding="utf-8")
+        self.assertIn('"on":', source)
+        self.assertIn("resolve:", source)
+        self.assertIn("type: boolean", source)
+
     def test_generated_system_package_init_is_valid_python(self):
         from tools.build_dream_systems import system_init_source
 
