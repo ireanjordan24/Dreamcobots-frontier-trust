@@ -177,7 +177,8 @@
       "@esbuild-kit/esm-loader": "npm:tsx@^4.20.4"
     },
     "rollup": "^4.62.2",
-    "picomatch": "4.0.5"
+    "picomatch": "4.0.5",
+    "qs": "6.16.1"
   },
   "optionalDependencies": {
     "bufferutil": "^4.0.8"
