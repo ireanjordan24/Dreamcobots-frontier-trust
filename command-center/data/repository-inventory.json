@@ -18,9 +18,9 @@
     ".example": 3,
     ".html": 96,
     ".js": 90,
-    ".json": 596,
+    ".json": 606,
     ".jsonc": 1,
-    ".md": 1428,
+    ".md": 1429,
     ".mjs": 47,
     ".nix": 1,
     ".png": 7,
@@ -86,7 +86,7 @@
     "package.json": 1,
     "playwright.config.ts": 1,
     "postcss.config.js": 1,
-    "reports": 22,
+    "reports": 23,
     "requirements-buddy-learning.txt": 1,
     "requirements-tools.txt": 1,
     "schemas": 3,
@@ -103,7 +103,7 @@
     "tsconfig.json": 1,
     "vercel.json": 1,
     "vite.config.ts": 1,
-    "website": 328,
+    "website": 338,
     "wrangler.jsonc": 1
   },
   "organization": {
@@ -534,7 +534,7 @@
       {
         "canonical_owner": "repository maintainers",
         "change_rule": "preserve paths and consumers; change the canonical source and regenerate derived artifacts",
-        "file_count": 22,
+        "file_count": 23,
         "kind": "supporting",
         "path": "reports",
         "preservation": "preserve_in_place",
@@ -687,7 +687,7 @@
       {
         "canonical_owner": "public web maintainers",
         "change_rule": "preserve paths and consumers; change the canonical source and regenerate derived artifacts",
-        "file_count": 328,
+        "file_count": 338,
         "kind": "public_ui",
         "path": "website",
         "preservation": "preserve_in_place",
@@ -703,7 +703,7 @@
         "responsibility": "supporting repository area; inspect local documentation and consumers before changing"
       }
     ],
-    "classified_file_count": 3407,
+    "classified_file_count": 3418,
     "coverage": "all_scanned_files",
     "destructive_reorganization_allowed": false
   },
@@ -718,6 +718,6 @@
   "summary": {
     "secret_named_files": 1,
     "top_level_areas": 66,
-    "tracked_and_untracked_files_scanned": 3407
+    "tracked_and_untracked_files_scanned": 3418
   }
 }

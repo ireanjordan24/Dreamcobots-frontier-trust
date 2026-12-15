@@ -7,22 +7,22 @@
       "sha256": "5f3af35189b079ba0f97c5044258fda5f563f9baec91c637f5ec43a206a25b10"
     },
     {
-      "bytes": 686805,
+      "bytes": 705113,
       "name": "bots.json",
       "schema": "dreamco.command_center.bots.v1",
-      "sha256": "57c9241badf873fa5edd823bb7330cbfb253822d905dea4da87bb6ab9a3ed570"
+      "sha256": "fa1320823dc1b332159b87f1b225311a2884d65730ebf301c6a5d6ada4beec4a"
     },
     {
-      "bytes": 2500036,
+      "bytes": 2516353,
       "name": "capabilities.json",
       "schema": "dreamco.command_center.capabilities.v1",
-      "sha256": "4b1c89afb24f8ad434f936455b2907bae98a8cb1cfc211b929c3ee85db86746d"
+      "sha256": "6d43ec9d755e56ebc7af6d5c1009c94a966a389f3d6ada6cec63ab0634ba1422"
     },
     {
-      "bytes": 42220,
+      "bytes": 46260,
       "name": "divisions.json",
       "schema": "dreamco.command_center.divisions.v1",
-      "sha256": "bd76d70bff09909cf4263447cf682614140d9fdbb62bd5f310db7d7a1352771e"
+      "sha256": "d361e8aeddcc74d855d6c75d3bc7a08732b717df8b6a21a773d3d3bdeb541a1a"
     },
     {
       "bytes": 848,
@@ -34,19 +34,19 @@
       "bytes": 30632,
       "name": "repository-inventory.json",
       "schema": "dreamco.command_center.repository_inventory.v2",
-      "sha256": "48a5690b29424dbc0b8dd68ea9ae2cf82bc99b42b2d84b5938af99564269d3ef"
+      "sha256": "b24cd55107903436d8e6bfd9f7cab2f250af233f558e9911ae10c74ba69b745b"
     },
     {
       "bytes": 1139,
       "name": "system-health.json",
       "schema": "dreamco.command_center.system_health.v1",
-      "sha256": "23785544c21b955035f51215552807feb83108a8d65029a0d8298ae52f5c4a08"
+      "sha256": "39297a24d18a88ca03355290b1c7db889f20e167c9d17434b69794a21025784f"
     },
     {
       "bytes": 31760,
       "name": "workflows.json",
       "schema": "dreamco.command_center.workflows.v1",
-      "sha256": "0d05f115d7d439e80be45929578880870df110d01257abb1472b23cb52f65470"
+      "sha256": "3c6a408fde11e9f04b5fea7b388c34bca5fc313781252ba1934ac34a734c0751"
     }
   ],
   "evidence_taxonomy": [
@@ -58,13 +58,13 @@
     "production_verified"
   ],
   "schema": "dreamco.command_center.index.v1",
-  "source_sha256": "68c313a1a9b557eedc0885737d86e481b5182cab930562237e31cb6cf721e191",
+  "source_sha256": "40733bbbbc64bdc54823fd7eaba197b54180891756ce8d5d995f062690cff907",
   "summary": {
     "artifacts": 8,
     "benchmark_programs": 13,
-    "bots": 1051,
-    "capabilities": 6162,
-    "divisions": 45,
+    "bots": 1101,
+    "capabilities": 6211,
+    "divisions": 55,
     "workflows": 87
   }
 }
