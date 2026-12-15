@@ -22,6 +22,7 @@ class BuildDreamSystemsTests(unittest.TestCase):
             )
 
             with (
+                mock.patch.object(build_dream_systems, "ROOT", root),
                 mock.patch.object(build_dream_systems, "APP_BOTS", app_bots),
                 mock.patch.object(build_dream_systems, "SYSTEMS", systems),
                 mock.patch.object(sys, "argv", ["build_dream_systems.py", "--mode", "all"]),
