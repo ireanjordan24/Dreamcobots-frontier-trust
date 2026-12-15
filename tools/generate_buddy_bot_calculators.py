@@ -15,6 +15,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 MASTER = ROOT / "config" / "master_bot_registry.json"
 DIVISION_FORMULAS = ROOT / "shared" / "division-formulas.ts"
+APP_BOTS = ROOT / "App_bots"
 CONFIG_OUT = ROOT / "config" / "generated" / "bot_calculators.json"
 WEB_OUT = ROOT / "website" / "data" / "bot-calculators.json"
 REPORT_OUT = ROOT / "reports" / "BOT_CALCULATORS.md"
@@ -253,12 +254,26 @@ def template_for(bot: dict[str, Any]) -> str:
     return DIVISION_DEFAULTS.get(identity["division"], "research_value")
 
 
+def canonical_divisions() -> set[str]:
+    """Return the 45 canonical divisions; growth portfolios stay separately cataloged."""
+    names = set()
+    for path in APP_BOTS.glob("*.json"):
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        if payload.get("growth") is not True:
+            names.add(str(payload.get("division") or ""))
+    names.discard("")
+    return names
+
+
 def build_registry() -> dict[str, Any]:
     master = json.loads(MASTER.read_text(encoding="utf-8"))
     references = read_division_formula_references()
+    canonical = canonical_divisions()
     division_indexes: Counter[str] = Counter()
     calculators = []
     for bot in master["bots"]:
+        if bot["identity"]["division"] not in canonical:
+            continue
         identity = bot["identity"]
         division = identity["division"]
         index = division_indexes[division]
@@ -330,6 +345,7 @@ def build_registry() -> dict[str, Any]:
             "divisions_covered": len({item["bot"]["division"] for item in calculators}),
             "interactive_local_calculators": sum(item["engine"]["status"] == "local_interactive_ready" for item in calculators),
             "roi_calculators": sum(any(output["key"] == "roi" for output in item["outputs"]) for item in calculators),
+            "supplemental_profiles_excluded": len(master["bots"]) - len(calculators),
             "calculator_templates": len(TEMPLATES),
             "legacy_division_formula_references": sum(len(rows) for rows in references.values()),
         },
