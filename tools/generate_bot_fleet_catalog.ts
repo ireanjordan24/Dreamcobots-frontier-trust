@@ -453,8 +453,28 @@ function runtimeSources() {
   return bySlug;
 }
 
+function sharedRuntimeRouteSources() {
+  const runtimeSource = readFileSync(join(ROOT, "server", "fleet-runtime.ts"), "utf8");
+  const routesSource = readFileSync(join(ROOT, "server", "routes.ts"), "utf8");
+  const requiredContracts = [
+    [runtimeSource, "new BotRuntimeInstance(profile)"],
+    [runtimeSource, "routeCapability("],
+    [routesSource, 'app.post("/api/buddy/route-capability"'],
+    [routesSource, 'app.get("/api/fleet/runtime/:slug/health"'],
+    [routesSource, 'app.post("/api/fleet/runtime/:slug/execute"'],
+  ] as const;
+  const missing = requiredContracts
+    .filter(([source, marker]) => !source.includes(marker))
+    .map(([, marker]) => marker);
+  if (missing.length) {
+    throw new Error(`Shared fleet runtime route contract is incomplete: ${missing.join(", ")}`);
+  }
+  return ["server/fleet-runtime.ts", "server/routes.ts"];
+}
+
 export function buildFleetCatalog() {
   const runtime = runtimeSources();
+  const sharedRouteSources = sharedRuntimeRouteSources();
   const divisionFiles = readdirSync(APP_BOTS_DIR)
     .filter((name) => name.endsWith(".json"))
     .sort()
@@ -471,7 +491,8 @@ export function buildFleetCatalog() {
       const profile = { ...sourceProfile, division: content.division };
       if (seen.has(profile.slug)) throw new Error(`Duplicate catalog slug: ${profile.slug}`);
       seen.add(profile.slug);
-      const runtimeEvidence = runtime.get(profile.slug) || [];
+      const seededRuntimeEvidence = runtime.get(profile.slug) || [];
+      const runtimeEvidence = [...new Set([...seededRuntimeEvidence, ...sharedRouteSources])];
       const apiCandidates = apiCandidatesFor(profile);
       const business = businessBlueprint(profile);
       return {
@@ -518,6 +539,9 @@ export function buildFleetCatalog() {
         readiness: {
           profile_schema: "verified",
           buddy_chat_route: runtimeEvidence.length ? "verified" : "missing",
+          buddy_chat_route_mode: seededRuntimeEvidence.length
+            ? "shared_catalog_runtime_with_seed_record"
+            : "shared_catalog_runtime",
           executable_runtime_instance: "verified",
           standalone_native_runtime: "shared_worker_not_standalone",
           external_integrations: apiCandidates.length ? "configuration_required" : "no_division_api_catalog",
@@ -527,7 +551,7 @@ export function buildFleetCatalog() {
         evidence: {
           catalog_source: `App_bots/${name}`,
           runtime_sources: runtimeEvidence,
-          runtime_seed_duplicates: Math.max(runtimeEvidence.length - 1, 0),
+          runtime_seed_duplicates: Math.max(seededRuntimeEvidence.length - 1, 0),
         },
         sample_test_prompt: `Test every declared capability for ${profile.displayName} in sandbox mode: ${profile.capabilities.join("; ")}. Use synthetic data, record separate evidence for each capability, and stop before any live external action.`,
       };
@@ -550,7 +574,13 @@ export function buildFleetCatalog() {
     schema: "dreamco.bot_fleet_catalog.v2",
     generated_from: {
       profile_sources: "App_bots/*.json",
-      runtime_sources: ["server/seed-bots.ts", "server/seed-codelabs.ts", "server/seed-github-bots.ts"],
+      runtime_sources: [
+        "server/fleet-runtime.ts",
+        "server/routes.ts",
+        "server/seed-bots.ts",
+        "server/seed-codelabs.ts",
+        "server/seed-github-bots.ts",
+      ],
       executable_runtime: "server/fleet-runtime.ts",
       api_candidate_source: "shared/api-registry.ts",
     },
