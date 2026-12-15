@@ -16485,8 +16485,21 @@
   "conflictActions": [],
   "note": "Inventory is not mastery. Auto-merge to main is off.",
   "publicRedactions": {
-    "legacyProviderMentions": 0,
-    "fieldsRedacted": [],
+    "legacyProviderMentions": 3,
+    "fieldsRedacted": [
+      {
+        "path": "$.branches[162].name",
+        "count": 1
+      },
+      {
+        "path": "$.branches[269].name",
+        "count": 1
+      },
+      {
+        "path": "$.branches[367].name",
+        "count": 1
+      }
+    ],
     "policy": "Legacy provider labels in branch/PR metadata are generalized in public reports; Git refs are unchanged."
   }
 }
