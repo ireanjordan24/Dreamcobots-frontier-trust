@@ -228,10 +228,10 @@ def write_generated(spec: dict[str, Any]) -> Path:
     return path
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     specs = []
     for path in sorted(BOTS_DIR.glob("*.md")):
         spec = parse_md(path)
