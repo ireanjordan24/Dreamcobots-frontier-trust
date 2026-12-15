@@ -89,8 +89,7 @@ def main() -> int:
         compile(orchestrator_source, str(dest / "system_orchestrator.py"), "exec")
         (dest / "system_orchestrator.py").write_text(orchestrator_source, encoding="utf-8")
         (dest / "README.md").write_text(README.format(name=name, source=path.relative_to(ROOT)), encoding="utf-8")
-        (dest / "__init__.py").write_text(f"""System package for {name}.\n"""
-, encoding="utf-8")
+        (dest / "__init__.py").write_text(f'"""System package for {name}."""\n', encoding="utf-8")
         built.append(name)
     index = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
