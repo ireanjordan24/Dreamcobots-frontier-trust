@@ -155,7 +155,10 @@ def slugify(name: str) -> str:
 
 def class_name_from_slug(slug: str) -> str:
     parts = [p.title() for p in slug.replace("-", "_").split("_") if p]
-    return ("".join(parts) or "Compiled") + "Bot"
+    name = "".join(parts) or "Compiled"
+    if not (name[0].isalpha() or name[0] == "_"):
+        name = f"Bot{name}"
+    return name + "Bot"
 
 
 def parse_md(path: Path) -> dict[str, Any] | None:
@@ -228,10 +231,10 @@ def write_generated(spec: dict[str, Any]) -> Path:
     return path
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     specs = []
     for path in sorted(BOTS_DIR.glob("*.md")):
         spec = parse_md(path)
