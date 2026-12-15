@@ -110,6 +110,7 @@ jobs:
           PY
           cat failure-evidence/report.md >> "$GITHUB_STEP_SUMMARY"
       - name: Upsert one root-cause issue
+        if: github.event.repository.has_issues == true
         shell: bash
         run: |
           set -euo pipefail
@@ -133,6 +134,7 @@ jobs:
 
   close-resolved:
     if: >-
+      github.event.repository.has_issues == true &&
       github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
