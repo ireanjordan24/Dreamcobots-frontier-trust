@@ -4,11 +4,11 @@ This report separates repository contract evidence from live end-to-end and comp
 
 ## Coverage
 
-- Bot build plans: 1051
-- Unique bot learning paths: 1051
-- Unique competitor benchmark suites: 1051
-- Capability benchmark plans: 8408
-- Repository capability contracts passed: 8408
+- Bot build plans: 1101
+- Unique bot learning paths: 1101
+- Unique competitor benchmark suites: 1101
+- Capability benchmark plans: 8460
+- Repository capability contracts passed: 8460
 - Live competitor benchmarks completed: 0
 - Live end-to-end profiles passed: 0
 - Production-ready profiles evidenced: 0

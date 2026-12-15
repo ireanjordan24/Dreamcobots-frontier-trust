@@ -486,7 +486,7 @@ export class FleetRuntimeRegistry {
       if (this.runtimes.has(profile.identity.slug)) throw new Error(`Duplicate runtime slug: ${profile.identity.slug}`);
       this.runtimes.set(profile.identity.slug, new BotRuntimeInstance(profile));
     }
-    if (this.runtimes.size !== 1051) throw new Error(`Expected 1,051 runtime instances, found ${this.runtimes.size}`);
+    if (this.runtimes.size !== 1101) throw new Error(`Expected 1,101 runtime instances, found ${this.runtimes.size}`);
     this.catalogSchema = catalog.schema;
   }
 

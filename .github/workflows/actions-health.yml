@@ -36,9 +36,20 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: true
+      - name: Align owner PR checkout with latest branch head
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
+        env:
+          HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git fetch origin "${HEAD_BRANCH}"
+          git checkout -B "${HEAD_BRANCH}" "origin/${HEAD_BRANCH}"
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
       - name: Static audit of every local workflow
         run: python3 tools/audit_actions_health.py
       - name: Static audit diagnostics
@@ -65,21 +76,29 @@ jobs:
       - name: Generate current Actions prospectus on owner PR
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
         run: python3 tools/build_actions_prospectus.py
-      - name: Commit generated Actions prospectus to owner PR branch
+      - name: Install locked Node dependencies for generated registries
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
+        run: npm ci --ignore-scripts
+      - name: Regenerate canonical fleet and quality artifacts on owner PR
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
+        run: |
+          npx tsx tools/generate_bot_fleet_catalog.ts
+          npx tsx tools/generate_buddy_fleet_quality_program.ts
+      - name: Commit generated Actions health and prospectus evidence to owner PR branch
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
         env:
           HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
-          git add config/generated/actions-prospectus.json website/data/actions-prospectus.json
-          if git diff --cached --quiet -- config/generated/actions-prospectus.json website/data/actions-prospectus.json; then
-            echo "Actions prospectus is already current."
+          git add -f config/generated/actions-prospectus.json website/data/actions-prospectus.json
+          git add -f config/master_bot_registry.json config/generated/bots.catalog.json website/data/bot-fleet-catalog.json website/data/buddy-routing-index.js website/data/bot-fleet reports/BOT_FLEET_PROSPECTUS.md
+          git add -f config/generated/buddy_fleet_quality_program.json website/data/buddy-fleet-quality-program.js reports/BUDDY_FLEET_QUALITY_PROGRAM.md
+          if git diff --cached --quiet; then
+            echo "Actions health and prospectus evidence are already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: regenerate Actions prospectus from current workflow audit"
-          git fetch origin "${HEAD_BRANCH}"
-          git rebase FETCH_HEAD
+          git commit -m "chore: regenerate Actions health and prospectus evidence"
           git push origin "HEAD:${HEAD_BRANCH}"
       - name: Verify Actions prospectus is current
         run: python3 tools/build_actions_prospectus.py --check
@@ -93,7 +112,7 @@ jobs:
         if: always()
         run: |
           python3 -m unittest tests.test_actions_health
-          if [ -f package-lock.json ]; then npm ci --ignore-scripts; fi
+          if [ -f package-lock.json ] && { [ "${{ github.event_name }}" != "pull_request" ] || [ "${{ github.event.pull_request.head.repo.full_name }}" != "${{ github.repository }}" ] || [ "${{ github.event.pull_request.user.login }}" != "ireanjordan24" ]; }; then npm ci --ignore-scripts; fi
           npm run test:actions-page
       - name: Add reports to summary
         if: always()

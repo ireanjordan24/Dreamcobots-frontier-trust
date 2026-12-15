@@ -9,6 +9,15 @@ on:
         default: all
   schedule:
     - cron: "17 */8 * * *"
+  pull_request:
+    paths:
+      - "bots/**"
+      - "App_bots/**"
+      - "original-bots/**"
+      - "systems/**"
+      - "tools/build_dream_systems.py"
+      - "tools/scan_bot_fleet.py"
+      - ".github/workflows/autonomous-systems-builder.yml"
   push:
     branches: [main]
     paths:
@@ -45,6 +54,8 @@ jobs:
         run: python3 tools/scan_bot_fleet.py --out reports/BOT_FLEET_SCAN.json --md reports/BOT_FLEET_SCAN.md
       - name: Build or refresh DreamXXX system packages
         run: python3 tools/build_dream_systems.py --mode "${{ github.event.inputs.mode || 'all' }}"
+      - name: Test generated system orchestrator behavior
+        run: python3 -m unittest tests.test_build_dream_systems -v
       - name: Refresh worklist from scan
         run: python3 tools/scan_bot_fleet.py --worklist reports/AUTONOMOUS_WORKLIST.md
       - name: Summarize
@@ -70,7 +81,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 21
       - name: Commit generated system evidence on this branch
-        if: github.ref != 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref != 'refs/heads/main'
         run: |
           git config user.name "dreamco-actions"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

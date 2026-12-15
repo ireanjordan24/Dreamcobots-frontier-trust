@@ -275,12 +275,15 @@
     {
       "sources": [
         "website/system-map.js",
-        "tools/generate_command_center_data.py"
+        "tools/generate_command_center_data.py",
+        ".github/workflows/command-center-index.yml"
       ],
       "tests": [
         "tests/system-map-organization-page.test.mjs",
-        "tests/test_command_center_data.py"
-      ]
+        "tests/test_command_center_data.py",
+        "tests/command-center-page.test.mjs"
+      ],
+      "reason": "Keep command-center, system-map, and workflow-index evidence in one source-owned mapping."
     },
     {
       "sources": [
@@ -300,17 +303,6 @@
         "tests/test_actions_health.py"
       ],
       "reason": "Keep Actions health evidence and the public-safe prospectus synchronized with the current workflow inventory."
-    },
-    {
-      "sources": [
-        "tools/generate_command_center_data.py",
-        ".github/workflows/command-center-index.yml"
-      ],
-      "tests": [
-        "tests/test_command_center_data.py",
-        "tests/command-center-page.test.mjs"
-      ],
-      "reason": "Regenerate and verify deterministic command-center artifacts on owner PRs without hiding stale main-branch outputs."
     }
   ],
   "evidence_rules": {

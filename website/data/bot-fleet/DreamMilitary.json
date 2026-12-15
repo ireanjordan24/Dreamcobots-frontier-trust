@@ -384,6 +384,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -393,7 +394,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -782,6 +785,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -791,7 +795,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -1179,6 +1185,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -1188,7 +1195,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -1576,6 +1585,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -1585,7 +1595,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -1967,6 +1979,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -1976,7 +1989,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -2371,6 +2386,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -2380,7 +2396,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -2768,6 +2786,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -2777,7 +2796,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -3171,6 +3192,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -3180,7 +3202,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -3562,6 +3586,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -3571,7 +3596,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -3964,6 +3991,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -3973,7 +4001,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -4362,6 +4392,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -4371,7 +4402,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -4753,6 +4786,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -4762,7 +4796,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -5154,6 +5190,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -5163,7 +5200,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -5551,6 +5590,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -5560,7 +5600,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -5942,6 +5984,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -5951,7 +5994,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -6333,6 +6378,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -6342,7 +6388,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -6726,6 +6774,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -6735,7 +6784,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -7123,6 +7174,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -7132,7 +7184,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -7525,6 +7579,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -7534,7 +7589,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },
@@ -7922,6 +7979,7 @@
       "readiness": {
         "profile_schema": "verified",
         "buddy_chat_route": "verified",
+        "buddy_chat_route_mode": "shared_catalog_runtime_with_seed_record",
         "executable_runtime_instance": "verified",
         "standalone_native_runtime": "shared_worker_not_standalone",
         "external_integrations": "no_division_api_catalog",
@@ -7931,7 +7989,9 @@
       "evidence": {
         "catalog_source": "App_bots/DreamMilitary.json",
         "runtime_sources": [
-          "server/seed-bots.ts"
+          "server/seed-bots.ts",
+          "server/fleet-runtime.ts",
+          "server/routes.ts"
         ],
         "runtime_seed_duplicates": 0
       },

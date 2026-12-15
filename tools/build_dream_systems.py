@@ -36,8 +36,8 @@ class SystemOrchestrator:
             "system": self.catalog.get("system_name", HERE.name),
             "bot_count": len(self.list_bots()),
             "mode": "catalog",
-            "task": task or {{}},
-        }}
+            "task": task or {},
+        }
 
 
 if __name__ == "__main__":
@@ -85,7 +85,9 @@ def main() -> int:
             "orchestrator": "system_orchestrator.py",
         }
         (dest / "bots.json").write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
-        (dest / "system_orchestrator.py").write_text(ORCHESTRATOR.format(name=name), encoding="utf-8")
+        orchestrator_source = ORCHESTRATOR.replace("{name}", name)
+        compile(orchestrator_source, str(dest / "system_orchestrator.py"), "exec")
+        (dest / "system_orchestrator.py").write_text(orchestrator_source, encoding="utf-8")
         (dest / "README.md").write_text(README.format(name=name, source=path.relative_to(ROOT)), encoding="utf-8")
         (dest / "__init__.py").write_text(f"""System package for {name}.\n"""
 , encoding="utf-8")

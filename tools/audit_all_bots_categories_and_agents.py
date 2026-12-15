@@ -73,6 +73,12 @@ def main() -> int:
     for filename in expected_agents:
         if filename not in discovered_agent_files:
             missing_expected_agents.append(filename)
+    valid_divisions = set(division_counts)
+    invalid_agent_owners = [
+        { "file": agent["file"], "owner_division": agent["owner_division"] }
+        for agent in specialist_agents
+        if agent["owner_division"] and agent["owner_division"] not in valid_divisions
+    ]
 
     status_counts = placement.get("status_counts", {})
     move_candidates = [r for r in placement.get("bots", []) if r.get("status") == "move_candidate"]
@@ -98,6 +104,8 @@ def main() -> int:
         blockers.append(f"unowned specialist agents: {len(unowned_agents)}")
     if missing_expected_agents:
         blockers.append(f"missing expected specialist agents: {len(missing_expected_agents)}")
+    if invalid_agent_owners:
+        blockers.append(f"specialist agents assigned to unknown divisions: {len(invalid_agent_owners)}")
 
     payload = {
         "schema": "dreamco.bot_accounting_placement_audit.v1",
@@ -119,6 +127,7 @@ def main() -> int:
         "specialist_agents": specialist_agents,
         "unowned_specialist_agents": unowned_agents,
         "missing_expected_specialist_agents": missing_expected_agents,
+        "invalid_specialist_agent_owners": invalid_agent_owners,
         "release_blockers": blockers,
         "accounting_complete": not blockers,
         "truth_boundary": program["truth_rule"],
