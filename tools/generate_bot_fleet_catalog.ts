@@ -560,7 +560,7 @@ export function buildFleetCatalog() {
 
   const missingRuntime = bots.filter((bot) => bot.readiness.buddy_chat_route === "missing");
   if (missingRuntime.length) throw new Error(`${missingRuntime.length} catalog profiles have no Buddy runtime route`);
-  if (bots.length !== 1051) throw new Error(`Expected 1,051 profiles, found ${bots.length}`);
+  if (bots.length !== 1101) throw new Error(`Expected 1,101 profiles, found ${bots.length}`);
 
   const divisions = divisionFiles.map(({ name, content }) => ({
     name: content.division,
