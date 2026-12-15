@@ -7,6 +7,25 @@ import {
   createDailyDivisionBenchmarkPlan,
 } from "../server/division-production-policy";
 import { runDailyDivisionContractBenchmarks } from "../tools/run_daily_division_benchmarks";
+import { canonicalFleetDivisions, buildBuddySuccessProgram } from "../tools/generate_buddy_success_program";
+import { DIVISION_DOMAIN_PROFILES } from "../shared/division-production-contract";
+
+test("supplemental growth portfolios stay outside the canonical division success program", () => {
+  const canonical = Object.keys(DIVISION_DOMAIN_PROFILES).map((name) => ({
+    name,
+    profile_count: 1,
+    api_candidate_count: 0,
+  }));
+  const supplemental = { name: "DreamAffiliate", profile_count: 5, api_candidate_count: 0 };
+  const result = canonicalFleetDivisions({
+    summary: { profiles: 1051, divisions: 55 },
+    divisions: [...canonical, supplemental],
+    bots: [],
+  });
+  assert.equal(result.length, 45);
+  assert.equal(result.some((division) => division.name === "DreamAffiliate"), false);
+  assert.equal(buildBuddySuccessProgram().divisions.length, 45);
+});
 
 test("every division has a professional charter, 100 capabilities, and production evidence gates", () => {
   const registry = buildDivisionProductionRegistry();
