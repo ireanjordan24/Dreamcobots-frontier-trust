@@ -9,6 +9,15 @@ on:
         default: all
   schedule:
     - cron: "17 */8 * * *"
+  pull_request:
+    paths:
+      - "bots/**"
+      - "App_bots/**"
+      - "original-bots/**"
+      - "systems/**"
+      - "tools/build_dream_systems.py"
+      - "tools/scan_bot_fleet.py"
+      - ".github/workflows/autonomous-systems-builder.yml"
   push:
     branches: [main]
     paths:
@@ -72,7 +81,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 21
       - name: Commit generated system evidence on this branch
-        if: github.ref != 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref != 'refs/heads/main'
         run: |
           git config user.name "dreamco-actions"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
