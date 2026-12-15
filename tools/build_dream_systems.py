@@ -61,7 +61,7 @@ def slug_to_system(stem: str) -> str:
 
 
 def system_init_source(name: str) -> str:
-    source = f'"""System package for {name}."""\\n'
+    source = f'"""System package for {name}."""\n'
     compile(source, f"{name}/__init__.py", "exec")
     return source
 
