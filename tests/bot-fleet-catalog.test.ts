@@ -14,6 +14,14 @@ test("maps every division profile to a verified Buddy route and sandbox blueprin
   assert.equal(catalog.summary.per_bot_governed_lead_systems, 1051);
   assert.equal(catalog.summary.declared_capability_slots, 8408);
   assert.ok(catalog.bots.every((bot) => bot.readiness.buddy_chat_route === "verified"));
+  assert.ok(catalog.bots.every((bot) => (
+    bot.readiness.buddy_chat_route_mode === "shared_catalog_runtime" ||
+    bot.readiness.buddy_chat_route_mode === "shared_catalog_runtime_with_seed_record"
+  )));
+  assert.ok(catalog.bots.every((bot) => (
+    bot.evidence.runtime_sources.includes("server/fleet-runtime.ts") &&
+    bot.evidence.runtime_sources.includes("server/routes.ts")
+  )));
   assert.ok(catalog.bots.every((bot) => bot.readiness.executable_runtime_instance === "verified"));
   assert.ok(catalog.bots.every((bot) => bot.sandbox.sandbox_id === `sandbox-${bot.identity.slug}`));
   assert.ok(catalog.bots.every((bot) => bot.capabilities.length === 8));
