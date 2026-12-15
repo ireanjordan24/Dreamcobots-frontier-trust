@@ -264,6 +264,8 @@
         "Static audit of every local workflow",
         "Static audit diagnostics",
         "Generate current Actions prospectus on owner PR",
+        "Install locked Node dependencies for generated registries",
+        "Regenerate canonical fleet and quality artifacts on owner PR",
         "Commit generated Actions health and prospectus evidence to owner PR branch",
         "Verify Actions prospectus is current",
         "Live audit of GitHub Actions state",
@@ -282,6 +284,7 @@
       "actions": [
         "actions/checkout@v7",
         "actions/setup-python@v7",
+        "actions/setup-node@v7",
         "actions/upload-artifact@v6"
       ],
       "npm_scripts": [
@@ -290,12 +293,15 @@
       "referenced_files": [
         "tools/audit_actions_health.py",
         "tools/audit_actions_live.py",
-        "tools/build_actions_prospectus.py"
+        "tools/build_actions_prospectus.py",
+        "tools/generate_bot_fleet_catalog.ts",
+        "tools/generate_buddy_fleet_quality_program.ts"
       ],
       "benchmark_commands": [
         "npm run test:actions-page",
         "tools/audit_actions_health.py",
-        "tools/audit_actions_live.py"
+        "tools/audit_actions_live.py",
+        "tools/generate_buddy_fleet_quality_program.ts"
       ],
       "outputs": [
         "GitHub Actions run log",
