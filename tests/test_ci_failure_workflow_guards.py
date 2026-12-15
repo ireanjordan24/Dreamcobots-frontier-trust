@@ -16,9 +16,25 @@ class CiFailureWorkflowGuardTests(unittest.TestCase):
     def test_failure_watch_keeps_artifact_capture_when_issues_are_disabled(self):
         text = (ROOT / ".github/workflows/actions-failure-watch.yml").read_text(encoding="utf-8")
         self.assertIn("if: github.event.repository.has_issues == true", text)
-        self.assertIn("close-resolved:", text)
         self.assertIn("actions/upload-artifact", text)
         self.assertIn("Upsert one root-cause issue", text)
+
+    def test_failure_watch_captures_zero_job_startup_failures(self):
+        text = (ROOT / ".github/workflows/actions-failure-watch.yml").read_text(encoding="utf-8")
+        self.assertIn("conclusion == 'startup_failure'", text)
+        self.assertIn("workflow-initialization", text)
+        self.assertIn("no-jobs", text)
+        self.assertIn("HEAD_BRANCH:", text)
+
+    def test_successful_unrelated_run_never_auto_closes_an_incident(self):
+        text = (ROOT / ".github/workflows/actions-failure-watch.yml").read_text(encoding="utf-8")
+        self.assertNotIn("close-resolved:", text)
+        self.assertNotIn("gh issue close", text)
+
+    def test_raw_job_logs_are_not_copied_into_artifacts(self):
+        text = (ROOT / ".github/workflows/actions-failure-watch.yml").read_text(encoding="utf-8")
+        self.assertNotIn("Download failed job logs", text)
+        self.assertNotIn("job-logs", text)
 
 
 if __name__ == "__main__":
