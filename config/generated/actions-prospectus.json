@@ -460,11 +460,9 @@
       "what_happens": [
         "Create evidence directory",
         "Collect run and job metadata",
-        "Download failed job logs",
         "Build failure report and root-cause key",
         "Upsert one root-cause issue",
-        "Save failure evidence",
-        "Close matching root-cause issues after successful verification"
+        "Save failure evidence"
       ],
       "outputs": [
         "GitHub Actions run log",
@@ -480,12 +478,12 @@
       "runtime_status": "unknown_until_run_evidence_loaded",
       "errors": [],
       "warnings": [],
-      "runner_jobs": 2,
+      "runner_jobs": 1,
       "controls": {
         "permissions_declared": true,
         "concurrency_declared": true,
-        "job_timeouts_declared": 2,
-        "runner_jobs": 2,
+        "job_timeouts_declared": 1,
+        "runner_jobs": 1,
         "artifacts_declared": true
       },
       "upgrades": [
