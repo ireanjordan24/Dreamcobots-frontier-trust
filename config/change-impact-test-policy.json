@@ -303,6 +303,60 @@
         "tests/test_actions_health.py"
       ],
       "reason": "Keep Actions health evidence and the public-safe prospectus synchronized with the current workflow inventory."
+    },
+    {
+      "sources": [
+        "tools/compile_md_bots.py"
+      ],
+      "tests": [
+        "tests/test_compile_md_bots.py"
+      ],
+      "reason": "Compiler parsing and generated class-name safety are covered by the Markdown bot compiler regression suite."
+    },
+    {
+      "sources": [
+        "tools/build_customer_model_plan.py"
+      ],
+      "tests": [
+        "tests/test_customer_model_builder.py"
+      ],
+      "reason": "The customer-model plan CLI contract is covered by the customer-model builder tests."
+    },
+    {
+      "sources": [
+        "tools/build_dream_systems.py"
+      ],
+      "tests": [
+        "tests/test_repository_dependencies.py"
+      ],
+      "reason": "Generated system package initializers are syntax-checked by the repository dependency audit."
+    },
+    {
+      "sources": [
+        "foundry/weight_balancer.py"
+      ],
+      "tests": [
+        "tests/test_weight_balancer.py"
+      ],
+      "reason": "Route scoring and domestic preference behavior are covered by the weight-balancer tests."
+    },
+    {
+      "sources": [
+        "tools/generate_buddy_success_program.ts"
+      ],
+      "tests": [
+        "tests/division-production-policy.test.ts"
+      ],
+      "reason": "Canonical division selection is covered by the division production policy regression suite."
+    },
+    {
+      "sources": [
+        "tools/generate_buddy_bot_calculators.py"
+      ],
+      "tests": [
+        "tests/test_buddy_bot_calculators.py"
+      ],
+      "reason": "Canonical and supplemental calculator accounting is covered by the bot calculator tests."
     }
   ],
   "evidence_rules": {
