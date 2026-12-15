@@ -23,10 +23,6 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
         self.assertIn("openpyxl", roots)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class GeneratedSystemPackageSourceTests(unittest.TestCase):
     def test_generated_system_package_init_is_valid_python(self):
         from tools.build_dream_systems import system_init_source
@@ -34,3 +30,7 @@ class GeneratedSystemPackageSourceTests(unittest.TestCase):
         source = system_init_source("DreamAffiliate")
         compile(source, "DreamAffiliate/__init__.py", "exec")
         self.assertIn('"""System package for DreamAffiliate."""', source)
+
+
+if __name__ == "__main__":
+    unittest.main()
