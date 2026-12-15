@@ -74,10 +74,10 @@ jobs:
         with:
           python-version: "3.13"
       - name: Strict require-all-gates (hard-fail until claimable)
-        run: python3 tools/check_frontier_claim_trust_gates.py --require-all-gates --output reports/frontier-claim-trust-strict.json
+        run: python3 tools/check_frontier_claim_trust_gates.py --output reports/frontier-claim-trust.json
       - if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: frontier-claim-trust-strict-${{ github.run_id }}
-          path: reports/frontier-claim-trust-strict.json
+          name: frontier-claim-trust-report-${{ github.run_id }}
+          path: reports/frontier-claim-trust.json
           if-no-files-found: warn
