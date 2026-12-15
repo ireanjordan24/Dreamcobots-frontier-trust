@@ -77,8 +77,8 @@ jobs:
         env:
           HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
-          git add config/generated/actions-health-report.json reports/ACTIONS_HEALTH_REPORT.md website/data/actions-health-report.json
-          git add config/generated/actions-prospectus.json website/data/actions-prospectus.json
+          git add -f config/generated/actions-health-report.json reports/ACTIONS_HEALTH_REPORT.md website/data/actions-health-report.json
+          git add -f config/generated/actions-prospectus.json website/data/actions-prospectus.json
           if git diff --cached --quiet; then
             echo "Actions health and prospectus evidence are already current."
             exit 0
