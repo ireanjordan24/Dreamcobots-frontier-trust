@@ -72,7 +72,12 @@ def mix_routes(routes: list[RouteSpec], quality_floor: float) -> dict:
     eligible = [r for r in routes if r.quality >= quality_floor]
     if not eligible:
         eligible = routes[:]
-    scores = [r.quality / max(r.cost, 1e-6) for r in eligible]
+    # Apply a modest domestic-control preference only after the quality floor
+    # has been applied; quality eligibility remains the primary guardrail.
+    scores = [
+        (r.quality / max(r.cost, 1e-6)) * (1.1 if r.us_controlled else 1.0)
+        for r in eligible
+    ]
     weights = softmax(scores)
     return {
         "quality_floor": quality_floor,
