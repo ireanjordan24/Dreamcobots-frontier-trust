@@ -46,7 +46,7 @@
       "bytes": 31760,
       "name": "workflows.json",
       "schema": "dreamco.command_center.workflows.v1",
-      "sha256": "1681dedf70a706d35eadb4022da95fb67f2d948445999d427bfb863c707e9ac6"
+      "sha256": "0d05f115d7d439e80be45929578880870df110d01257abb1472b23cb52f65470"
     }
   ],
   "evidence_taxonomy": [
