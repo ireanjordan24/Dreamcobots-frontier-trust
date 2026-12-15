@@ -1,6 +1,6 @@
 name: Daily branch health and conflict team
 
-on:
+"on":
   schedule:
     - cron: "0 11 * * *"
   workflow_dispatch:

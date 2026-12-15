@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from tools.compile_md_bots import main, parse_md  # noqa: E402
+from tools.compile_md_bots import class_name_from_slug, main, parse_md  # noqa: E402
 
 
 class CompileMdBotsTest(unittest.TestCase):
@@ -22,6 +22,11 @@ class CompileMdBotsTest(unittest.TestCase):
         self.assertEqual(spec["slug"], "dreambot")
         self.assertTrue(spec["capabilities"])
         self.assertIn(spec["autonomy"], {"plan_only", "sandbox_execute"})
+
+    def test_numeric_slug_produces_a_valid_python_class_name(self):
+        class_name = class_name_from_slug("3d-asset-mgr")
+        self.assertTrue(class_name[0].isalpha())
+        self.assertEqual(class_name, "Bot3DAssetMgrBot")
 
     def test_compiler_writes_registry_and_runnable_bot(self):
         rc = main([])

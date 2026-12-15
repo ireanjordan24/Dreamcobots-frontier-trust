@@ -83,6 +83,8 @@ jobs:
         run: |
           npx tsx tools/generate_bot_fleet_catalog.ts
           npm run buddy:fleet-quality
+          # Refresh the deterministic E2E evidence before its strict --check mode.
+          node --import tsx tools/run_bot_fleet_e2e.ts
           npm run buddy:fleet:e2e
 
       - name: Governed regression tests

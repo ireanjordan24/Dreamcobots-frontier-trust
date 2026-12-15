@@ -28,25 +28,25 @@
       "bytes": 848,
       "name": "release-readiness.json",
       "schema": "dreamco.command_center.release_readiness.v1",
-      "sha256": "453109168ffc4553efb2e0e2e2b23e2fca2b06c0385766a65773d913d9d7c62c"
+      "sha256": "9ca34ab92801a7568804b004b4e8429b76069860c226ffdad9f3d2a30e8a177c"
     },
     {
       "bytes": 30632,
       "name": "repository-inventory.json",
       "schema": "dreamco.command_center.repository_inventory.v2",
-      "sha256": "b24cd55107903436d8e6bfd9f7cab2f250af233f558e9911ae10c74ba69b745b"
+      "sha256": "94c123e38792d3b514fe24638c88f216b08e1dd8db389279d26654a1aa8b758f"
     },
     {
       "bytes": 1139,
       "name": "system-health.json",
       "schema": "dreamco.command_center.system_health.v1",
-      "sha256": "39297a24d18a88ca03355290b1c7db889f20e167c9d17434b69794a21025784f"
+      "sha256": "1b7fa61961b1fdd251ce36512162d1c5e8fb784d9485a97132fe9fca6b49ee2a"
     },
     {
       "bytes": 31760,
       "name": "workflows.json",
       "schema": "dreamco.command_center.workflows.v1",
-      "sha256": "3c6a408fde11e9f04b5fea7b388c34bca5fc313781252ba1934ac34a734c0751"
+      "sha256": "7bdc8026b142f353f599c7b2509902a27037d856dc5692663e5bdd9db700da72"
     }
   ],
   "evidence_taxonomy": [

@@ -78,6 +78,16 @@ type Fleet = {
   bots: Array<{ identity: { slug: string; division: string; category: string } }>;
 };
 
+/** The professional success program is scoped to the 45 canonical division
+ * contracts. Supplemental growth portfolios remain in the fleet catalog. */
+export function canonicalFleetDivisions(fleet: Fleet) {
+  const byName = new Map(fleet.divisions.map((division) => [division.name, division]));
+  const canonicalNames = Object.keys(DIVISION_DOMAIN_PROFILES);
+  const missing = canonicalNames.filter((name) => !byName.has(name));
+  if (missing.length) throw new Error(`Fleet catalog is missing canonical divisions: ${missing.join(", ")}`);
+  return canonicalNames.map((name) => byName.get(name)!);
+}
+
 function digest(value: string) {
   return createHash("sha256").update(value).digest("hex").slice(0, 16);
 }
@@ -182,7 +192,7 @@ function divisionFocuses(fleet: Fleet, divisionName: string) {
 }
 
 function divisionPrograms(fleet: Fleet) {
-  return fleet.divisions.map((division, index) => {
+  return canonicalFleetDivisions(fleet).map((division, index) => {
     const domain = DIVISION_DOMAIN_PROFILES[division.name];
     if (!domain) throw new Error(`Missing professional domain profile for ${division.name}`);
     const focuses = divisionFocuses(fleet, division.name);

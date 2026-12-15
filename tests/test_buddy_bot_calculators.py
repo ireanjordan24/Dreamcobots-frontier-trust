@@ -25,6 +25,7 @@ class BuddyBotCalculatorTests(unittest.TestCase):
         self.assertEqual(summary["divisions_covered"], 45)
         self.assertEqual(summary["interactive_local_calculators"], 1051)
         self.assertEqual(summary["roi_calculators"], 1051)
+        self.assertEqual(summary["supplemental_profiles_excluded"], 50)
         self.assertEqual(len({item["bot"]["slug"] for item in self.calculators}), 1051)
         self.assertEqual(len({item["calculator_id"] for item in self.calculators}), 1051)
 

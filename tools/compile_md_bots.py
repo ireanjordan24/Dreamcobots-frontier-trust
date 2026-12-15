@@ -155,7 +155,10 @@ def slugify(name: str) -> str:
 
 def class_name_from_slug(slug: str) -> str:
     parts = [p.title() for p in slug.replace("-", "_").split("_") if p]
-    return ("".join(parts) or "Compiled") + "Bot"
+    name = "".join(parts) or "Compiled"
+    if not (name[0].isalpha() or name[0] == "_"):
+        name = f"Bot{name}"
+    return name + "Bot"
 
 
 def parse_md(path: Path) -> dict[str, Any] | None:
