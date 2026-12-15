@@ -25,3 +25,12 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GeneratedSystemPackageSourceTests(unittest.TestCase):
+    def test_generated_system_package_init_is_valid_python(self):
+        from tools.build_dream_systems import system_init_source
+
+        source = system_init_source("DreamAffiliate")
+        compile(source, "DreamAffiliate/__init__.py", "exec")
+        self.assertIn('"""System package for DreamAffiliate."""', source)
