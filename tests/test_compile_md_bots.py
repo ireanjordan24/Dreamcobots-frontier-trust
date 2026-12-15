@@ -24,7 +24,7 @@ class CompileMdBotsTest(unittest.TestCase):
         self.assertIn(spec["autonomy"], {"plan_only", "sandbox_execute"})
 
     def test_compiler_writes_registry_and_runnable_bot(self):
-        rc = main()
+        rc = main([])
         self.assertEqual(rc, 0)
         registry_path = ROOT / "runtime" / "compiled_bots" / "registry.json"
         self.assertTrue(registry_path.exists())
