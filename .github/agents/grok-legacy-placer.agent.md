@@ -1,6 +1,6 @@
 ---
 name: Grok Legacy Placer
-description: Places original-bots into current App_bots divisions without duplicating the 1051 baseline.
+description: Places original-bots into current App_bots divisions without duplicating the canonical fleet baseline.
 tools: ["read", "search", "execute", "edit", "github/*"]
 target: github-copilot
 ---
