@@ -5,6 +5,10 @@ import test from "node:test";
 
 import { FleetRuntimeRegistry, fleetExecutionRequestSchema } from "../server/fleet-runtime";
 
+function generatedCatalogSummary() {
+  return JSON.parse(readFileSync(resolve("config/master_bot_registry.json"), "utf8")).summary;
+}
+
 test("instantiates and health-checks all 1,101 fleet profiles", () => {
   const registry = FleetRuntimeRegistry.fromFile();
   const summary = registry.summary();
@@ -48,7 +52,7 @@ test("Buddy chooses the strongest declared specialist for a natural-language tas
   assert.ok(result.matchedCapabilities.includes("Game building and modding"));
   assert.equal(result.coverage.profilesSearched, 1101);
   assert.equal(result.coverage.samplePromptContractsSearched, 1101);
-  assert.equal(result.coverage.declaredCapabilitiesSearched, 8808);
+  assert.equal(result.coverage.declaredCapabilitiesSearched, generatedCatalogSummary().declared_capability_slots);
   assert.equal(result.interactionMode, "direct_task");
   assert.equal(result.planningControlsOptional, true);
   assert.equal(result.modelPlan.mode, "free");
@@ -171,11 +175,11 @@ test("stops before any requested live external action", () => {
 test("certifies the repository-controlled end-to-end flow for every bot", () => {
   const report = FleetRuntimeRegistry.fromFile().certifyAllEndToEnd();
   assert.equal(report.summary.profilesTested, 1101);
-  assert.equal(report.summary.divisionsTested, 45);
+  assert.equal(report.summary.divisionsTested, generatedCatalogSummary().divisions);
   assert.equal(report.summary.sandboxCertified, 1101);
   assert.equal(report.summary.failed, 0);
-  assert.equal(report.summary.declaredCapabilitiesTested, 8808);
-  assert.equal(report.summary.sandboxCapabilityTestsPassed, 8808);
+  assert.equal(report.summary.declaredCapabilitiesTested, generatedCatalogSummary().declared_capability_slots);
+  assert.equal(report.summary.sandboxCapabilityTestsPassed, generatedCatalogSummary().declared_capability_slots);
   assert.equal(report.summary.sandboxCapabilityTestsFailed, 0);
   assert.equal(report.summary.allDeclaredCapabilitiesTested, true);
   assert.equal(report.summary.repositoryControlledFlowComplete, true);
