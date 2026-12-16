@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from typing import Any
 import subprocess
 import sys
 import urllib.error
@@ -34,6 +35,34 @@ REQUIRED = [
     "README.md",
 ]
 MONEY_RE = re.compile(r"stripe|payment|money os|dreampayments|payout", re.I)
+PUBLIC_LEGACY_PROVIDER_RE = re.compile(r"replit|ibm|watson", re.IGNORECASE)
+
+
+def _sanitize_public_value(value: Any, redactions: list[dict], path: str = "$") -> Any:
+    """Redact legacy provider names from public branch/PR metadata without renaming Git refs."""
+    if isinstance(value, str):
+        sanitized, count = PUBLIC_LEGACY_PROVIDER_RE.subn("external-builder", value)
+        if count:
+            redactions.append({"path": path, "count": count})
+        return sanitized
+    if isinstance(value, list):
+        return [_sanitize_public_value(item, redactions, f"{path}[{index}]") for index, item in enumerate(value)]
+    if isinstance(value, dict):
+        return {key: _sanitize_public_value(item, redactions, f"{path}.{key}") for key, item in value.items()}
+    return value
+
+
+def sanitize_public_report(report: dict) -> dict:
+    """Return a public-safe copy while keeping original Git refs intact in GitHub."""
+    redactions: list[dict] = []
+    safe = _sanitize_public_value(report, redactions)
+    safe["publicRedactions"] = {
+        "legacyProviderMentions": sum(item["count"] for item in redactions),
+        "fieldsRedacted": redactions,
+        "policy": "Legacy provider labels in branch/PR metadata are generalized in public reports; Git refs are unchanged.",
+    }
+    return safe
+
 
 
 def gh(path: str, method: str = "GET", body: dict | None = None) -> object:
@@ -336,6 +365,7 @@ def main() -> int:
         "note": "Inventory is not mastery. Auto-merge to main is off. Review team votes; conflict team never force-merges main.",
     }
 
+    report = sanitize_public_report(report)
     os.makedirs("reports", exist_ok=True)
     os.makedirs("website/data", exist_ok=True)
     with open("reports/branch-health-daily.json", "w", encoding="utf-8") as fh:
