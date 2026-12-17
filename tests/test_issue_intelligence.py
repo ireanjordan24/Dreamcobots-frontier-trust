@@ -38,4 +38,8 @@ def test_dependency_review_only_calls_dependency_graph_for_manifest_changes():
         assert "actions/dependency-review-action@v5" in workflow
         assert "steps.dependency-changes.outputs.changed == 'true'" in workflow
         assert "No dependency manifests changed" in workflow
+        assert "Probe GitHub dependency graph availability" in workflow
+        assert "Full dependency audit fallback when GitHub graph is unavailable" in workflow
+        assert "npm audit --audit-level=low" in workflow
+        assert "pip-audit -r" in workflow
 
