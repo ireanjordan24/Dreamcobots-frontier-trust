@@ -24,6 +24,11 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
         self.assertIn("requirements-tools.txt", manifests)
         self.assertIn("openpyxl", roots)
 
+
+    def test_governed_node_tests_use_failure_visible_reporter(self) -> None:
+        package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
+        self.assertIn("--test-reporter=spec", package["scripts"]["test:governed"])
+
     def test_undeclared_import_diagnostic_names_the_source_file(self, tmp_path=None) -> None:
         import tempfile
 
