@@ -1,0 +1,4582 @@
+{
+  "schema_version": 1,
+  "description": "200 beginner-safe, evidence-led GitHub and software engineering skills.",
+  "skills": [
+    {
+      "id": "bf001",
+      "title": "Start here: find the project map",
+      "kind": "coach",
+      "reply": "Welcome. Start with the project map, then choose one small task and check the evidence before changing anything.",
+      "triggers": [
+        "i'm new",
+        "im new",
+        "new to this",
+        "beginner",
+        "start here",
+        "map",
+        "project map"
+      ],
+      "steps": [
+        "Open the repository README and its project map.",
+        "Identify the relevant folder and its owner.",
+        "Choose one read-only check before making a change."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf002",
+      "title": "Explain what's broken",
+      "kind": "explainer",
+      "reply": "Let's isolate the failure first. Find the first failing assertion or step, reproduce it, and trace it to the smallest responsible change.",
+      "triggers": [
+        "what's broken",
+        "whats broken",
+        "broken",
+        "error",
+        "failure",
+        "failing",
+        "debug"
+      ],
+      "steps": [
+        "Find the first failing test or workflow step.",
+        "Capture the exact commit and error message.",
+        "Reproduce the smallest failing case before editing code."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf003",
+      "title": "Save my work safely",
+      "kind": "workflow",
+      "reply": "Preserve your current work before changing anything. Review the diff, keep unrelated edits separate, and save a small, clearly named commit.",
+      "triggers": [
+        "save my work",
+        "save",
+        "commit",
+        "preserve changes",
+        "keep my work"
+      ],
+      "steps": [
+        "Review `git status` and the complete diff.",
+        "Separate unrelated changes into distinct commits.",
+        "Commit only the intended files and verify the resulting SHA."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf004",
+      "title": "Use plain words",
+      "kind": "define",
+      "reply": "I can explain the idea in plain language first, then introduce the technical terms only when they help.",
+      "triggers": [
+        "plain words please",
+        "plain words",
+        "explain simply",
+        "simple words",
+        "in simple terms"
+      ],
+      "steps": [
+        "State the problem in one sentence.",
+        "Explain the moving parts with everyday terms.",
+        "Add technical details only after the basic idea is clear."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf005",
+      "title": "Explain permission denied",
+      "kind": "explainer",
+      "reply": "Permission denied means the identity running the operation lacks a required permission, or a policy deliberately blocks it. Check the exact identity and scope before changing access.",
+      "triggers": [
+        "permission denied",
+        "access denied",
+        "forbidden",
+        "403",
+        "not authorized"
+      ],
+      "steps": [
+        "Identify the user, token, or service identity used by the failing operation.",
+        "Check the minimum required permission and resource scope.",
+        "Do not broaden permissions until the denied operation is understood."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf006",
+      "title": "Understand repository navigation",
+      "kind": "define",
+      "reply": "This skill explains repository navigation in beginner-friendly language. Start with the repository tree and its ownership boundaries, then connect each concept to one concrete example.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf007",
+      "title": "Find repository navigation",
+      "kind": "workflow",
+      "reply": "To find the right repository navigation material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf008",
+      "title": "Check repository navigation",
+      "kind": "checklist",
+      "reply": "Check repository navigation using current evidence. Verify the repository tree and its ownership boundaries; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf009",
+      "title": "Test repository navigation",
+      "kind": "workflow",
+      "reply": "Test repository navigation with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf010",
+      "title": "Debug repository navigation",
+      "kind": "coach",
+      "reply": "Debug repository navigation by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf011",
+      "title": "Change repository navigation",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable repository navigation change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf012",
+      "title": "Document repository navigation",
+      "kind": "workflow",
+      "reply": "Document repository navigation with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf013",
+      "title": "Review repository navigation",
+      "kind": "checklist",
+      "reply": "Review repository navigation for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf014",
+      "title": "Plan repository navigation",
+      "kind": "coach",
+      "reply": "Plan repository navigation as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf015",
+      "title": "Prepare repository navigation",
+      "kind": "checklist",
+      "reply": "Prepare a repository navigation handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "repository",
+        "repo",
+        "files",
+        "folders",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact repository navigation item and the source that owns it.",
+        "Inspect the repository tree and its ownership boundaries.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf016",
+      "title": "Understand GitHub issues",
+      "kind": "define",
+      "reply": "This skill explains GitHub issues in beginner-friendly language. Start with the issue title, labels, owner, and reproduction evidence, then connect each concept to one concrete example.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf017",
+      "title": "Find GitHub issues",
+      "kind": "workflow",
+      "reply": "To find the right GitHub issues material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf018",
+      "title": "Check GitHub issues",
+      "kind": "checklist",
+      "reply": "Check GitHub issues using current evidence. Verify the issue title, labels, owner, and reproduction evidence; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf019",
+      "title": "Test GitHub issues",
+      "kind": "workflow",
+      "reply": "Test GitHub issues with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf020",
+      "title": "Debug GitHub issues",
+      "kind": "coach",
+      "reply": "Debug GitHub issues by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf021",
+      "title": "Change GitHub issues",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable GitHub issues change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf022",
+      "title": "Document GitHub issues",
+      "kind": "workflow",
+      "reply": "Document GitHub issues with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf023",
+      "title": "Review GitHub issues",
+      "kind": "checklist",
+      "reply": "Review GitHub issues for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf024",
+      "title": "Plan GitHub issues",
+      "kind": "coach",
+      "reply": "Plan GitHub issues as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf025",
+      "title": "Prepare GitHub issues",
+      "kind": "checklist",
+      "reply": "Prepare a GitHub issues handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "issue",
+        "ticket",
+        "bug report",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact GitHub issues item and the source that owns it.",
+        "Inspect the issue title, labels, owner, and reproduction evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf026",
+      "title": "Understand pull requests",
+      "kind": "define",
+      "reply": "This skill explains pull requests in beginner-friendly language. Start with the PR diff, base SHA, head SHA, and required checks, then connect each concept to one concrete example.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf027",
+      "title": "Find pull requests",
+      "kind": "workflow",
+      "reply": "To find the right pull requests material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf028",
+      "title": "Check pull requests",
+      "kind": "checklist",
+      "reply": "Check pull requests using current evidence. Verify the PR diff, base SHA, head SHA, and required checks; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf029",
+      "title": "Test pull requests",
+      "kind": "workflow",
+      "reply": "Test pull requests with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf030",
+      "title": "Debug pull requests",
+      "kind": "coach",
+      "reply": "Debug pull requests by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf031",
+      "title": "Change pull requests",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable pull requests change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf032",
+      "title": "Document pull requests",
+      "kind": "workflow",
+      "reply": "Document pull requests with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf033",
+      "title": "Review pull requests",
+      "kind": "checklist",
+      "reply": "Review pull requests for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf034",
+      "title": "Plan pull requests",
+      "kind": "coach",
+      "reply": "Plan pull requests as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf035",
+      "title": "Prepare pull requests",
+      "kind": "checklist",
+      "reply": "Prepare a pull requests handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "pull request",
+        "PR",
+        "review",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact pull requests item and the source that owns it.",
+        "Inspect the PR diff, base SHA, head SHA, and required checks.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf036",
+      "title": "Understand branches and commits",
+      "kind": "define",
+      "reply": "This skill explains branches and commits in beginner-friendly language. Start with the branch tip and the exact commit ancestry, then connect each concept to one concrete example.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf037",
+      "title": "Find branches and commits",
+      "kind": "workflow",
+      "reply": "To find the right branches and commits material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf038",
+      "title": "Check branches and commits",
+      "kind": "checklist",
+      "reply": "Check branches and commits using current evidence. Verify the branch tip and the exact commit ancestry; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf039",
+      "title": "Test branches and commits",
+      "kind": "workflow",
+      "reply": "Test branches and commits with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf040",
+      "title": "Debug branches and commits",
+      "kind": "coach",
+      "reply": "Debug branches and commits by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf041",
+      "title": "Change branches and commits",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable branches and commits change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf042",
+      "title": "Document branches and commits",
+      "kind": "workflow",
+      "reply": "Document branches and commits with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf043",
+      "title": "Review branches and commits",
+      "kind": "checklist",
+      "reply": "Review branches and commits for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf044",
+      "title": "Plan branches and commits",
+      "kind": "coach",
+      "reply": "Plan branches and commits as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf045",
+      "title": "Prepare branches and commits",
+      "kind": "checklist",
+      "reply": "Prepare a branches and commits handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "branch",
+        "commit",
+        "SHA",
+        "history",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact branches and commits item and the source that owns it.",
+        "Inspect the branch tip and the exact commit ancestry.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf046",
+      "title": "Understand GitHub Actions",
+      "kind": "define",
+      "reply": "This skill explains GitHub Actions in beginner-friendly language. Start with the workflow trigger, permissions, jobs, and artifacts, then connect each concept to one concrete example.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf047",
+      "title": "Find GitHub Actions",
+      "kind": "workflow",
+      "reply": "To find the right GitHub Actions material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf048",
+      "title": "Check GitHub Actions",
+      "kind": "checklist",
+      "reply": "Check GitHub Actions using current evidence. Verify the workflow trigger, permissions, jobs, and artifacts; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf049",
+      "title": "Test GitHub Actions",
+      "kind": "workflow",
+      "reply": "Test GitHub Actions with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf050",
+      "title": "Debug GitHub Actions",
+      "kind": "coach",
+      "reply": "Debug GitHub Actions by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf051",
+      "title": "Change GitHub Actions",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable GitHub Actions change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf052",
+      "title": "Document GitHub Actions",
+      "kind": "workflow",
+      "reply": "Document GitHub Actions with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf053",
+      "title": "Review GitHub Actions",
+      "kind": "checklist",
+      "reply": "Review GitHub Actions for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf054",
+      "title": "Plan GitHub Actions",
+      "kind": "coach",
+      "reply": "Plan GitHub Actions as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf055",
+      "title": "Prepare GitHub Actions",
+      "kind": "checklist",
+      "reply": "Prepare a GitHub Actions handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "actions",
+        "workflow",
+        "job",
+        "runner",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact GitHub Actions item and the source that owns it.",
+        "Inspect the workflow trigger, permissions, jobs, and artifacts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf056",
+      "title": "Understand automated tests",
+      "kind": "define",
+      "reply": "This skill explains automated tests in beginner-friendly language. Start with the smallest test that proves the behavior, then connect each concept to one concrete example.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf057",
+      "title": "Find automated tests",
+      "kind": "workflow",
+      "reply": "To find the right automated tests material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf058",
+      "title": "Check automated tests",
+      "kind": "checklist",
+      "reply": "Check automated tests using current evidence. Verify the smallest test that proves the behavior; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf059",
+      "title": "Test automated tests",
+      "kind": "workflow",
+      "reply": "Test automated tests with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf060",
+      "title": "Debug automated tests",
+      "kind": "coach",
+      "reply": "Debug automated tests by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf061",
+      "title": "Change automated tests",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable automated tests change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf062",
+      "title": "Document automated tests",
+      "kind": "workflow",
+      "reply": "Document automated tests with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf063",
+      "title": "Review automated tests",
+      "kind": "checklist",
+      "reply": "Review automated tests for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf064",
+      "title": "Plan automated tests",
+      "kind": "coach",
+      "reply": "Plan automated tests as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf065",
+      "title": "Prepare automated tests",
+      "kind": "checklist",
+      "reply": "Prepare a automated tests handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "test",
+        "pytest",
+        "unit test",
+        "regression",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact automated tests item and the source that owns it.",
+        "Inspect the smallest test that proves the behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf066",
+      "title": "Understand Python modules",
+      "kind": "define",
+      "reply": "This skill explains Python modules in beginner-friendly language. Start with the module path, import root, and declared dependencies, then connect each concept to one concrete example.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf067",
+      "title": "Find Python modules",
+      "kind": "workflow",
+      "reply": "To find the right Python modules material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf068",
+      "title": "Check Python modules",
+      "kind": "checklist",
+      "reply": "Check Python modules using current evidence. Verify the module path, import root, and declared dependencies; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf069",
+      "title": "Test Python modules",
+      "kind": "workflow",
+      "reply": "Test Python modules with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf070",
+      "title": "Debug Python modules",
+      "kind": "coach",
+      "reply": "Debug Python modules by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf071",
+      "title": "Change Python modules",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable Python modules change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf072",
+      "title": "Document Python modules",
+      "kind": "workflow",
+      "reply": "Document Python modules with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf073",
+      "title": "Review Python modules",
+      "kind": "checklist",
+      "reply": "Review Python modules for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf074",
+      "title": "Plan Python modules",
+      "kind": "coach",
+      "reply": "Plan Python modules as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf075",
+      "title": "Prepare Python modules",
+      "kind": "checklist",
+      "reply": "Prepare a Python modules handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "python",
+        "import",
+        "module",
+        "package",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact Python modules item and the source that owns it.",
+        "Inspect the module path, import root, and declared dependencies.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf076",
+      "title": "Understand TypeScript builds",
+      "kind": "define",
+      "reply": "This skill explains TypeScript builds in beginner-friendly language. Start with the type-check, build output, and package scripts, then connect each concept to one concrete example.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf077",
+      "title": "Find TypeScript builds",
+      "kind": "workflow",
+      "reply": "To find the right TypeScript builds material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf078",
+      "title": "Check TypeScript builds",
+      "kind": "checklist",
+      "reply": "Check TypeScript builds using current evidence. Verify the type-check, build output, and package scripts; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf079",
+      "title": "Test TypeScript builds",
+      "kind": "workflow",
+      "reply": "Test TypeScript builds with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf080",
+      "title": "Debug TypeScript builds",
+      "kind": "coach",
+      "reply": "Debug TypeScript builds by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf081",
+      "title": "Change TypeScript builds",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable TypeScript builds change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf082",
+      "title": "Document TypeScript builds",
+      "kind": "workflow",
+      "reply": "Document TypeScript builds with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf083",
+      "title": "Review TypeScript builds",
+      "kind": "checklist",
+      "reply": "Review TypeScript builds for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf084",
+      "title": "Plan TypeScript builds",
+      "kind": "coach",
+      "reply": "Plan TypeScript builds as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf085",
+      "title": "Prepare TypeScript builds",
+      "kind": "checklist",
+      "reply": "Prepare a TypeScript builds handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "typescript",
+        "javascript",
+        "build",
+        "bundle",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact TypeScript builds item and the source that owns it.",
+        "Inspect the type-check, build output, and package scripts.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf086",
+      "title": "Understand API routes",
+      "kind": "define",
+      "reply": "This skill explains API routes in beginner-friendly language. Start with the route contract, authentication, validation, and response, then connect each concept to one concrete example.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf087",
+      "title": "Find API routes",
+      "kind": "workflow",
+      "reply": "To find the right API routes material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf088",
+      "title": "Check API routes",
+      "kind": "checklist",
+      "reply": "Check API routes using current evidence. Verify the route contract, authentication, validation, and response; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf089",
+      "title": "Test API routes",
+      "kind": "workflow",
+      "reply": "Test API routes with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf090",
+      "title": "Debug API routes",
+      "kind": "coach",
+      "reply": "Debug API routes by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf091",
+      "title": "Change API routes",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable API routes change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf092",
+      "title": "Document API routes",
+      "kind": "workflow",
+      "reply": "Document API routes with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf093",
+      "title": "Review API routes",
+      "kind": "checklist",
+      "reply": "Review API routes for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf094",
+      "title": "Plan API routes",
+      "kind": "coach",
+      "reply": "Plan API routes as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf095",
+      "title": "Prepare API routes",
+      "kind": "checklist",
+      "reply": "Prepare a API routes handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "API",
+        "endpoint",
+        "route",
+        "request",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact API routes item and the source that owns it.",
+        "Inspect the route contract, authentication, validation, and response.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf096",
+      "title": "Understand database changes",
+      "kind": "define",
+      "reply": "This skill explains database changes in beginner-friendly language. Start with the migration order, constraints, and rollback behavior, then connect each concept to one concrete example.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf097",
+      "title": "Find database changes",
+      "kind": "workflow",
+      "reply": "To find the right database changes material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf098",
+      "title": "Check database changes",
+      "kind": "checklist",
+      "reply": "Check database changes using current evidence. Verify the migration order, constraints, and rollback behavior; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf099",
+      "title": "Test database changes",
+      "kind": "workflow",
+      "reply": "Test database changes with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf100",
+      "title": "Debug database changes",
+      "kind": "coach",
+      "reply": "Debug database changes by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf101",
+      "title": "Change database changes",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable database changes change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf102",
+      "title": "Document database changes",
+      "kind": "workflow",
+      "reply": "Document database changes with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf103",
+      "title": "Review database changes",
+      "kind": "checklist",
+      "reply": "Review database changes for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf104",
+      "title": "Plan database changes",
+      "kind": "coach",
+      "reply": "Plan database changes as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf105",
+      "title": "Prepare database changes",
+      "kind": "checklist",
+      "reply": "Prepare a database changes handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "database",
+        "SQL",
+        "migration",
+        "schema",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact database changes item and the source that owns it.",
+        "Inspect the migration order, constraints, and rollback behavior.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf106",
+      "title": "Understand security controls",
+      "kind": "define",
+      "reply": "This skill explains security controls in beginner-friendly language. Start with the trust boundary, secret handling, and least-privilege policy, then connect each concept to one concrete example.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf107",
+      "title": "Find security controls",
+      "kind": "workflow",
+      "reply": "To find the right security controls material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf108",
+      "title": "Check security controls",
+      "kind": "checklist",
+      "reply": "Check security controls using current evidence. Verify the trust boundary, secret handling, and least-privilege policy; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf109",
+      "title": "Test security controls",
+      "kind": "workflow",
+      "reply": "Test security controls with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf110",
+      "title": "Debug security controls",
+      "kind": "coach",
+      "reply": "Debug security controls by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf111",
+      "title": "Change security controls",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable security controls change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf112",
+      "title": "Document security controls",
+      "kind": "workflow",
+      "reply": "Document security controls with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf113",
+      "title": "Review security controls",
+      "kind": "checklist",
+      "reply": "Review security controls for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf114",
+      "title": "Plan security controls",
+      "kind": "coach",
+      "reply": "Plan security controls as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf115",
+      "title": "Prepare security controls",
+      "kind": "checklist",
+      "reply": "Prepare a security controls handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "security",
+        "secret",
+        "token",
+        "permission",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact security controls item and the source that owns it.",
+        "Inspect the trust boundary, secret handling, and least-privilege policy.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf116",
+      "title": "Understand dependency updates",
+      "kind": "define",
+      "reply": "This skill explains dependency updates in beginner-friendly language. Start with the manifest, lockfile, advisory, and compatible patched version, then connect each concept to one concrete example.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf117",
+      "title": "Find dependency updates",
+      "kind": "workflow",
+      "reply": "To find the right dependency updates material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf118",
+      "title": "Check dependency updates",
+      "kind": "checklist",
+      "reply": "Check dependency updates using current evidence. Verify the manifest, lockfile, advisory, and compatible patched version; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf119",
+      "title": "Test dependency updates",
+      "kind": "workflow",
+      "reply": "Test dependency updates with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf120",
+      "title": "Debug dependency updates",
+      "kind": "coach",
+      "reply": "Debug dependency updates by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf121",
+      "title": "Change dependency updates",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable dependency updates change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf122",
+      "title": "Document dependency updates",
+      "kind": "workflow",
+      "reply": "Document dependency updates with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf123",
+      "title": "Review dependency updates",
+      "kind": "checklist",
+      "reply": "Review dependency updates for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf124",
+      "title": "Plan dependency updates",
+      "kind": "coach",
+      "reply": "Plan dependency updates as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf125",
+      "title": "Prepare dependency updates",
+      "kind": "checklist",
+      "reply": "Prepare a dependency updates handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "dependency",
+        "npm",
+        "package",
+        "lockfile",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact dependency updates item and the source that owns it.",
+        "Inspect the manifest, lockfile, advisory, and compatible patched version.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf126",
+      "title": "Understand documentation",
+      "kind": "define",
+      "reply": "This skill explains documentation in beginner-friendly language. Start with the source document, owner, and evidence freshness, then connect each concept to one concrete example.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf127",
+      "title": "Find documentation",
+      "kind": "workflow",
+      "reply": "To find the right documentation material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf128",
+      "title": "Check documentation",
+      "kind": "checklist",
+      "reply": "Check documentation using current evidence. Verify the source document, owner, and evidence freshness; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf129",
+      "title": "Test documentation",
+      "kind": "workflow",
+      "reply": "Test documentation with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf130",
+      "title": "Debug documentation",
+      "kind": "coach",
+      "reply": "Debug documentation by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf131",
+      "title": "Change documentation",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable documentation change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf132",
+      "title": "Document documentation",
+      "kind": "workflow",
+      "reply": "Document documentation with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "document",
+        "write docs"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf133",
+      "title": "Review documentation",
+      "kind": "checklist",
+      "reply": "Review documentation for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf134",
+      "title": "Plan documentation",
+      "kind": "coach",
+      "reply": "Plan documentation as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf135",
+      "title": "Prepare documentation",
+      "kind": "checklist",
+      "reply": "Prepare a documentation handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "documentation",
+        "README",
+        "guide",
+        "docs",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact documentation item and the source that owns it.",
+        "Inspect the source document, owner, and evidence freshness.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf136",
+      "title": "Understand CI failure triage",
+      "kind": "define",
+      "reply": "This skill explains CI failure triage in beginner-friendly language. Start with the failing run, job, step, and exact head SHA, then connect each concept to one concrete example.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf137",
+      "title": "Find CI failure triage",
+      "kind": "workflow",
+      "reply": "To find the right CI failure triage material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf138",
+      "title": "Check CI failure triage",
+      "kind": "checklist",
+      "reply": "Check CI failure triage using current evidence. Verify the failing run, job, step, and exact head SHA; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf139",
+      "title": "Test CI failure triage",
+      "kind": "workflow",
+      "reply": "Test CI failure triage with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf140",
+      "title": "Debug CI failure triage",
+      "kind": "coach",
+      "reply": "Debug CI failure triage by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf141",
+      "title": "Change CI failure triage",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable CI failure triage change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf142",
+      "title": "Document CI failure triage",
+      "kind": "workflow",
+      "reply": "Document CI failure triage with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf143",
+      "title": "Review CI failure triage",
+      "kind": "checklist",
+      "reply": "Review CI failure triage for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf144",
+      "title": "Plan CI failure triage",
+      "kind": "coach",
+      "reply": "Plan CI failure triage as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf145",
+      "title": "Prepare CI failure triage",
+      "kind": "checklist",
+      "reply": "Prepare a CI failure triage handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "CI failure",
+        "failed workflow",
+        "red build",
+        "check run",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact CI failure triage item and the source that owns it.",
+        "Inspect the failing run, job, step, and exact head SHA.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf146",
+      "title": "Understand production readiness",
+      "kind": "define",
+      "reply": "This skill explains production readiness in beginner-friendly language. Start with the readiness predicate, runtime configuration, and live evidence, then connect each concept to one concrete example.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf147",
+      "title": "Find production readiness",
+      "kind": "workflow",
+      "reply": "To find the right production readiness material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf148",
+      "title": "Check production readiness",
+      "kind": "checklist",
+      "reply": "Check production readiness using current evidence. Verify the readiness predicate, runtime configuration, and live evidence; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf149",
+      "title": "Test production readiness",
+      "kind": "workflow",
+      "reply": "Test production readiness with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf150",
+      "title": "Debug production readiness",
+      "kind": "coach",
+      "reply": "Debug production readiness by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf151",
+      "title": "Change production readiness",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable production readiness change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf152",
+      "title": "Document production readiness",
+      "kind": "workflow",
+      "reply": "Document production readiness with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf153",
+      "title": "Review production readiness",
+      "kind": "checklist",
+      "reply": "Review production readiness for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf154",
+      "title": "Plan production readiness",
+      "kind": "coach",
+      "reply": "Plan production readiness as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf155",
+      "title": "Prepare production readiness",
+      "kind": "checklist",
+      "reply": "Prepare a production readiness handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "production",
+        "readiness",
+        "health",
+        "release",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact production readiness item and the source that owns it.",
+        "Inspect the readiness predicate, runtime configuration, and live evidence.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf156",
+      "title": "Understand model routing",
+      "kind": "define",
+      "reply": "This skill explains model routing in beginner-friendly language. Start with the model capability, privacy boundary, cost, and fallback, then connect each concept to one concrete example.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf157",
+      "title": "Find model routing",
+      "kind": "workflow",
+      "reply": "To find the right model routing material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf158",
+      "title": "Check model routing",
+      "kind": "checklist",
+      "reply": "Check model routing using current evidence. Verify the model capability, privacy boundary, cost, and fallback; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf159",
+      "title": "Test model routing",
+      "kind": "workflow",
+      "reply": "Test model routing with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf160",
+      "title": "Debug model routing",
+      "kind": "coach",
+      "reply": "Debug model routing by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf161",
+      "title": "Change model routing",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable model routing change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf162",
+      "title": "Document model routing",
+      "kind": "workflow",
+      "reply": "Document model routing with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf163",
+      "title": "Review model routing",
+      "kind": "checklist",
+      "reply": "Review model routing for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf164",
+      "title": "Plan model routing",
+      "kind": "coach",
+      "reply": "Plan model routing as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf165",
+      "title": "Prepare model routing",
+      "kind": "checklist",
+      "reply": "Prepare a model routing handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "model",
+        "provider",
+        "routing",
+        "inference",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact model routing item and the source that owns it.",
+        "Inspect the model capability, privacy boundary, cost, and fallback.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf166",
+      "title": "Understand model training",
+      "kind": "define",
+      "reply": "This skill explains model training in beginner-friendly language. Start with the rights-approved dataset, training run, checkpoint, and evaluation, then connect each concept to one concrete example.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf167",
+      "title": "Find model training",
+      "kind": "workflow",
+      "reply": "To find the right model training material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf168",
+      "title": "Check model training",
+      "kind": "checklist",
+      "reply": "Check model training using current evidence. Verify the rights-approved dataset, training run, checkpoint, and evaluation; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf169",
+      "title": "Test model training",
+      "kind": "workflow",
+      "reply": "Test model training with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf170",
+      "title": "Debug model training",
+      "kind": "coach",
+      "reply": "Debug model training by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf171",
+      "title": "Change model training",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable model training change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf172",
+      "title": "Document model training",
+      "kind": "workflow",
+      "reply": "Document model training with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf173",
+      "title": "Review model training",
+      "kind": "checklist",
+      "reply": "Review model training for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf174",
+      "title": "Plan model training",
+      "kind": "coach",
+      "reply": "Plan model training as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf175",
+      "title": "Prepare model training",
+      "kind": "checklist",
+      "reply": "Prepare a model training handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "training",
+        "checkpoint",
+        "dataset",
+        "fine tuning",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact model training item and the source that owns it.",
+        "Inspect the rights-approved dataset, training run, checkpoint, and evaluation.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf176",
+      "title": "Understand data quality",
+      "kind": "define",
+      "reply": "This skill explains data quality in beginner-friendly language. Start with the source, schema, freshness, missingness, and provenance, then connect each concept to one concrete example.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf177",
+      "title": "Find data quality",
+      "kind": "workflow",
+      "reply": "To find the right data quality material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf178",
+      "title": "Check data quality",
+      "kind": "checklist",
+      "reply": "Check data quality using current evidence. Verify the source, schema, freshness, missingness, and provenance; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf179",
+      "title": "Test data quality",
+      "kind": "workflow",
+      "reply": "Test data quality with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf180",
+      "title": "Debug data quality",
+      "kind": "coach",
+      "reply": "Debug data quality by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf181",
+      "title": "Change data quality",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable data quality change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf182",
+      "title": "Document data quality",
+      "kind": "workflow",
+      "reply": "Document data quality with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf183",
+      "title": "Review data quality",
+      "kind": "checklist",
+      "reply": "Review data quality for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf184",
+      "title": "Plan data quality",
+      "kind": "coach",
+      "reply": "Plan data quality as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf185",
+      "title": "Prepare data quality",
+      "kind": "checklist",
+      "reply": "Prepare a data quality handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "data",
+        "CSV",
+        "JSON",
+        "dataset",
+        "schema",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact data quality item and the source that owns it.",
+        "Inspect the source, schema, freshness, missingness, and provenance.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf186",
+      "title": "Understand unit economics",
+      "kind": "define",
+      "reply": "This skill explains unit economics in beginner-friendly language. Start with the verified inputs, assumptions, and reconciled totals, then connect each concept to one concrete example.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf187",
+      "title": "Find unit economics",
+      "kind": "workflow",
+      "reply": "To find the right unit economics material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf188",
+      "title": "Check unit economics",
+      "kind": "checklist",
+      "reply": "Check unit economics using current evidence. Verify the verified inputs, assumptions, and reconciled totals; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf189",
+      "title": "Test unit economics",
+      "kind": "workflow",
+      "reply": "Test unit economics with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf190",
+      "title": "Debug unit economics",
+      "kind": "coach",
+      "reply": "Debug unit economics by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf191",
+      "title": "Change unit economics",
+      "kind": "workflow",
+      "reply": "Make a small, reviewable unit economics change. Preserve existing contracts, add a regression test, and ask before any irreversible action.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "change",
+        "edit",
+        "update"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Make the smallest change only after the owner approves it."
+      ],
+      "command": null,
+      "ask_yes": true
+    },
+    {
+      "id": "bf192",
+      "title": "Document unit economics",
+      "kind": "workflow",
+      "reply": "Document unit economics with the source path, purpose, expected behavior, verification command, and known limitations.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "document",
+        "write docs",
+        "README"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf193",
+      "title": "Review unit economics",
+      "kind": "checklist",
+      "reply": "Review unit economics for correctness, authorization, failure handling, and evidence quality before approving a change.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "review",
+        "safety",
+        "secure"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf194",
+      "title": "Plan unit economics",
+      "kind": "coach",
+      "reply": "Plan unit economics as small verified steps. Identify dependencies, the owner, acceptance criteria, and what must remain blocked.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "plan",
+        "next step",
+        "roadmap"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf195",
+      "title": "Prepare unit economics",
+      "kind": "checklist",
+      "reply": "Prepare a unit economics handoff that records the exact source, commit, work completed, tests run, and remaining blockers.",
+      "triggers": [
+        "budget",
+        "cost",
+        "revenue",
+        "ROI",
+        "handoff",
+        "summary",
+        "share"
+      ],
+      "steps": [
+        "Identify the exact unit economics item and the source that owns it.",
+        "Inspect the verified inputs, assumptions, and reconciled totals.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf196",
+      "title": "Understand robotics and simulation",
+      "kind": "define",
+      "reply": "This skill explains robotics and simulation in beginner-friendly language. Start with the safety envelope, sensor evidence, and simulation result, then connect each concept to one concrete example.",
+      "triggers": [
+        "robot",
+        "robotics",
+        "sensor",
+        "simulation",
+        "explain",
+        "what is",
+        "meaning"
+      ],
+      "steps": [
+        "Identify the exact robotics and simulation item and the source that owns it.",
+        "Inspect the safety envelope, sensor evidence, and simulation result.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf197",
+      "title": "Find robotics and simulation",
+      "kind": "workflow",
+      "reply": "To find the right robotics and simulation material, search for the named concept, inspect the owning source, and confirm that the file belongs to the current branch.",
+      "triggers": [
+        "robot",
+        "robotics",
+        "sensor",
+        "simulation",
+        "find",
+        "where is",
+        "locate"
+      ],
+      "steps": [
+        "Identify the exact robotics and simulation item and the source that owns it.",
+        "Inspect the safety envelope, sensor evidence, and simulation result.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf198",
+      "title": "Check robotics and simulation",
+      "kind": "checklist",
+      "reply": "Check robotics and simulation using current evidence. Verify the safety envelope, sensor evidence, and simulation result; do not treat a plan, catalog entry, or old green run as proof of current behavior.",
+      "triggers": [
+        "robot",
+        "robotics",
+        "sensor",
+        "simulation",
+        "check",
+        "status",
+        "verify"
+      ],
+      "steps": [
+        "Identify the exact robotics and simulation item and the source that owns it.",
+        "Inspect the safety envelope, sensor evidence, and simulation result.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf199",
+      "title": "Test robotics and simulation",
+      "kind": "workflow",
+      "reply": "Test robotics and simulation with the smallest reproducible case first, then run the relevant regression suite and preserve the exact result.",
+      "triggers": [
+        "robot",
+        "robotics",
+        "sensor",
+        "simulation",
+        "test",
+        "run tests",
+        "validate"
+      ],
+      "steps": [
+        "Identify the exact robotics and simulation item and the source that owns it.",
+        "Inspect the safety envelope, sensor evidence, and simulation result.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    },
+    {
+      "id": "bf200",
+      "title": "Debug robotics and simulation",
+      "kind": "coach",
+      "reply": "Debug robotics and simulation by reproducing the symptom, locating the first failing boundary, and changing only the responsible component.",
+      "triggers": [
+        "robot",
+        "robotics",
+        "sensor",
+        "simulation",
+        "debug",
+        "troubleshoot",
+        "root cause"
+      ],
+      "steps": [
+        "Identify the exact robotics and simulation item and the source that owns it.",
+        "Inspect the safety envelope, sensor evidence, and simulation result.",
+        "Use a read-only check first and record the result.",
+        "Keep the result evidence-based and preserve existing safeguards."
+      ],
+      "command": null,
+      "ask_yes": false
+    }
+  ]
+}
