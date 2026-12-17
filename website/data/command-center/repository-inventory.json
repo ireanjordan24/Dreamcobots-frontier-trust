@@ -713,7 +713,7 @@
       ".env.buddy-local.example"
     ]
   },
-  "source_sha256": "c75deeaf7c74946eac402b7212f986f30c8524fbd8b49036cbe33d95f18b07c9",
+  "source_sha256": "0a1d107020c201db43194e992aee913ceed9faf73441a75c0169d7482e333b03",
   "status": "implemented",
   "summary": {
     "secret_named_files": 1,
