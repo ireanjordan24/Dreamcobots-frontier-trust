@@ -10,6 +10,15 @@ class ActionsHealthAuditTest(unittest.TestCase):
         self.assertEqual(MAX_MAJOR["actions/checkout"], 7)
         self.assertEqual(MAX_MAJOR["actions/upload-pages-artifact"], 5)
 
+    def test_owner_pr_refreshes_canonical_calculator_and_learning_graph_outputs(self) -> None:
+        workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "actions-health.yml").read_text(encoding="utf-8")
+        self.assertIn("python3 tools/generate_buddy_bot_calculators.py", workflow)
+        self.assertIn("python3 tools/build_buddy_learning_os_connection_graph.py", workflow)
+        self.assertIn("config/generated/bot_calculators.json", workflow)
+        self.assertIn("website/data/bot-calculators.json", workflow)
+        self.assertIn("config/generated/buddy-learning-os-connections.json", workflow)
+        self.assertIn("website/data/buddy-learning-os-connections.json", workflow)
+
     def test_owner_pr_evidence_push_rebases_and_never_force_pushes(self) -> None:
         workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "actions-health.yml").read_text(encoding="utf-8")
         self.assertIn("for attempt in 1 2 3", workflow)
