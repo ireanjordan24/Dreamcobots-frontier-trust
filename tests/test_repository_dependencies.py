@@ -4,6 +4,7 @@ from pathlib import Path
 from tools.check_repository_dependencies import (
     audit_dependencies,
     declared_python_roots,
+    python_import_locations,
     standard_library_roots,
 )
 
@@ -22,6 +23,15 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
         roots, manifests = declared_python_roots()
         self.assertIn("requirements-tools.txt", manifests)
         self.assertIn("openpyxl", roots)
+
+    def test_undeclared_import_diagnostic_names_the_source_file(self, tmp_path=None) -> None:
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "example.py"
+            source.write_text("import runtime\\n", encoding="utf-8")
+            locations = python_import_locations([source])
+            self.assertEqual(locations["runtime"], [str(source)])
 
 
 class GeneratedSystemPackageSourceTests(unittest.TestCase):
