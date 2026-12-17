@@ -1502,6 +1502,7 @@
       "what_happens": [
         "Validate fleet catalog",
         "Validate fleet quality contracts",
+        "Regenerate deterministic fleet E2E evidence from the current runtime",
         "Execute bounded fleet E2E checks",
         "Verify routing/runtime contracts"
       ],
@@ -1775,7 +1776,11 @@
         "Validate repository test inventory",
         "Detect accidental secret-like strings",
         "Record changed-file risk signals",
+        "Checkout exact PR head",
+        "Detect dependency manifest changes",
+        "Enforce preventive gate",
         "Dependency review",
+        "Record no dependency changes",
         "Enforce preventive gate"
       ],
       "outputs": [
@@ -1793,12 +1798,12 @@
       "runtime_status": "unknown_until_run_evidence_loaded",
       "errors": [],
       "warnings": [],
-      "runner_jobs": 3,
+      "runner_jobs": 4,
       "controls": {
         "permissions_declared": true,
         "concurrency_declared": true,
         "job_timeouts_declared": 1,
-        "runner_jobs": 3,
+        "runner_jobs": 4,
         "artifacts_declared": false
       },
       "upgrades": [
@@ -2371,7 +2376,9 @@
       "goal": "security",
       "purpose": "Reduce security, dependency, and credential risk",
       "what_happens": [
-        "Review dependency changes"
+        "Detect dependency manifest changes",
+        "Review dependency changes",
+        "Record no dependency changes"
       ],
       "outputs": [
         "GitHub Actions run log"
@@ -3396,7 +3403,8 @@
       "what_happens": [
         "Checkout",
         "Ensure issue labels",
-        "Run failure triage"
+        "Run failure triage",
+        "Preserve failure signal without unsupported issue writes"
       ],
       "outputs": [
         "GitHub Actions run log"
@@ -3411,12 +3419,12 @@
       "runtime_status": "unknown_until_run_evidence_loaded",
       "errors": [],
       "warnings": [],
-      "runner_jobs": 1,
+      "runner_jobs": 2,
       "controls": {
         "permissions_declared": true,
         "concurrency_declared": true,
         "job_timeouts_declared": 1,
-        "runner_jobs": 1,
+        "runner_jobs": 2,
         "artifacts_declared": false
       },
       "upgrades": [
@@ -4157,6 +4165,7 @@
         "Audit bot division placement",
         "Audit all bots categories divisions and specialist agents",
         "Refresh derived repository registry after all generators",
+        "Regenerate current learning graph and calculator catalogs",
         "Run DreamCo Universal Verification Engine",
         "Save debugging evidence"
       ],

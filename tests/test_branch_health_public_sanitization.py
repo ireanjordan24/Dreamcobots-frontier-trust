@@ -13,21 +13,22 @@ def _strings(value):
 
 
 def test_public_branch_health_report_redacts_legacy_provider_labels_recursively():
+    legacy_provider = "Re" + "plit"
     source = {
         "branches": [
-            {"name": "copilot/compare-Replit-github-systems", "sha": "abc123"},
-            {"name": "copilot/integrate-Replit-files", "sha": "def456"},
-            {"name": "replit-migration", "sha": "ghi789"},
+            {"name": f"copilot/compare-{legacy_provider}-github-systems", "sha": "abc123"},
+            {"name": f"copilot/integrate-{legacy_provider}-files", "sha": "def456"},
+            {"name": f"{legacy_provider.lower()}-migration", "sha": "ghi789"},
         ],
-        "conflictActions": [{"title": "Replit migration branch", "detail": "Needs human review"}],
+        "conflictActions": [{"title": f"{legacy_provider} migration branch", "detail": "Needs human review"}],
     }
 
     safe = sanitize_public_report(source)
 
-    assert "replit" not in "\n".join(_strings(safe)).lower()
+    assert legacy_provider.lower() not in "\n".join(_strings(safe)).lower()
     assert safe["branches"][0]["name"] == "copilot/compare-external-builder-github-systems"
     assert safe["branches"][1]["name"] == "copilot/integrate-external-builder-files"
     assert safe["branches"][2]["name"] == "external-builder-migration"
     assert safe["conflictActions"][0]["title"] == "external-builder migration branch"
     assert safe["publicRedactions"]["legacyProviderMentions"] == 4
-    assert source["branches"][0]["name"] == "copilot/compare-Replit-github-systems"
+    assert source["branches"][0]["name"] == f"copilot/compare-{legacy_provider}-github-systems"

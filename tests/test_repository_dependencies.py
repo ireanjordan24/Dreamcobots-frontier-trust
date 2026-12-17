@@ -1,8 +1,10 @@
 import unittest
+from pathlib import Path
 
 from tools.check_repository_dependencies import (
     audit_dependencies,
     declared_python_roots,
+    python_import_locations,
     standard_library_roots,
 )
 
@@ -23,7 +25,30 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
         self.assertIn("openpyxl", roots)
 
 
+    def test_governed_node_tests_use_failure_visible_reporter(self) -> None:
+        package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
+        self.assertIn("--test-reporter=spec", package["scripts"]["test:governed"])
+
+    def test_undeclared_import_diagnostic_names_the_source_file(self, tmp_path=None) -> None:
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "example.py"
+            source.write_text("import runtime\\n", encoding="utf-8")
+            locations = python_import_locations([source])
+            self.assertEqual(locations["runtime"], [str(source)])
+
+
 class GeneratedSystemPackageSourceTests(unittest.TestCase):
+    def test_issue_intelligence_handles_disabled_issues_and_colon_label_names(self):
+        root = Path(__file__).resolve().parents[1]
+        workflow = (root / ".github" / "workflows" / "issue-intelligence.yml").read_text(encoding="utf-8")
+        triage = (root / "tools" / "issue_intelligence.py").read_text(encoding="utf-8")
+        self.assertIn("IFS='|' read -r name color description", workflow)
+        self.assertIn("github.event.repository.has_issues == true", workflow)
+        self.assertIn("github.event.repository.has_issues != true", workflow)
+        self.assertIn('repository.get("has_issues") is not True', triage)
+
     def test_branch_health_workflow_dispatch_contract_is_yaml_compatible(self):
         workflow = Path(__file__).resolve().parents[1] / ".github" / "workflows" / "branch-health-daily.yml"
         source = workflow.read_text(encoding="utf-8")

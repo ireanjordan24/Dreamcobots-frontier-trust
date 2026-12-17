@@ -66,6 +66,11 @@ def severity(conclusion, category, text):
 def main():
     repo = os.environ["GITHUB_REPOSITORY"]
     run_id = os.environ["RUN_ID"]
+    repository = gh_api(f"repos/{repo}")
+    if repository.get("has_issues") is not True:
+        print("Issue tracking unavailable: GitHub Issues are disabled; failure evidence remains in Actions.")
+        return
+
     run = gh_api(f"repos/{repo}/actions/runs/{run_id}")
     if run.get("name") == "Issue Intelligence":
         return

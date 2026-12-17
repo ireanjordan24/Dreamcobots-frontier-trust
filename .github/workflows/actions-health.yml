@@ -79,11 +79,13 @@ jobs:
       - name: Install locked Node dependencies for generated registries
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
         run: npm ci --ignore-scripts
-      - name: Regenerate canonical fleet and quality artifacts on owner PR
+      - name: Regenerate canonical fleet, quality, calculator, and learning graph artifacts on owner PR
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
         run: |
           npx tsx tools/generate_bot_fleet_catalog.ts
           npx tsx tools/generate_buddy_fleet_quality_program.ts
+          python3 tools/generate_buddy_bot_calculators.py
+          python3 tools/build_buddy_learning_os_connection_graph.py
       - name: Commit generated Actions health and prospectus evidence to owner PR branch
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
         env:
@@ -92,6 +94,8 @@ jobs:
           git add -f config/generated/actions-prospectus.json website/data/actions-prospectus.json
           git add -f config/master_bot_registry.json config/generated/bots.catalog.json website/data/bot-fleet-catalog.json website/data/buddy-routing-index.js website/data/bot-fleet reports/BOT_FLEET_PROSPECTUS.md
           git add -f config/generated/buddy_fleet_quality_program.json website/data/buddy-fleet-quality-program.js reports/BUDDY_FLEET_QUALITY_PROGRAM.md
+          git add -f config/generated/bot_calculators.json website/data/bot-calculators.json reports/BOT_CALCULATORS.md
+          git add -f config/generated/buddy-learning-os-connections.json website/data/buddy-learning-os-connections.json
           if git diff --cached --quiet; then
             echo "Actions health and prospectus evidence are already current."
             exit 0
@@ -99,7 +103,20 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: regenerate Actions health and prospectus evidence"
-          git push origin "HEAD:${HEAD_BRANCH}"
+          for attempt in 1 2 3; do
+            git fetch origin "${HEAD_BRANCH}"
+            if ! git rebase "origin/${HEAD_BRANCH}"; then
+              git rebase --abort || true
+              echo "Generated evidence conflicts with a newer PR head; refusing to force-push." >&2
+              exit 1
+            fi
+            if git push origin "HEAD:${HEAD_BRANCH}"; then
+              exit 0
+            fi
+            echo "PR branch advanced during publication; retrying with a fresh fetch (attempt ${attempt}/3)." >&2
+          done
+          echo "Could not publish generated evidence after three non-force attempts." >&2
+          exit 1
       - name: Verify Actions prospectus is current
         run: python3 tools/build_actions_prospectus.py --check
 

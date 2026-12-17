@@ -17,7 +17,7 @@ concurrency:
 jobs:
   triage:
     name: Triage completed workflow
-    if: ${{ github.event.workflow_run.conclusion == 'failure' }}
+    if: ${{ github.event.workflow_run.conclusion == 'failure' && github.event.repository.has_issues == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -31,19 +31,19 @@ jobs:
         run: |
           set -euo pipefail
           for spec in \
-            'ci-failure:B60205:GitHub Actions failure' \
-            'severity:high:D73A4A:High severity CI issue' \
-            'severity:medium:FBCA04:Medium severity CI issue' \
-            'severity:low:0E8A16:Low severity CI issue' \
-            'ci:dependency:5319E7:Dependency failure' \
-            'ci:test:5319E7:Test failure' \
-            'ci:lint:5319E7:Lint failure' \
-            'ci:build:5319E7:Build failure' \
-            'ci:configuration:5319E7:Configuration failure' \
-            'ci:permissions:5319E7:Permissions failure' \
-            'ci:timeout:5319E7:Timeout failure' \
-            'ci:workflow:5319E7:Workflow failure'; do
-            IFS=: read -r name color description <<< "$spec"
+            'ci-failure|B60205|GitHub Actions failure' \
+            'severity:high|D73A4A|High severity CI issue' \
+            'severity:medium|FBCA04|Medium severity CI issue' \
+            'severity:low|0E8A16|Low severity CI issue' \
+            'ci:dependency|5319E7|Dependency failure' \
+            'ci:test|5319E7|Test failure' \
+            'ci:lint|5319E7|Lint failure' \
+            'ci:build|5319E7|Build failure' \
+            'ci:configuration|5319E7|Configuration failure' \
+            'ci:permissions|5319E7|Permissions failure' \
+            'ci:timeout|5319E7|Timeout failure' \
+            'ci:workflow|5319E7|Workflow failure'; do
+            IFS='|' read -r name color description <<< "$spec"
             gh label create "$name" --color "$color" --description "$description" --force || true
           done
       - name: Run failure triage
@@ -52,3 +52,18 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           RUN_ID: ${{ github.event.workflow_run.id }}
         run: python3 tools/issue_intelligence.py
+
+  issue-tracking-unavailable:
+    name: Report unavailable issue tracking
+    if: ${{ github.event.workflow_run.conclusion == 'failure' && github.event.repository.has_issues != true }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Preserve failure signal without unsupported issue writes
+        run: |
+          {
+            echo "## Issue tracking unavailable"
+            echo "GitHub Issues are disabled or the workflow event did not confirm that Issues are enabled."
+            echo "No label or issue write was attempted. The failed workflow remains available in Actions and Gmail."
+            echo "Source run: ${{ github.event.workflow_run.html_url }}"
+            echo "Head SHA: ${{ github.event.workflow_run.head_sha }}"
+          } >> "$GITHUB_STEP_SUMMARY"
