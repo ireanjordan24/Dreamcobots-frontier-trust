@@ -1502,6 +1502,7 @@
       "what_happens": [
         "Validate fleet catalog",
         "Validate fleet quality contracts",
+        "Regenerate deterministic fleet E2E evidence from the current runtime",
         "Execute bounded fleet E2E checks",
         "Verify routing/runtime contracts"
       ],
@@ -4157,6 +4158,7 @@
         "Audit bot division placement",
         "Audit all bots categories divisions and specialist agents",
         "Refresh derived repository registry after all generators",
+        "Regenerate current learning graph and calculator catalogs",
         "Run DreamCo Universal Verification Engine",
         "Save debugging evidence"
       ],
