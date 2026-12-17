@@ -1,5 +1,6 @@
 import json
 import unittest
+from pathlib import Path
 
 from tools.audit_actions_health import MAX_MAJOR, OUT_JSON, PUBLIC_JSON, main
 
@@ -8,6 +9,13 @@ class ActionsHealthAuditTest(unittest.TestCase):
     def test_current_official_action_baseline_is_recognized(self) -> None:
         self.assertEqual(MAX_MAJOR["actions/checkout"], 7)
         self.assertEqual(MAX_MAJOR["actions/upload-pages-artifact"], 5)
+
+    def test_owner_pr_evidence_push_rebases_and_never_force_pushes(self) -> None:
+        workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "actions-health.yml").read_text(encoding="utf-8")
+        self.assertIn("for attempt in 1 2 3", workflow)
+        self.assertIn('git rebase "origin/${HEAD_BRANCH}"', workflow)
+        self.assertIn('git push origin "HEAD:${HEAD_BRANCH}"', workflow)
+        self.assertNotIn("git push --force", workflow)
 
     def test_all_workflows_pass_the_static_health_gate(self) -> None:
         result = main()
