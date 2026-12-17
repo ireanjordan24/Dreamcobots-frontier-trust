@@ -99,7 +99,20 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: regenerate Actions health and prospectus evidence"
-          git push origin "HEAD:${HEAD_BRANCH}"
+          for attempt in 1 2 3; do
+            git fetch origin "${HEAD_BRANCH}"
+            if ! git rebase "origin/${HEAD_BRANCH}"; then
+              git rebase --abort || true
+              echo "Generated evidence conflicts with a newer PR head; refusing to force-push." >&2
+              exit 1
+            fi
+            if git push origin "HEAD:${HEAD_BRANCH}"; then
+              exit 0
+            fi
+            echo "PR branch advanced during publication; retrying with a fresh fetch (attempt ${attempt}/3)." >&2
+          done
+          echo "Could not publish generated evidence after three non-force attempts." >&2
+          exit 1
       - name: Verify Actions prospectus is current
         run: python3 tools/build_actions_prospectus.py --check
 
