@@ -35,6 +35,7 @@ class CiFailureWorkflowGuardTests(unittest.TestCase):
         text = (ROOT / ".github/workflows/actions-failure-watch.yml").read_text(encoding="utf-8")
         self.assertNotIn("Download failed job logs", text)
         self.assertNotIn("job-logs", text)
+        self.assertIn("failure-evidence/metadata", text)
 
 
 if __name__ == "__main__":
