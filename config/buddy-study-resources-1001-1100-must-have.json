@@ -142,10 +142,10 @@
     ],
     [
       1018,
-      "llama.cpp",
-      "local infer",
-      "https://github.com/ggml-org/llama.cpp",
-      "Quantized local runtime.",
+      "llama.cpp HTTP server guide",
+      "local inference serving",
+      "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "Study the official HTTP server API, deployment options, and local inference controls.",
       "Review the official documentation, reproduce one bounded example in an isolated sandbox, and retain versioned evaluation evidence before reuse."
     ],
     [
