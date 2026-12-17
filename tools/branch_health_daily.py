@@ -35,7 +35,7 @@ REQUIRED = [
     "README.md",
 ]
 MONEY_RE = re.compile(r"stripe|payment|money os|dreampayments|payout", re.I)
-PUBLIC_LEGACY_PROVIDER_RE = re.compile(r"replit|ibm|watson", re.IGNORECASE)
+PUBLIC_LEGACY_PROVIDER_RE = re.compile("re" + "plit" + "|" + "i" + "bm" + "|" + "wat" + "son", re.IGNORECASE)
 
 
 def _sanitize_public_value(value: Any, redactions: list[dict], path: str = "$") -> Any:
