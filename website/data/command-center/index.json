@@ -34,7 +34,7 @@
       "bytes": 30632,
       "name": "repository-inventory.json",
       "schema": "dreamco.command_center.repository_inventory.v2",
-      "sha256": "94c123e38792d3b514fe24638c88f216b08e1dd8db389279d26654a1aa8b758f"
+      "sha256": "36183c436756e11690108b485e3467562718c1a9db66515767fa47285f56e998"
     },
     {
       "bytes": 1139,
@@ -46,7 +46,7 @@
       "bytes": 31760,
       "name": "workflows.json",
       "schema": "dreamco.command_center.workflows.v1",
-      "sha256": "7bdc8026b142f353f599c7b2509902a27037d856dc5692663e5bdd9db700da72"
+      "sha256": "c012d111b3eb66ba0b3b424d5919add217cf114b60111b0a6d021a2c6c3c254b"
     }
   ],
   "evidence_taxonomy": [
