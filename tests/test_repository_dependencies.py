@@ -25,6 +25,15 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
 
 
 class GeneratedSystemPackageSourceTests(unittest.TestCase):
+    def test_issue_intelligence_handles_disabled_issues_and_colon_label_names(self):
+        root = Path(__file__).resolve().parents[1]
+        workflow = (root / ".github" / "workflows" / "issue-intelligence.yml").read_text(encoding="utf-8")
+        triage = (root / "tools" / "issue_intelligence.py").read_text(encoding="utf-8")
+        self.assertIn("IFS='|' read -r name color description", workflow)
+        self.assertIn("github.event.repository.has_issues == true", workflow)
+        self.assertIn("github.event.repository.has_issues != true", workflow)
+        self.assertIn('repository.get("has_issues") is not True', triage)
+
     def test_branch_health_workflow_dispatch_contract_is_yaml_compatible(self):
         workflow = Path(__file__).resolve().parents[1] / ".github" / "workflows" / "branch-health-daily.yml"
         source = workflow.read_text(encoding="utf-8")
