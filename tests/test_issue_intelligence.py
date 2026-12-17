@@ -25,3 +25,17 @@ def test_issue_intelligence_workflow_parses_colon_labels_without_splitting_names
     assert "'severity:high|D73A4A|High severity CI issue'" in workflow
     assert "github.event.repository.has_issues == true" in workflow
     assert "github.event.repository.has_issues != true" in workflow
+
+def test_dependency_review_only_calls_dependency_graph_for_manifest_changes():
+    root = Path(__file__).resolve().parents[1]
+    paths = [
+        root / ".github" / "workflows" / "dependency-review.yml",
+        root / ".github" / "workflows" / "buddy-preventive-engineering.yml",
+    ]
+    for path in paths:
+        workflow = path.read_text(encoding="utf-8")
+        assert "Detect dependency manifest changes" in workflow
+        assert "actions/dependency-review-action@v5" in workflow
+        assert "steps.dependency-changes.outputs.changed == 'true'" in workflow
+        assert "No dependency manifests changed" in workflow
+
