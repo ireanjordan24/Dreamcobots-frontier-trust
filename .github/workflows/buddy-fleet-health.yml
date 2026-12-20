@@ -44,6 +44,8 @@ jobs:
         run: npm run buddy:fleet
       - name: Validate fleet quality contracts
         run: npm run buddy:fleet-quality
+      - name: Regenerate deterministic fleet E2E evidence from the current runtime
+        run: node --import tsx tools/run_bot_fleet_e2e.ts
       - name: Execute bounded fleet E2E checks
         run: npm run buddy:fleet:e2e
       - name: Verify routing/runtime contracts

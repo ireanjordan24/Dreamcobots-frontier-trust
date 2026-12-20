@@ -31,7 +31,7 @@
     "production_verified"
   ],
   "schema": "dreamco.command_center.system_health.v1",
-  "source_sha256": "786b303b566b9b397f5eeb7412941487568606024656d9ac4adf81b3dd06c86c",
+  "source_sha256": "1b711e2f093a85c2dc8e2cc45ec1ded7854758753bd9983e5e39ed640e53b225",
   "summary": {
     "generator_status": "sandbox_verified",
     "live_provider_checks": 0,

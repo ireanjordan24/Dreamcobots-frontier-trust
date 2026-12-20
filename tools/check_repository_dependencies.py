@@ -89,6 +89,27 @@ def scan_python_imports(files: list[Path]) -> tuple[set[str], list[str]]:
     return imports, syntax_errors
 
 
+def python_import_locations(files: list[Path]) -> dict[str, list[str]]:
+    """Map each top-level Python import to the files that import it."""
+    locations: dict[str, set[str]] = {}
+    for path in files:
+        try:
+            tree = ast.parse(path.read_text(encoding="utf-8"))
+        except SyntaxError:
+            continue
+        source = path.relative_to(ROOT).as_posix() if path.is_relative_to(ROOT) else str(path)
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                roots = {alias.name.split(".")[0] for alias in node.names}
+            elif isinstance(node, ast.ImportFrom) and node.level == 0 and node.module:
+                roots = {node.module.split(".")[0]}
+            else:
+                continue
+            for root in roots:
+                locations.setdefault(root, set()).add(source)
+    return {name: sorted(paths) for name, paths in locations.items()}
+
+
 def standard_library_roots() -> set[str]:
     roots = set(getattr(sys, "stdlib_module_names", ()))
     roots.update(sys.builtin_module_names)
@@ -160,6 +181,7 @@ def audit_dependencies() -> dict[str, Any]:
         name for name in imports - stdlib - local_roots
         if name.replace("-", "_").lower() not in declared_python
     )
+    import_locations = python_import_locations(files)
     if undeclared_python:
         errors.append(
             "Python imports require a declared environment manifest or repository-local package: "
@@ -180,6 +202,9 @@ def audit_dependencies() -> dict[str, Any]:
         "python_environment_manifests": python_manifests,
         "declared_python_dependencies": sorted(declared_python),
         "undeclared_python_imports": undeclared_python,
+        "undeclared_python_import_locations": {
+            name: import_locations.get(name, []) for name in undeclared_python
+        },
         "errors": errors,
         "boundary": "TypeScript resolution is verified by npm run check; optional provider credentials and external binaries are tested by their adapter suites.",
     }
