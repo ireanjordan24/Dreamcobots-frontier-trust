@@ -1,3 +1,19 @@
 {
-  "actions": []
+  "actions": [
+    {
+      "pr": 13,
+      "action": "resolution_pr",
+      "detail": "Resolved with Buddy-home-from-main, PR-unique files kept."
+    },
+    {
+      "pr": 12,
+      "action": "resolution_pr",
+      "detail": "Resolved with Buddy-home-from-main, PR-unique files kept."
+    },
+    {
+      "pr": 10,
+      "action": "resolution_pr",
+      "detail": "Resolved with Buddy-home-from-main, PR-unique files kept."
+    }
+  ]
 }
