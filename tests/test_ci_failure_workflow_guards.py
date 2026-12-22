@@ -37,6 +37,12 @@ class CiFailureWorkflowGuardTests(unittest.TestCase):
         self.assertNotIn("job-logs", text)
         self.assertIn("failure-evidence/metadata", text)
 
+    def test_dependency_review_workflow_has_balanced_manifest_detection_regex(self):
+        workflow = (ROOT / ".github/workflows/dependency-review.yml").read_text(encoding="utf-8")
+        self.assertIn('packages.lock.json)$"; then', workflow)
+        self.assertIn("requirements[^/]*\\.txt$", workflow)
+        self.assertNotIn("packages.lock.json); then", workflow)
+
     def test_preventive_engineering_workflow_keeps_dependency_review_job_complete(self):
         workflow = (ROOT / ".github/workflows/buddy-preventive-engineering.yml").read_text(encoding="utf-8")
         self.assertEqual(workflow.count("\n  summary:\n"), 1)
