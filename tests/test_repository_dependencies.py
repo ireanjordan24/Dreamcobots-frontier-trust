@@ -1,3 +1,4 @@
+import json
 import unittest
 from pathlib import Path
 
@@ -14,6 +15,10 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
         roots = standard_library_roots()
         for module in ("argparse", "json", "pathlib", "sysconfig", "unittest"):
             self.assertIn(module, roots)
+
+    def test_generated_compiled_bot_runtime_is_a_repository_local_package(self) -> None:
+        result = audit_dependencies()
+        self.assertNotIn("runtime", result["undeclared_python_imports"])
 
     def test_repository_dependency_audit_passes(self) -> None:
         result = audit_dependencies()
