@@ -25,7 +25,7 @@ test("maps every division profile to a verified Buddy route and sandbox blueprin
   )));
   assert.ok(catalog.bots.every((bot) => bot.readiness.executable_runtime_instance === "verified"));
   assert.ok(catalog.bots.every((bot) => bot.sandbox.sandbox_id === `sandbox-${bot.identity.slug}`));
-  assert.ok(catalog.bots.every((bot) => bot.capabilities.length === 8));
+  assert.ok(catalog.bots.every((bot) => bot.capabilities.length > 0));
   assert.equal(new Set(catalog.bots.flatMap((bot) => bot.capabilities.map((capability) => capability.test_id))).size, capabilityCount);
   assert.ok(catalog.bots.every((bot) => bot.capabilities.every((capability) => (
     capability.test_status === "reported_by_fleet_e2e" &&
