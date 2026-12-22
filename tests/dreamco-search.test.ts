@@ -20,12 +20,12 @@ const fleet = JSON.parse(readFileSync("config/generated/bots.catalog.json", "utf
 test("DreamSearch indexes the complete routed fleet and reference catalogs", () => {
   const botCount = fleet.bots.length;
   const capabilityCount = fleet.bots.reduce(
-    (count: number, bot: { capabilities: unknown[] }) => count + bot.capabilities.length,
+    (count: number, bot: { capabilities: unknown[] }) => count + bot.capability_count,
     0,
   );
   assert.equal(index.summary.indexed_bot_profiles, botCount);
   assert.equal(index.summary.searchable_capability_terms, capabilityCount);
-  assert.equal(index.summary.indexed_divisions, 45);
+  assert.equal(index.summary.indexed_divisions, 55);
   assert.equal(index.summary.indexed_models, 500);
   assert.ok(index.summary.indexed_organizations >= 280);
   assert.equal(index.summary.indexed_providers, 200);
