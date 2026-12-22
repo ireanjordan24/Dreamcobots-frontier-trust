@@ -22,7 +22,61 @@ jobs:
         id: dependency-changes
         shell: bash
         run: |
-          mapfile -t requirements_files < <(git ls-files | grep -E '(^|/)requirements[^/]*\.txt$' || true)
+          mapfile -t requirements_files < <(git ls-files | grep -E '(^|/)requirements[^/]*\.txt
+      - name: Set up Node for complete lockfile audit
+        if: steps.dependency-changes.outputs.changed == 'true'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Set up Python for requirements audit
+        if: steps.dependency-changes.outputs.changed == 'true'
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Probe GitHub dependency graph availability
+        id: dependency-graph
+        if: steps.dependency-changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/dependency-graph/compare/$BASE_SHA...$HEAD_SHA" >/dev/null 2>&1; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Review dependency changes with GitHub
+        if: steps.dependency-changes.outputs.changed == 'true' && steps.dependency-graph.outputs.available == 'true'
+        uses: actions/dependency-review-action@v5
+        with:
+          repo-token: ${{ github.token }}
+          fail-on-severity: high
+          comment-summary-in-pr: always
+      - name: Full dependency audit fallback when GitHub graph is unavailable
+        if: steps.dependency-changes.outputs.changed == 'true' && steps.dependency-graph.outputs.available != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -f package-lock.json ]; then
+            npm ci --ignore-scripts
+            npm audit --audit-level=low
+          fi
+          mapfile -t requirements_files < <(git ls-files | grep -E '(^|/)requirements[^/]*\\.txt$' || true)
+          if [ "${#requirements_files[@]}" -gt 0 ]; then
+            python -m pip install --disable-pip-version-check pip-audit
+            for manifest in "${requirements_files[@]}"; do
+              pip-audit -r "$manifest"
+            done
+          else
+            echo "No tracked Python requirements manifests changed; npm audit covers the changed package lock."
+          fi
+      - name: Record no dependency changes
+        if: steps.dependency-changes.outputs.changed != 'true'
+        run: echo "No dependency manifests changed; dependency review is not applicable for this PR." >> "$GITHUB_STEP_SUMMARY"
+ || true)
+          if [ "${#requirements_files[@]}" -gt 0 ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
