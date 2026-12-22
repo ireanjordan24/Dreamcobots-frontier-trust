@@ -37,6 +37,14 @@ class CiFailureWorkflowGuardTests(unittest.TestCase):
         self.assertNotIn("job-logs", text)
         self.assertIn("failure-evidence/metadata", text)
 
+    def test_preventive_engineering_workflow_keeps_dependency_review_job_complete(self):
+        workflow = (ROOT / ".github/workflows/buddy-preventive-engineering.yml").read_text(encoding="utf-8")
+        self.assertEqual(workflow.count("\n  summary:\n"), 1)
+        self.assertLess(workflow.index("  dependency_review:"), workflow.index("  summary:"))
+        self.assertIn('echo "changed=true" >> "$GITHUB_OUTPUT"', workflow)
+        self.assertIn("pip-audit -r", workflow)
+        self.assertIn("Record no dependency changes", workflow)
+
     def test_unified_benchmark_workflow_avoids_unrelated_fallback_and_secret_false_positives(self):
         text = (ROOT / ".github/workflows/dreamco-unified-system.yml").read_text(encoding="utf-8")
         self.assertIn("tools/run_optional_script.py tools/run_500_model_benchmarks.py", text)
