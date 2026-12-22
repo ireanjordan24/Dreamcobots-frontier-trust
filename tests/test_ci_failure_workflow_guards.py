@@ -35,6 +35,15 @@ class CiFailureWorkflowGuardTests(unittest.TestCase):
         text = (ROOT / ".github/workflows/actions-failure-watch.yml").read_text(encoding="utf-8")
         self.assertNotIn("Download failed job logs", text)
         self.assertNotIn("job-logs", text)
+        self.assertIn("failure-evidence/metadata", text)
+
+    def test_unified_benchmark_workflow_avoids_unrelated_fallback_and_secret_false_positives(self):
+        text = (ROOT / ".github/workflows/dreamco-unified-system.yml").read_text(encoding="utf-8")
+        self.assertIn("tools/run_optional_script.py tools/run_500_model_benchmarks.py", text)
+        self.assertNotIn("--fallback tools/run_everything_now.py", text)
+        self.assertIn("(?<![A-Za-z0-9])sk-", text)
+        self.assertIn("(?<![A-Za-z0-9])ghp_", text)
+        self.assertIn("(?<![A-Za-z0-9])github_pat_", text)
 
 
 if __name__ == "__main__":
