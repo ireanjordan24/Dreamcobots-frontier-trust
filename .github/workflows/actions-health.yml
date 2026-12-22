@@ -79,13 +79,16 @@ jobs:
       - name: Install locked Node dependencies for generated registries
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
         run: npm ci --ignore-scripts
-      - name: Regenerate canonical fleet, quality, calculator, and learning graph artifacts on owner PR
+      - name: Regenerate canonical fleet, quality, calculator, learning, E2E, and search artifacts on owner PR
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
         run: |
           npx tsx tools/generate_bot_fleet_catalog.ts
           npx tsx tools/generate_buddy_fleet_quality_program.ts
           python3 tools/generate_buddy_bot_calculators.py
           python3 tools/build_buddy_learning_os_connection_graph.py
+          npx tsx tools/generate_buddy_success_program.ts
+          node --import tsx tools/run_bot_fleet_e2e.ts
+          npx tsx tools/generate_dreamco_search_index.ts
       - name: Commit generated Actions health and prospectus evidence to owner PR branch
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
         env:
@@ -96,6 +99,10 @@ jobs:
           git add -f config/generated/buddy_fleet_quality_program.json website/data/buddy-fleet-quality-program.js reports/BUDDY_FLEET_QUALITY_PROGRAM.md
           git add -f config/generated/bot_calculators.json website/data/bot-calculators.json reports/BOT_CALCULATORS.md
           git add -f config/generated/buddy-learning-os-connections.json website/data/buddy-learning-os-connections.json
+          git add -f config/generated/actions-health-report.json website/data/actions-health-report.json reports/ACTIONS_HEALTH_REPORT.md
+          git add -f config/generated/buddy_success_program.json website/data/buddy-success-program.js reports/BUDDY_SUCCESS_PROGRAM.md
+          git add -f config/generated/dreamco_search_index.json website/data/dreamco-search-index.js reports/DREAMCO_SEARCH_INDEX.md
+          git add -f reports/BOT_FLEET_E2E.md website/data/bot-fleet-e2e.json website/data/buddy-capability-certifications.js website/data/bot-capability-tests
           if git diff --cached --quiet; then
             echo "Actions health and prospectus evidence are already current."
             exit 0
