@@ -68,7 +68,7 @@ jobs:
         id: dependency-changes
         shell: bash
         run: |
-          if git diff --name-only "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" | grep -Eq '(^|/)(package.json|package-lock.json|npm-shrinkwrap.json|requirements[^/]*\.txt|pyproject.toml|poetry.lock|Pipfile.lock|Cargo.toml|Cargo.lock|go.mod|go.sum|Gemfile.lock|composer.lock|packages.lock.json)$'; then
+          if git diff --name-only "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" | grep -Eq "(^|/)(package.json|package-lock.json|npm-shrinkwrap.json|requirements[^/]*\.txt|pyproject.toml|poetry.lock|Pipfile.lock|Cargo.toml|Cargo.lock|go.mod|go.sum|Gemfile.lock|composer.lock|packages.lock.json)$"; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
