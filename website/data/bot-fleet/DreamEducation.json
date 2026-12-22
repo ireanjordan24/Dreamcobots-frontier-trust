@@ -212,7 +212,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-79d5832191cdc707fec1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lesson-planner"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d4c80b7759e2d653e598",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lesson-planner"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a11bc6396368e2494e06",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lesson-planner"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-878fd66715a71bd64e7d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lesson-planner"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4367e983014fb2ab81e8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lesson-planner"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e0bdbcf69bd2307ccdba",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lesson-planner"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-29a48a8a67104d551a1c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lesson-planner"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7918853aa874c9af9779",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lesson-planner"
         }
       ],
@@ -619,7 +619,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2de0f5c8e55d6428dce2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#student-analytics"
         },
         {
@@ -627,7 +627,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-897e3b26d60cf4ad5c1d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#student-analytics"
         },
         {
@@ -635,7 +635,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bb3987d1c79f581abb61",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#student-analytics"
         },
         {
@@ -643,7 +643,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4ab4267d58d10b9a9e8d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#student-analytics"
         },
         {
@@ -651,7 +651,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f9930a8d02d60aa2886a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#student-analytics"
         },
         {
@@ -659,7 +659,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1cd797f1d809e6dc464e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#student-analytics"
         },
         {
@@ -667,7 +667,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-257e8558f222dc0d3c79",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#student-analytics"
         },
         {
@@ -675,7 +675,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f7355aeb6b843c569ef3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#student-analytics"
         }
       ],
@@ -1020,7 +1020,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f75c0f912e2ce87a7e0d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lms-integrator"
         },
         {
@@ -1028,7 +1028,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-70d766c05c347984dc96",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lms-integrator"
         },
         {
@@ -1036,7 +1036,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-507318c7ab4fb58367ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lms-integrator"
         },
         {
@@ -1044,7 +1044,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e69ef4c624d90a456ee8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lms-integrator"
         },
         {
@@ -1052,7 +1052,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-62ede2d736127e41d9b9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lms-integrator"
         },
         {
@@ -1060,7 +1060,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0bf543706f24c09cfd5a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lms-integrator"
         },
         {
@@ -1068,7 +1068,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-40d9811f2c7dcb6077de",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lms-integrator"
         },
         {
@@ -1076,7 +1076,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0c998c6bad135a8c7c8e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#lms-integrator"
         }
       ],
@@ -1433,7 +1433,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6445ad6322a2e183803f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#tutoring-matcher"
         },
         {
@@ -1441,7 +1441,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9dceaa4e91a3ad462a8c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#tutoring-matcher"
         },
         {
@@ -1449,7 +1449,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d12d149a09b67e01b2d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#tutoring-matcher"
         },
         {
@@ -1457,7 +1457,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fba1de650327cd9e9284",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#tutoring-matcher"
         },
         {
@@ -1465,7 +1465,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4f90467455e4d9b65cd7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#tutoring-matcher"
         },
         {
@@ -1473,7 +1473,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85ffbae3a2832a3ffb5a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#tutoring-matcher"
         },
         {
@@ -1481,7 +1481,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0b02f131125b09702c63",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#tutoring-matcher"
         },
         {
@@ -1489,7 +1489,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-142e7a2124a64661f810",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#tutoring-matcher"
         }
       ],
@@ -1834,7 +1834,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9a3d60436081f96dc004",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#curriculum-mapper"
         },
         {
@@ -1842,7 +1842,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5b899128f9a53517141e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#curriculum-mapper"
         },
         {
@@ -1850,7 +1850,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f6dabda00a262d19a13b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#curriculum-mapper"
         },
         {
@@ -1858,7 +1858,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2036ff143386c3223c3a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#curriculum-mapper"
         },
         {
@@ -1866,7 +1866,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0dbda9a1dc19e73f4436",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#curriculum-mapper"
         },
         {
@@ -1874,7 +1874,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5638b95593ea3eb25267",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#curriculum-mapper"
         },
         {
@@ -1882,7 +1882,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5849216db7eabb39da26",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#curriculum-mapper"
         },
         {
@@ -1890,7 +1890,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cef2f2156de2b0322d78",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#curriculum-mapper"
         }
       ],
@@ -2245,7 +2245,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fbfca5c1c564f88efa38",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#assessment-builder"
         },
         {
@@ -2253,7 +2253,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8892276abd7bc7b57d60",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#assessment-builder"
         },
         {
@@ -2261,7 +2261,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-64f91a03bd51fefafe66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#assessment-builder"
         },
         {
@@ -2269,7 +2269,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dcd315936fe1b8d96372",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#assessment-builder"
         },
         {
@@ -2277,7 +2277,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b231020b23ae9120085b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#assessment-builder"
         },
         {
@@ -2285,7 +2285,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20d78948519a6ef5f1f1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#assessment-builder"
         },
         {
@@ -2293,7 +2293,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-da312431931297193b7a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#assessment-builder"
         },
         {
@@ -2301,7 +2301,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d6347718e55c865f84f9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#assessment-builder"
         }
       ],
@@ -2644,7 +2644,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d14205793248ef5d5bfd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#iep-manager"
         },
         {
@@ -2652,7 +2652,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed355a5f31630fc3e4f1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#iep-manager"
         },
         {
@@ -2660,7 +2660,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3e5570981c65656f6e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#iep-manager"
         },
         {
@@ -2668,7 +2668,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2d5833d423a9fdd5c90d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#iep-manager"
         },
         {
@@ -2676,7 +2676,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a30f28137861e8085a3a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#iep-manager"
         },
         {
@@ -2684,7 +2684,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dec2790517e460c8d23f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#iep-manager"
         },
         {
@@ -2692,7 +2692,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4687fa260e528ffd670e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#iep-manager"
         },
         {
@@ -2700,7 +2700,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-193cf8dd815e73a284b4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#iep-manager"
         }
       ],
@@ -3045,7 +3045,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20c799c50942a05a9a6d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#classroom-behavior"
         },
         {
@@ -3053,7 +3053,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d6638e702689bd7c9ece",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#classroom-behavior"
         },
         {
@@ -3061,7 +3061,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-81892f404f8537d5eacc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#classroom-behavior"
         },
         {
@@ -3069,7 +3069,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-51d2cbfe1bba69134665",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#classroom-behavior"
         },
         {
@@ -3077,7 +3077,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d7e59d6385c055273f34",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#classroom-behavior"
         },
         {
@@ -3085,7 +3085,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43de41cdbfecf60684d5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#classroom-behavior"
         },
         {
@@ -3093,7 +3093,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5bcca05ec29389634530",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#classroom-behavior"
         },
         {
@@ -3101,7 +3101,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3c82c5d330a20bb926eb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#classroom-behavior"
         }
       ],
@@ -3450,7 +3450,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a823243ee5092838d0d3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#enrollment-forecast"
         },
         {
@@ -3458,7 +3458,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8dea903133d429bc7763",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#enrollment-forecast"
         },
         {
@@ -3466,7 +3466,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-51255af395fb2a810bfb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#enrollment-forecast"
         },
         {
@@ -3474,7 +3474,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f90fa36f2a48368b4913",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#enrollment-forecast"
         },
         {
@@ -3482,7 +3482,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-930edaa52c299c3188ae",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#enrollment-forecast"
         },
         {
@@ -3490,7 +3490,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9679744287fd960f8e13",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#enrollment-forecast"
         },
         {
@@ -3498,7 +3498,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-47b8f81c10b0039479c8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#enrollment-forecast"
         },
         {
@@ -3506,7 +3506,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0e33c2a6bdc653927aa4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#enrollment-forecast"
         }
       ],
@@ -3863,7 +3863,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7f6ab706540a69ee707a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#edtech-evaluator"
         },
         {
@@ -3871,7 +3871,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20b596f024b508e7ef47",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#edtech-evaluator"
         },
         {
@@ -3879,7 +3879,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ba78b36fb22dc69e5ff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#edtech-evaluator"
         },
         {
@@ -3887,7 +3887,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-03e3947e186bc88160b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#edtech-evaluator"
         },
         {
@@ -3895,7 +3895,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a3d506a9c98a242872ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#edtech-evaluator"
         },
         {
@@ -3903,7 +3903,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0017e5c9d8c0c18b4d9d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#edtech-evaluator"
         },
         {
@@ -3911,7 +3911,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7840a80ef511e66187c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#edtech-evaluator"
         },
         {
@@ -3919,7 +3919,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6b7c52dedd538fd02c54",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#edtech-evaluator"
         }
       ],
@@ -4264,7 +4264,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d84dc5af9e06644375e9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#grant-writer-edu"
         },
         {
@@ -4272,7 +4272,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4977ced42bb27be4187c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#grant-writer-edu"
         },
         {
@@ -4280,7 +4280,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5159098c7b205535d70c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#grant-writer-edu"
         },
         {
@@ -4288,7 +4288,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-73176abe2534d1314ff3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#grant-writer-edu"
         },
         {
@@ -4296,7 +4296,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d8c3f567fc31f7613a4d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#grant-writer-edu"
         },
         {
@@ -4304,7 +4304,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1c165f0cfa1e9070060c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#grant-writer-edu"
         },
         {
@@ -4312,7 +4312,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4408b018d2e253f7965b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#grant-writer-edu"
         },
         {
@@ -4320,7 +4320,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-94b283e6949fdae24abb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#grant-writer-edu"
         }
       ],
@@ -4665,7 +4665,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-702c8bcf7e458b2e324e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#parent-comm-hub"
         },
         {
@@ -4673,7 +4673,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ddb4e3b028bd075bc1e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#parent-comm-hub"
         },
         {
@@ -4681,7 +4681,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-540680e2df978272f2ef",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#parent-comm-hub"
         },
         {
@@ -4689,7 +4689,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-57909a84826b0c3b9888",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#parent-comm-hub"
         },
         {
@@ -4697,7 +4697,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-566b9950892669776fad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#parent-comm-hub"
         },
         {
@@ -4705,7 +4705,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cdaa0905134683e8cd56",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#parent-comm-hub"
         },
         {
@@ -4713,7 +4713,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f34e13a2dbe89600c78f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#parent-comm-hub"
         },
         {
@@ -4721,7 +4721,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ed6027dfa62a6e61821",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#parent-comm-hub"
         }
       ],
@@ -5066,7 +5066,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-94fded8d83d2f4fa900a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#district-analytics-elite"
         },
         {
@@ -5074,7 +5074,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7df359af3409e187e764",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#district-analytics-elite"
         },
         {
@@ -5082,7 +5082,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-62348240064fb1c07e79",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#district-analytics-elite"
         },
         {
@@ -5090,7 +5090,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5eb321175c2b1d24b2ee",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#district-analytics-elite"
         },
         {
@@ -5098,7 +5098,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-052bd4bae6a9b8b82f54",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#district-analytics-elite"
         },
         {
@@ -5106,7 +5106,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6872b81db56458f0e433",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#district-analytics-elite"
         },
         {
@@ -5114,7 +5114,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-367f5a00fd90b36c5ef4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#district-analytics-elite"
         },
         {
@@ -5122,7 +5122,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bc72d4377ec08062ffa8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#district-analytics-elite"
         }
       ],
@@ -5465,7 +5465,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-984eb7baa38ce4d1658f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#adaptive-learning"
         },
         {
@@ -5473,7 +5473,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-209156aa944cfcbe1012",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#adaptive-learning"
         },
         {
@@ -5481,7 +5481,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d42c853c997ca65a955c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#adaptive-learning"
         },
         {
@@ -5489,7 +5489,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2f870c9cf5241787688b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#adaptive-learning"
         },
         {
@@ -5497,7 +5497,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1f2802d1c134de147761",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#adaptive-learning"
         },
         {
@@ -5505,7 +5505,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-29dd7993892495f59fc0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#adaptive-learning"
         },
         {
@@ -5513,7 +5513,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-04cf08a2a9e2930b2028",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#adaptive-learning"
         },
         {
@@ -5521,7 +5521,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5c29276c0e9cea6d7fcc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#adaptive-learning"
         }
       ],
@@ -5880,7 +5880,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-29baa4b9caf151c04055",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#attendance-tracker"
         },
         {
@@ -5888,7 +5888,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7cd9fb5f322e0c773477",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#attendance-tracker"
         },
         {
@@ -5896,7 +5896,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a5dfe8af4c07f12d83a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#attendance-tracker"
         },
         {
@@ -5904,7 +5904,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-300a68804a8213ba75e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#attendance-tracker"
         },
         {
@@ -5912,7 +5912,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-00fa88823c50f17f9c24",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#attendance-tracker"
         },
         {
@@ -5920,7 +5920,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-53d64eee9f3701d91ad0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#attendance-tracker"
         },
         {
@@ -5928,7 +5928,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1ba3b1b6a2a9e0f694a6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#attendance-tracker"
         },
         {
@@ -5936,7 +5936,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-12d6292c1bb751ed8eee",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#attendance-tracker"
         }
       ],
@@ -6281,7 +6281,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7cbb48712f029cc86653",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#reading-level-ai"
         },
         {
@@ -6289,7 +6289,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eca7118a872f4119be70",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#reading-level-ai"
         },
         {
@@ -6297,7 +6297,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2050cfe5917c6bdc8518",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#reading-level-ai"
         },
         {
@@ -6305,7 +6305,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e019313e636b005b8a9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#reading-level-ai"
         },
         {
@@ -6313,7 +6313,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fcdb3ce2c5738354af12",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#reading-level-ai"
         },
         {
@@ -6321,7 +6321,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aa969e3a6820629f2894",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#reading-level-ai"
         },
         {
@@ -6329,7 +6329,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-64fe4ec04cfd54e8c607",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#reading-level-ai"
         },
         {
@@ -6337,7 +6337,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bbea2f82d4488f8b1874",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#reading-level-ai"
         }
       ],
@@ -6688,7 +6688,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a38f4d3b84e184cb8f18",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#professional-dev"
         },
         {
@@ -6696,7 +6696,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3e59e72c36b6fab09f51",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#professional-dev"
         },
         {
@@ -6704,7 +6704,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fa5fa77739104bec2125",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#professional-dev"
         },
         {
@@ -6712,7 +6712,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d28f54f53098adfc9fb2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#professional-dev"
         },
         {
@@ -6720,7 +6720,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e35897afc412bb84cb92",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#professional-dev"
         },
         {
@@ -6728,7 +6728,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-89ac56f8a23fb177bf19",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#professional-dev"
         },
         {
@@ -6736,7 +6736,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9a8c46a6f479f126171d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#professional-dev"
         },
         {
@@ -6744,7 +6744,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-931fbd1fe68b7306bca9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#professional-dev"
         }
       ],
@@ -7089,7 +7089,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c5cde212309fa00b2503",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#school-safety-ai"
         },
         {
@@ -7097,7 +7097,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43abc75573519822ec7c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#school-safety-ai"
         },
         {
@@ -7105,7 +7105,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a2b668f871a0b8273cce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#school-safety-ai"
         },
         {
@@ -7113,7 +7113,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a003defb9c2d4a8a4624",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#school-safety-ai"
         },
         {
@@ -7121,7 +7121,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a32b3a196b84e2335c4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#school-safety-ai"
         },
         {
@@ -7129,7 +7129,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dbeadaf586b5033aaa4c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#school-safety-ai"
         },
         {
@@ -7137,7 +7137,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-397c493f0029990d8478",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#school-safety-ai"
         },
         {
@@ -7145,7 +7145,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2363b34fc2ff39bfdd93",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#school-safety-ai"
         }
       ],
@@ -7494,7 +7494,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c69fcab9415ca3623b12",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#college-readiness"
         },
         {
@@ -7502,7 +7502,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c22b6cdcb4389b1c4e20",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#college-readiness"
         },
         {
@@ -7510,7 +7510,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f9df65353a7b86415ebf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#college-readiness"
         },
         {
@@ -7518,7 +7518,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8bb9fff02aa7f8e0b965",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#college-readiness"
         },
         {
@@ -7526,7 +7526,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6ddfb9ee0e0a2a090de3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#college-readiness"
         },
         {
@@ -7534,7 +7534,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab4bdd1c7746a82ca114",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#college-readiness"
         },
         {
@@ -7542,7 +7542,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6d1a8be9e881611e78bd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#college-readiness"
         },
         {
@@ -7550,7 +7550,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bec170ddf7ea4d9a11ff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#college-readiness"
         }
       ],
@@ -7901,7 +7901,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-470e781dc9a6b9165f50",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#substitute-mgr"
         },
         {
@@ -7909,7 +7909,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bbb94eab3e687d63a9e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#substitute-mgr"
         },
         {
@@ -7917,7 +7917,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-59278fa021fd36c645eb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#substitute-mgr"
         },
         {
@@ -7925,7 +7925,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ba69bb0c9fa08499277f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#substitute-mgr"
         },
         {
@@ -7933,7 +7933,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8f8155e972347d9bef63",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#substitute-mgr"
         },
         {
@@ -7941,7 +7941,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-084c3714214ae483cd02",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#substitute-mgr"
         },
         {
@@ -7949,7 +7949,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cea38824cc3c339dadb2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#substitute-mgr"
         },
         {
@@ -7957,7 +7957,7 @@
           "source": "App_bots/DreamEducation.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8e52a7c4f2fa1e40301c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEducation.json#substitute-mgr"
         }
       ],

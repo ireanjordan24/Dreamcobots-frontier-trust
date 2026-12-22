@@ -212,7 +212,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ac75e31e49fadc59f5ad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#salon-scheduler"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e3886c97bc436303e759",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#salon-scheduler"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-725428b82ecd641defbb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#salon-scheduler"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e684ce9365c0dac4227",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#salon-scheduler"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-25d2e9b1ff661d429d0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#salon-scheduler"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d9cb8d41ce5f19902755",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#salon-scheduler"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-838892ac6fae5ace005e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#salon-scheduler"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de8ca7424844f610a9d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#salon-scheduler"
         }
       ],
@@ -613,7 +613,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6b13d668e0355ce63f01",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#fitness-trainer"
         },
         {
@@ -621,7 +621,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6b635070140df868aeba",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#fitness-trainer"
         },
         {
@@ -629,7 +629,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0824307196f8a9169de",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#fitness-trainer"
         },
         {
@@ -637,7 +637,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4d0e7beba1dc8cee6a2d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#fitness-trainer"
         },
         {
@@ -645,7 +645,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bf74c58faf41fe9b514b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#fitness-trainer"
         },
         {
@@ -653,7 +653,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-18ac25b05b7494501e52",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#fitness-trainer"
         },
         {
@@ -661,7 +661,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fdf005961a2c14c5f427",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#fitness-trainer"
         },
         {
@@ -669,7 +669,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e7918791b533c5416391",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#fitness-trainer"
         }
       ],
@@ -1014,7 +1014,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4aefff8fc8f3db49a229",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-coach"
         },
         {
@@ -1022,7 +1022,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d4f972421207b05c134a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-coach"
         },
         {
@@ -1030,7 +1030,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8118cc33961208834f7e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-coach"
         },
         {
@@ -1038,7 +1038,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bbca03e1c1a83d6ff33d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-coach"
         },
         {
@@ -1046,7 +1046,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-562cd4854e1c2a44f464",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-coach"
         },
         {
@@ -1054,7 +1054,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-91a8df235fc70c1a1d75",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-coach"
         },
         {
@@ -1062,7 +1062,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-08922c5d89a083caae84",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-coach"
         },
         {
@@ -1070,7 +1070,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3af63cbae9ae07691e1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-coach"
         }
       ],
@@ -1411,7 +1411,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-932d01facdc5b9211b57",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#spa-manager"
         },
         {
@@ -1419,7 +1419,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-01484c8bfbd7abc77521",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#spa-manager"
         },
         {
@@ -1427,7 +1427,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ca0c1a69b5b9e375ecc6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#spa-manager"
         },
         {
@@ -1435,7 +1435,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c24a21103f36b06397b2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#spa-manager"
         },
         {
@@ -1443,7 +1443,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9ca1f3d64a2b01206feb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#spa-manager"
         },
         {
@@ -1451,7 +1451,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e3f8b97132edd0ad8405",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#spa-manager"
         },
         {
@@ -1459,7 +1459,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c98da09b0461c6c4065d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#spa-manager"
         },
         {
@@ -1467,7 +1467,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-422e231e339aacae2a50",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#spa-manager"
         }
       ],
@@ -1808,7 +1808,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d73a551052a6366240c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#cosmetology-license"
         },
         {
@@ -1816,7 +1816,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2ef53c89702924c27ac7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#cosmetology-license"
         },
         {
@@ -1824,7 +1824,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cfdf84fccd38be016981",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#cosmetology-license"
         },
         {
@@ -1832,7 +1832,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-21c9515c27e57bf76cac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#cosmetology-license"
         },
         {
@@ -1840,7 +1840,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-92371de9dcb8bdd353a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#cosmetology-license"
         },
         {
@@ -1848,7 +1848,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb862344f387674708c9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#cosmetology-license"
         },
         {
@@ -1856,7 +1856,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c6b7803904d01bb85885",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#cosmetology-license"
         },
         {
@@ -1864,7 +1864,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0b47f78b2d0b91eb6994",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#cosmetology-license"
         }
       ],
@@ -2206,7 +2206,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-18d49a5a7c99bd7d276b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#client-intake-care"
         },
         {
@@ -2214,7 +2214,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6426c5c5c5e9595552bd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#client-intake-care"
         },
         {
@@ -2222,7 +2222,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-885494fe2ccf5929d936",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#client-intake-care"
         },
         {
@@ -2230,7 +2230,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f85269c66e9837aa4b2e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#client-intake-care"
         },
         {
@@ -2238,7 +2238,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f9080a809048c6a533ff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#client-intake-care"
         },
         {
@@ -2246,7 +2246,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd8f11ac385ece21c90d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#client-intake-care"
         },
         {
@@ -2254,7 +2254,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cc4aa3fe8b9d6497f524",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#client-intake-care"
         },
         {
@@ -2262,7 +2262,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2691b12ef0260eaf27d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#client-intake-care"
         }
       ],
@@ -2601,7 +2601,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c07ffd0e137a10c1b7cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#retail-product-mgr"
         },
         {
@@ -2609,7 +2609,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8b4d29036ba13d4215f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#retail-product-mgr"
         },
         {
@@ -2617,7 +2617,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dc9aceb2d7456791329e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#retail-product-mgr"
         },
         {
@@ -2625,7 +2625,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-848a77da5b03cdce5744",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#retail-product-mgr"
         },
         {
@@ -2633,7 +2633,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-68c616c237bfbd1aae0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#retail-product-mgr"
         },
         {
@@ -2641,7 +2641,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d439571df2c952477dd9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#retail-product-mgr"
         },
         {
@@ -2649,7 +2649,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cacf7072a5fc46eb1909",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#retail-product-mgr"
         },
         {
@@ -2657,7 +2657,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d9b3bc2dc7f3e0ee4d8a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#retail-product-mgr"
         }
       ],
@@ -2998,7 +2998,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-699aca55f5347f99b1dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#membership-mgr-care"
         },
         {
@@ -3006,7 +3006,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7684cdbbc4480c5a816c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#membership-mgr-care"
         },
         {
@@ -3014,7 +3014,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ec3fae4de13f130fb897",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#membership-mgr-care"
         },
         {
@@ -3022,7 +3022,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6ab59c0e917e4a4280f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#membership-mgr-care"
         },
         {
@@ -3030,7 +3030,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9ee655aee4a2edeeb487",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#membership-mgr-care"
         },
         {
@@ -3038,7 +3038,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-278df35bcd6c14b9fbc8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#membership-mgr-care"
         },
         {
@@ -3046,7 +3046,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-625f10cffd5bc2faea84",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#membership-mgr-care"
         },
         {
@@ -3054,7 +3054,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a3f9f43dce25ab80d591",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#membership-mgr-care"
         }
       ],
@@ -3395,7 +3395,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6dea9af7488fae5dfdce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#class-scheduler"
         },
         {
@@ -3403,7 +3403,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13057d42cbe1ae4076bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#class-scheduler"
         },
         {
@@ -3411,7 +3411,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9b32d99f770fce91e747",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#class-scheduler"
         },
         {
@@ -3419,7 +3419,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-98dccef8bcd33b5a4208",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#class-scheduler"
         },
         {
@@ -3427,7 +3427,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5382a5a153b5503c6d8c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#class-scheduler"
         },
         {
@@ -3435,7 +3435,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7a233e6f8d2312e851aa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#class-scheduler"
         },
         {
@@ -3443,7 +3443,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5b48805598ae2668a838",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#class-scheduler"
         },
         {
@@ -3451,7 +3451,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7eb93319370f10f09bbd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#class-scheduler"
         }
       ],
@@ -3792,7 +3792,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4cc43d4b6eaaf0abfbec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#nutrition-planner"
         },
         {
@@ -3800,7 +3800,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-759f34616d8570868659",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#nutrition-planner"
         },
         {
@@ -3808,7 +3808,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bad354f9d5e446011806",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#nutrition-planner"
         },
         {
@@ -3816,7 +3816,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3a7dde977c15d8e4938a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#nutrition-planner"
         },
         {
@@ -3824,7 +3824,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e291abd88af91e10b55a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#nutrition-planner"
         },
         {
@@ -3832,7 +3832,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c4827bdd51a2c8acae2f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#nutrition-planner"
         },
         {
@@ -3840,7 +3840,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a64715930a3ba35124bf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#nutrition-planner"
         },
         {
@@ -3848,7 +3848,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-76b9c3a5a0d7b26cf421",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#nutrition-planner"
         }
       ],
@@ -4187,7 +4187,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85dcc4e1cc8ed3f33a64",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#barber-booking"
         },
         {
@@ -4195,7 +4195,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cabebc58f52fc6c5908f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#barber-booking"
         },
         {
@@ -4203,7 +4203,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-827586f711680c401f55",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#barber-booking"
         },
         {
@@ -4211,7 +4211,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f6e380a3f00453126ae7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#barber-booking"
         },
         {
@@ -4219,7 +4219,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ec324b02aaca90125bc2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#barber-booking"
         },
         {
@@ -4227,7 +4227,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d8483009df77dea7bb27",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#barber-booking"
         },
         {
@@ -4235,7 +4235,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-86baf266a03b1629fa58",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#barber-booking"
         },
         {
@@ -4243,7 +4243,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f24d5d388ee91f89f7af",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#barber-booking"
         }
       ],
@@ -4588,7 +4588,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85ce8664ebab28df98f4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#med-spa-mgr"
         },
         {
@@ -4596,7 +4596,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-19a2899a472cd942bcd8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#med-spa-mgr"
         },
         {
@@ -4604,7 +4604,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ff35e99251c399e447bf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#med-spa-mgr"
         },
         {
@@ -4612,7 +4612,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-939cff94de9a8b95f3f3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#med-spa-mgr"
         },
         {
@@ -4620,7 +4620,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-483c5640dd3df556adb1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#med-spa-mgr"
         },
         {
@@ -4628,7 +4628,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-adf7f47bd60c1b9d3bff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#med-spa-mgr"
         },
         {
@@ -4636,7 +4636,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a58cfe53e98c5316337b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#med-spa-mgr"
         },
         {
@@ -4644,7 +4644,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-84292cece3e5c72d2708",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#med-spa-mgr"
         }
       ],
@@ -4984,7 +4984,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8765ce3727f937205df6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#personal-care-analytics-elite"
         },
         {
@@ -4992,7 +4992,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-371a5072f8597e7ef298",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#personal-care-analytics-elite"
         },
         {
@@ -5000,7 +5000,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-04558ffbdb3f3c455b17",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#personal-care-analytics-elite"
         },
         {
@@ -5008,7 +5008,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b72ce5a8c1193858dabf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#personal-care-analytics-elite"
         },
         {
@@ -5016,7 +5016,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a600b490e003f05ab571",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#personal-care-analytics-elite"
         },
         {
@@ -5024,7 +5024,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-be65b809ee54b3ed4f13",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#personal-care-analytics-elite"
         },
         {
@@ -5032,7 +5032,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-912dcfb449cea92aca5c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#personal-care-analytics-elite"
         },
         {
@@ -5040,7 +5040,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3154863004340991d034",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#personal-care-analytics-elite"
         }
       ],
@@ -5379,7 +5379,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f46ce716be552da0b4b1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-retreat"
         },
         {
@@ -5387,7 +5387,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f400a90e5ffd1cefb918",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-retreat"
         },
         {
@@ -5395,7 +5395,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a76337957980b7fa2923",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-retreat"
         },
         {
@@ -5403,7 +5403,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7de9c0b0cde195339f72",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-retreat"
         },
         {
@@ -5411,7 +5411,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e87e52dc8430b69627c7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-retreat"
         },
         {
@@ -5419,7 +5419,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-740291b98b2e59a67605",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-retreat"
         },
         {
@@ -5427,7 +5427,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-39603e6e375720dc581f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-retreat"
         },
         {
@@ -5435,7 +5435,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fff3394e135cf5a5f33a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#wellness-retreat"
         }
       ],
@@ -5780,7 +5780,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a7210a00800c36baff58",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#skincare-routine"
         },
         {
@@ -5788,7 +5788,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-00dafd177fa09f1d327d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#skincare-routine"
         },
         {
@@ -5796,7 +5796,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d1165e1e074ea5a951fe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#skincare-routine"
         },
         {
@@ -5804,7 +5804,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1f137d670cf5e22332e8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#skincare-routine"
         },
         {
@@ -5812,7 +5812,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b751120e55c8eb04f119",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#skincare-routine"
         },
         {
@@ -5820,7 +5820,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-534e59721bee5533bf77",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#skincare-routine"
         },
         {
@@ -5828,7 +5828,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d7882bc7af2973f8f75",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#skincare-routine"
         },
         {
@@ -5836,7 +5836,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bfde5a1914c31c69d9e3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#skincare-routine"
         }
       ],
@@ -6175,7 +6175,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c17506618bc12259e7bd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#workout-timer"
         },
         {
@@ -6183,7 +6183,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-299a6f39720ab8499d15",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#workout-timer"
         },
         {
@@ -6191,7 +6191,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5b1bbdf2806ac33bdff2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#workout-timer"
         },
         {
@@ -6199,7 +6199,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3544a6d217e2513ba32",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#workout-timer"
         },
         {
@@ -6207,7 +6207,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-74f158835e3f07fcfebf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#workout-timer"
         },
         {
@@ -6215,7 +6215,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8fc0f791e961849e2307",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#workout-timer"
         },
         {
@@ -6223,7 +6223,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dc877b2c2d6844a13c4e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#workout-timer"
         },
         {
@@ -6231,7 +6231,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7856db01cd1dc2791ba0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#workout-timer"
         }
       ],
@@ -6570,7 +6570,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7a6754a82c780291c54e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hair-color-formula"
         },
         {
@@ -6578,7 +6578,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3d19067a9b28140578c5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hair-color-formula"
         },
         {
@@ -6586,7 +6586,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1e118b8b7f11afe1db22",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hair-color-formula"
         },
         {
@@ -6594,7 +6594,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-22747b69b27cf60bfc9d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hair-color-formula"
         },
         {
@@ -6602,7 +6602,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5030c1ff1ca9d4854ff4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hair-color-formula"
         },
         {
@@ -6610,7 +6610,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed7984f90e02275e3dca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hair-color-formula"
         },
         {
@@ -6618,7 +6618,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d12699d19d714db0ef6c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hair-color-formula"
         },
         {
@@ -6626,7 +6626,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-72bca748c599fb82a92a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hair-color-formula"
         }
       ],
@@ -6965,7 +6965,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-209d75aa1e624fbdc5b9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#massage-therapist"
         },
         {
@@ -6973,7 +6973,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b8c033785c2fcddcc618",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#massage-therapist"
         },
         {
@@ -6981,7 +6981,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e7b5fe62ab37b17faa0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#massage-therapist"
         },
         {
@@ -6989,7 +6989,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-63e5171c55f765b7256c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#massage-therapist"
         },
         {
@@ -6997,7 +6997,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8207f77d2ecf60a2b4ed",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#massage-therapist"
         },
         {
@@ -7005,7 +7005,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-89db130b6aa9f4010cfc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#massage-therapist"
         },
         {
@@ -7013,7 +7013,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b900decc155f6143c047",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#massage-therapist"
         },
         {
@@ -7021,7 +7021,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-07b8a4fc334be0772796",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#massage-therapist"
         }
       ],
@@ -7367,7 +7367,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f97cb7799720be70fccb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#yoga-studio"
         },
         {
@@ -7375,7 +7375,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f4f021b7fd34acfcc38",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#yoga-studio"
         },
         {
@@ -7383,7 +7383,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d36d76536f88f243aeaf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#yoga-studio"
         },
         {
@@ -7391,7 +7391,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f180bab456351c3c3b96",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#yoga-studio"
         },
         {
@@ -7399,7 +7399,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0b526dd8066efe3ee066",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#yoga-studio"
         },
         {
@@ -7407,7 +7407,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f9e4c6835e922a9011a6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#yoga-studio"
         },
         {
@@ -7415,7 +7415,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7b53197d3899af80af6f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#yoga-studio"
         },
         {
@@ -7423,7 +7423,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d2b5785f47bc5c07896a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#yoga-studio"
         }
       ],
@@ -7769,7 +7769,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a1e51aa7fff3dc42aca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#beauty-school"
         },
         {
@@ -7777,7 +7777,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2efb269bc4f104325bbd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#beauty-school"
         },
         {
@@ -7785,7 +7785,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3238cc105dca7b8b61dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#beauty-school"
         },
         {
@@ -7793,7 +7793,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-788cb6a436fd6d984f17",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#beauty-school"
         },
         {
@@ -7801,7 +7801,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d3fb89cc91f7c30ca05",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#beauty-school"
         },
         {
@@ -7809,7 +7809,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-61f49b9d7ae995273a3d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#beauty-school"
         },
         {
@@ -7817,7 +7817,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cbb746f274540e8c9229",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#beauty-school"
         },
         {
@@ -7825,7 +7825,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20f0970507f07c64f811",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#beauty-school"
         }
       ],
@@ -8172,7 +8172,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-47af2ea0fd014d252cfd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#education-app-bot"
         },
         {
@@ -8180,7 +8180,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4ddedec156a527844de7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#education-app-bot"
         },
         {
@@ -8188,7 +8188,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2239f62d9f8aae1098ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#education-app-bot"
         },
         {
@@ -8196,7 +8196,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-190f0ad0499c95d5a2d2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#education-app-bot"
         },
         {
@@ -8204,7 +8204,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2212d63293968c2186ae",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#education-app-bot"
         },
         {
@@ -8212,7 +8212,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3071f82e5a6f4c3f2335",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#education-app-bot"
         },
         {
@@ -8220,7 +8220,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4ad18180b7bf8598df7c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#education-app-bot"
         },
         {
@@ -8228,7 +8228,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-04f1092d82957069aae0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#education-app-bot"
         }
       ],
@@ -8591,7 +8591,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-369dfcabbe811d6f54c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#food-drink-app-bot"
         },
         {
@@ -8599,7 +8599,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab598a82f60af3c1a89c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#food-drink-app-bot"
         },
         {
@@ -8607,7 +8607,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66a274f0ca17bdbaa8ea",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#food-drink-app-bot"
         },
         {
@@ -8615,7 +8615,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5a41dc2036a5d4862bc6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#food-drink-app-bot"
         },
         {
@@ -8623,7 +8623,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dcb987d38fbbacd6f149",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#food-drink-app-bot"
         },
         {
@@ -8631,7 +8631,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-285fe970189af75faffb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#food-drink-app-bot"
         },
         {
@@ -8639,7 +8639,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-98105e6b3805247df943",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#food-drink-app-bot"
         },
         {
@@ -8647,7 +8647,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b985acdcc8931ff334f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#food-drink-app-bot"
         }
       ],
@@ -8992,7 +8992,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0c3eb51580ea8a2ebe2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#health-fitness-app-bot"
         },
         {
@@ -9000,7 +9000,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-367374626ee68d1318fc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#health-fitness-app-bot"
         },
         {
@@ -9008,7 +9008,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-429bf92efc618103be93",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#health-fitness-app-bot"
         },
         {
@@ -9016,7 +9016,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d8d02e1948e77cb359b1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#health-fitness-app-bot"
         },
         {
@@ -9024,7 +9024,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3fcb262952ac8d096f52",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#health-fitness-app-bot"
         },
         {
@@ -9032,7 +9032,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b67d34049280a728269a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#health-fitness-app-bot"
         },
         {
@@ -9040,7 +9040,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0335182b762abff933d3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#health-fitness-app-bot"
         },
         {
@@ -9048,7 +9048,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b0aee433a0cc9ba31e2b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#health-fitness-app-bot"
         }
       ],
@@ -9400,7 +9400,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-74bf50129588c4b3424a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#kids-family-app-bot"
         },
         {
@@ -9408,7 +9408,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-81fe35dc87f94b2f1c6a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#kids-family-app-bot"
         },
         {
@@ -9416,7 +9416,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e26674630416b64ce324",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#kids-family-app-bot"
         },
         {
@@ -9424,7 +9424,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b4bf224891619b1206ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#kids-family-app-bot"
         },
         {
@@ -9432,7 +9432,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-df9a50bc5c0a30e820dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#kids-family-app-bot"
         },
         {
@@ -9440,7 +9440,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c6afe47f6fd36b2bffa7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#kids-family-app-bot"
         },
         {
@@ -9448,7 +9448,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-054253a8177c6508b98d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#kids-family-app-bot"
         },
         {
@@ -9456,7 +9456,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a08f204f114d1425feb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#kids-family-app-bot"
         }
       ],
@@ -9819,7 +9819,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e6663cbfb63e8951b209",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#lifestyle-app-bot"
         },
         {
@@ -9827,7 +9827,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-49ac4be51c7c51be8412",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#lifestyle-app-bot"
         },
         {
@@ -9835,7 +9835,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e9f88c1bfa5db16ceb47",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#lifestyle-app-bot"
         },
         {
@@ -9843,7 +9843,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f4b229d8665513db24e4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#lifestyle-app-bot"
         },
         {
@@ -9851,7 +9851,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab77b16b6476a14e3e5f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#lifestyle-app-bot"
         },
         {
@@ -9859,7 +9859,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd247697860e3e292151",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#lifestyle-app-bot"
         },
         {
@@ -9867,7 +9867,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cdd3c24388ede88bf68a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#lifestyle-app-bot"
         },
         {
@@ -9875,7 +9875,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6ce0e6a6551f9b98342e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#lifestyle-app-bot"
         }
       ],
@@ -10223,7 +10223,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43515732ad2b74d2a19c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resource-eligibility-bot"
         },
         {
@@ -10231,7 +10231,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-72514bf21d24ca85891b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resource-eligibility-bot"
         },
         {
@@ -10239,7 +10239,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e4d556d90e050c44cd81",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resource-eligibility-bot"
         },
         {
@@ -10247,7 +10247,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-924a8eb516e554eb3ce6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resource-eligibility-bot"
         },
         {
@@ -10255,7 +10255,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-909b20121e3e9282e874",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resource-eligibility-bot"
         },
         {
@@ -10263,7 +10263,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e9fa2ab1aecc810a9eb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resource-eligibility-bot"
         },
         {
@@ -10271,7 +10271,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cd15f57bbb8226c4f74d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resource-eligibility-bot"
         },
         {
@@ -10279,7 +10279,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-25386dfeaa561abe996c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resource-eligibility-bot"
         }
       ],
@@ -10631,7 +10631,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1435c483136f165f5477",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#job-application-bot"
         },
         {
@@ -10639,7 +10639,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-771ab97cf56a4e5fc089",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#job-application-bot"
         },
         {
@@ -10647,7 +10647,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bdd9760de4fe2aadb747",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#job-application-bot"
         },
         {
@@ -10655,7 +10655,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-54a330e7f99b2166904c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#job-application-bot"
         },
         {
@@ -10663,7 +10663,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-62631d1e4c6c5bbaf244",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#job-application-bot"
         },
         {
@@ -10671,7 +10671,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ee88f311d967e276bcd8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#job-application-bot"
         },
         {
@@ -10679,7 +10679,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9ad92c2ccd4dd9b4b0a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#job-application-bot"
         },
         {
@@ -10687,7 +10687,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-68298ea0bd93a6abde1f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#job-application-bot"
         }
       ],
@@ -11032,7 +11032,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0df5ff1c33bca9691932",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#home-buyer-bot"
         },
         {
@@ -11040,7 +11040,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0716813b0a3896eca328",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#home-buyer-bot"
         },
         {
@@ -11048,7 +11048,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d6687c334f0eaae23959",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#home-buyer-bot"
         },
         {
@@ -11056,7 +11056,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dc63034fd00a23e1937c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#home-buyer-bot"
         },
         {
@@ -11064,7 +11064,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1f7774316a6e51c05dfc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#home-buyer-bot"
         },
         {
@@ -11072,7 +11072,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-543d7f2375a87cfd4d2e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#home-buyer-bot"
         },
         {
@@ -11080,7 +11080,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4c89da37363b8d8ac755",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#home-buyer-bot"
         },
         {
@@ -11088,7 +11088,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f1eb9c5ecf21aa1effca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#home-buyer-bot"
         }
       ],
@@ -11433,7 +11433,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-870920ed4b1b9a4cdec4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hustle-finder-bot"
         },
         {
@@ -11441,7 +11441,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2d26aee255e123339e2f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hustle-finder-bot"
         },
         {
@@ -11449,7 +11449,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30037e77f1c5c058ed6e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hustle-finder-bot"
         },
         {
@@ -11457,7 +11457,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c58c8d8fc88bd7bd87fe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hustle-finder-bot"
         },
         {
@@ -11465,7 +11465,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ac72db253072c2836af4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hustle-finder-bot"
         },
         {
@@ -11473,7 +11473,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-069113caff053afb86fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hustle-finder-bot"
         },
         {
@@ -11481,7 +11481,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-25e02d40f06ff8bb605a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hustle-finder-bot"
         },
         {
@@ -11489,7 +11489,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-75e260be4a5aa9d528f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#hustle-finder-bot"
         }
       ],
@@ -11828,7 +11828,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2d6fb67ab336e44095fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resume-builder-bot"
         },
         {
@@ -11836,7 +11836,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd5cbfa4b0f4bc01c318",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resume-builder-bot"
         },
         {
@@ -11844,7 +11844,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e123cdeea28c13ea346e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resume-builder-bot"
         },
         {
@@ -11852,7 +11852,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-72429974cff346d2c1b3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resume-builder-bot"
         },
         {
@@ -11860,7 +11860,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7c9d64e883ef0cd90692",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resume-builder-bot"
         },
         {
@@ -11868,7 +11868,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-26ad5094c96053df73d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resume-builder-bot"
         },
         {
@@ -11876,7 +11876,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de45b6930790e70298d5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resume-builder-bot"
         },
         {
@@ -11884,7 +11884,7 @@
           "source": "App_bots/DreamPersonalCare.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dae92481e9b21f0aaedb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamPersonalCare.json#resume-builder-bot"
         }
       ],

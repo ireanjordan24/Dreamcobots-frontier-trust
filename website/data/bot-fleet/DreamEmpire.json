@@ -214,7 +214,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f5651b22eb586f94f6af",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#empire-monitor"
         },
         {
@@ -222,7 +222,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1a1e2add9ccc8a526cfa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#empire-monitor"
         },
         {
@@ -230,7 +230,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f474c3c10b2904d677e8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#empire-monitor"
         },
         {
@@ -238,7 +238,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-86d13e7277ea7628d278",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#empire-monitor"
         },
         {
@@ -246,7 +246,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b52ff5407f4387894dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#empire-monitor"
         },
         {
@@ -254,7 +254,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f5dc086eaef4b3d12511",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#empire-monitor"
         },
         {
@@ -262,7 +262,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-016e160710c9200cca34",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#empire-monitor"
         },
         {
@@ -270,7 +270,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb4671f8dbddc2f32493",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#empire-monitor"
         }
       ],
@@ -654,7 +654,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb934966e627e4c96df1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#revenue-optimizer"
         },
         {
@@ -662,7 +662,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c92db3113cf724ecf4e1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#revenue-optimizer"
         },
         {
@@ -670,7 +670,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fd8717829678a61427b1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#revenue-optimizer"
         },
         {
@@ -678,7 +678,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3fc9a41aed67f741d342",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#revenue-optimizer"
         },
         {
@@ -686,7 +686,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dde1b19cc7b0d04e4c53",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#revenue-optimizer"
         },
         {
@@ -694,7 +694,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c19d44dbee127ac834e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#revenue-optimizer"
         },
         {
@@ -702,7 +702,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a36dcbc1bd647238c9ad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#revenue-optimizer"
         },
         {
@@ -710,7 +710,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e42a57188d125e41688b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#revenue-optimizer"
         }
       ],
@@ -1063,7 +1063,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-085acd4ed10e2bcf3a6a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#auto-scaler"
         },
         {
@@ -1071,7 +1071,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b58597fa94caa3c6a6f3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#auto-scaler"
         },
         {
@@ -1079,7 +1079,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a166ef1fe2c9bfeedde7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#auto-scaler"
         },
         {
@@ -1087,7 +1087,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d59eb7abde261364e52b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#auto-scaler"
         },
         {
@@ -1095,7 +1095,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-553b545912f6393afdb3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#auto-scaler"
         },
         {
@@ -1103,7 +1103,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-097a02ebdb72cc805bb6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#auto-scaler"
         },
         {
@@ -1111,7 +1111,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ba1aedd659c20f5daa0d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#auto-scaler"
         },
         {
@@ -1119,7 +1119,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d9667bc2d9b2ee1bdae",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#auto-scaler"
         }
       ],
@@ -1479,7 +1479,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de724272ab3bbd52c928",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#whitelabel-empire"
         },
         {
@@ -1487,7 +1487,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4196f9712ce97266d895",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#whitelabel-empire"
         },
         {
@@ -1495,7 +1495,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a4af648b41f2006651b6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#whitelabel-empire"
         },
         {
@@ -1503,7 +1503,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb3f8494ac593105cbca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#whitelabel-empire"
         },
         {
@@ -1511,7 +1511,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ff9b8890845b0007b263",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#whitelabel-empire"
         },
         {
@@ -1519,7 +1519,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-23ff5adb451d84e0e335",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#whitelabel-empire"
         },
         {
@@ -1527,7 +1527,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d8453e86568e95c80bee",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#whitelabel-empire"
         },
         {
@@ -1535,7 +1535,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1649a57e44a85b02d31e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#whitelabel-empire"
         }
       ],
@@ -1926,7 +1926,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-01cecbb55b79089692be",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#investor-report-empire"
         },
         {
@@ -1934,7 +1934,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-990da37f8192a75fac24",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#investor-report-empire"
         },
         {
@@ -1942,7 +1942,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ffbed8fe410bcd6b2d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#investor-report-empire"
         },
         {
@@ -1950,7 +1950,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6612edf75e8c0a74f957",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#investor-report-empire"
         },
         {
@@ -1958,7 +1958,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-05e1fdc5814427dc551a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#investor-report-empire"
         },
         {
@@ -1966,7 +1966,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7a58809d2f34eeecd9de",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#investor-report-empire"
         },
         {
@@ -1974,7 +1974,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-981dd36741f3ffece3e1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#investor-report-empire"
         },
         {
@@ -1982,7 +1982,7 @@
           "source": "App_bots/DreamEmpire.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c30ddb359d34be7281fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamEmpire.json#investor-report-empire"
         }
       ],

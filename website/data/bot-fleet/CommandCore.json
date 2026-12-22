@@ -210,7 +210,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3b014dd6437899193009",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#dreambot"
         },
         {
@@ -218,7 +218,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15de2751e8f05c7436d9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#dreambot"
         },
         {
@@ -226,7 +226,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0441d2fa299abedc0ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#dreambot"
         },
         {
@@ -234,7 +234,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f1e291140ea26c42f02d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#dreambot"
         },
         {
@@ -242,7 +242,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8bfe2e8f98ebe20a8977",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#dreambot"
         },
         {
@@ -250,7 +250,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4686e5485cf57d19217b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#dreambot"
         },
         {
@@ -258,7 +258,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-14d2d723ed644e594baf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#dreambot"
         },
         {
@@ -266,7 +266,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1d863e13c879c2dc38f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#dreambot"
         }
       ],
@@ -685,7 +685,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0f3a6975a527fe14186d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-bot"
         },
         {
@@ -693,7 +693,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-72e1c472dc6438394b8b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-bot"
         },
         {
@@ -701,7 +701,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-651a54a9eac4defcd38e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-bot"
         },
         {
@@ -709,7 +709,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e7fe24606aeb90612246",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-bot"
         },
         {
@@ -717,7 +717,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c2734e5232cff002a8be",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-bot"
         },
         {
@@ -725,7 +725,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9d5d144ed580cd124a64",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-bot"
         },
         {
@@ -733,7 +733,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-61e04754b2a265b0a7e5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-bot"
         },
         {
@@ -741,7 +741,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13e67145e3dafbe9a447",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-bot"
         }
       ],
@@ -1154,7 +1154,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0f53cdadd7e1bcf3525a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#task-scheduler"
         },
         {
@@ -1162,7 +1162,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-92ef2c880a0c40d9d4bd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#task-scheduler"
         },
         {
@@ -1170,7 +1170,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4acefbcf9c438e36b44e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#task-scheduler"
         },
         {
@@ -1178,7 +1178,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0494212251561e72a484",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#task-scheduler"
         },
         {
@@ -1186,7 +1186,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-806031e186cb2fb9d205",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#task-scheduler"
         },
         {
@@ -1194,7 +1194,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9834aa7132eaeb8a2f70",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#task-scheduler"
         },
         {
@@ -1202,7 +1202,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5758d1b405b1e6d5337b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#task-scheduler"
         },
         {
@@ -1210,7 +1210,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-49196bd613c097df0e41",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#task-scheduler"
         }
       ],
@@ -1625,7 +1625,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6dafd171e6a69859b096",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#analytics-hub"
         },
         {
@@ -1633,7 +1633,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ffc97749bd5f8cee7fc7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#analytics-hub"
         },
         {
@@ -1641,7 +1641,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8dd83140723a6fcc8958",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#analytics-hub"
         },
         {
@@ -1649,7 +1649,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1d856cec3ca5b294f9ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#analytics-hub"
         },
         {
@@ -1657,7 +1657,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0b8599752cdbd4a36859",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#analytics-hub"
         },
         {
@@ -1665,7 +1665,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed8d8a8c241aecdf9c9d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#analytics-hub"
         },
         {
@@ -1673,7 +1673,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-573d004a790a79ae23ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#analytics-hub"
         },
         {
@@ -1681,7 +1681,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed420cdd282c2b7fc88b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#analytics-hub"
         }
       ],
@@ -2092,7 +2092,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e7cdad2bf1f8e630404d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#security-compliance"
         },
         {
@@ -2100,7 +2100,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9f7c6235cfe7b68dc457",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#security-compliance"
         },
         {
@@ -2108,7 +2108,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-48b76de2593e28f589b7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#security-compliance"
         },
         {
@@ -2116,7 +2116,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5bbd9da30241af89065d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#security-compliance"
         },
         {
@@ -2124,7 +2124,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4fcfeaaae28a06a3a071",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#security-compliance"
         },
         {
@@ -2132,7 +2132,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2fdc15c44b4b8d82329c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#security-compliance"
         },
         {
@@ -2140,7 +2140,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ebda819de8bb6fe8a1f9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#security-compliance"
         },
         {
@@ -2148,7 +2148,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae395916935ec2665859",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#security-compliance"
         }
       ],
@@ -2561,7 +2561,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d593efd3a7fd5c0f30aa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#self-debug-engine"
         },
         {
@@ -2569,7 +2569,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2ab54df4d875923bbb0d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#self-debug-engine"
         },
         {
@@ -2577,7 +2577,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-76881dc0ab276f674880",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#self-debug-engine"
         },
         {
@@ -2585,7 +2585,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ae9f8c636e9b28e1778",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#self-debug-engine"
         },
         {
@@ -2593,7 +2593,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2575f2d88aac84062a1e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#self-debug-engine"
         },
         {
@@ -2601,7 +2601,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9ca230a0e91a1da16516",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#self-debug-engine"
         },
         {
@@ -2609,7 +2609,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e925ebae5229ac8459e2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#self-debug-engine"
         },
         {
@@ -2617,7 +2617,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-679e53ff04fca63e6e9b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#self-debug-engine"
         }
       ],
@@ -3030,7 +3030,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2c2d3614f92b3a868351",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#cloud-scaler"
         },
         {
@@ -3038,7 +3038,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c906f9a7a2271291e4b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#cloud-scaler"
         },
         {
@@ -3046,7 +3046,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7aa6e145c16e8951c7d0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#cloud-scaler"
         },
         {
@@ -3054,7 +3054,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-603ece67359ab5cee9b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#cloud-scaler"
         },
         {
@@ -3062,7 +3062,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed2cb60d2495ffb576c3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#cloud-scaler"
         },
         {
@@ -3070,7 +3070,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ffb995be0bdd3c3e5f84",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#cloud-scaler"
         },
         {
@@ -3078,7 +3078,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9fca63b0809cff26a09d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#cloud-scaler"
         },
         {
@@ -3086,7 +3086,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-897f39e243994a6e053f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#cloud-scaler"
         }
       ],
@@ -3501,7 +3501,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6c8a891d59db0ecf0106",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#ai-self-learner"
         },
         {
@@ -3509,7 +3509,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-524bcea9e47f7472bfaa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#ai-self-learner"
         },
         {
@@ -3517,7 +3517,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4d2e051c9aa3073a8b97",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#ai-self-learner"
         },
         {
@@ -3525,7 +3525,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-17a8314fff8d75c009b7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#ai-self-learner"
         },
         {
@@ -3533,7 +3533,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-74d8f459b4ac27868982",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#ai-self-learner"
         },
         {
@@ -3541,7 +3541,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5b0fe5311fecfeaa1800",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#ai-self-learner"
         },
         {
@@ -3549,7 +3549,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0d891fe3a2c9f05da5bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#ai-self-learner"
         },
         {
@@ -3557,7 +3557,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e8625f0814e7d85fff33",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#ai-self-learner"
         }
       ],
@@ -3976,7 +3976,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e1936c30cf063052b05a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#memory-vault"
         },
         {
@@ -3984,7 +3984,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-521a1e10af1bb2fdc6a0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#memory-vault"
         },
         {
@@ -3992,7 +3992,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2073c90434bbd59baecc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#memory-vault"
         },
         {
@@ -4000,7 +4000,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb201b19314f17d385fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#memory-vault"
         },
         {
@@ -4008,7 +4008,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2c0e8e534fb1a122736b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#memory-vault"
         },
         {
@@ -4016,7 +4016,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f7e7edea3c139b315810",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#memory-vault"
         },
         {
@@ -4024,7 +4024,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43eed353cc9eec12a385",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#memory-vault"
         },
         {
@@ -4032,7 +4032,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c8ff2890767879fbac72",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#memory-vault"
         }
       ],
@@ -4455,7 +4455,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-14d8fa0da38ef0635358",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-analyst"
         },
         {
@@ -4463,7 +4463,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b0e1b58324ce1d150258",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-analyst"
         },
         {
@@ -4471,7 +4471,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a3471c4fbc2487eba952",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-analyst"
         },
         {
@@ -4479,7 +4479,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b6625df60ef73bfcb536",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-analyst"
         },
         {
@@ -4487,7 +4487,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8eaf46a1e7fb44ced9de",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-analyst"
         },
         {
@@ -4495,7 +4495,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d43c847e51c4e2166f26",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-analyst"
         },
         {
@@ -4503,7 +4503,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d4bc9d6a622935d826e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-analyst"
         },
         {
@@ -4511,7 +4511,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1402567d1dd3756e722e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#research-analyst"
         }
       ],
@@ -4884,7 +4884,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a2f561c8a99e9b76e09",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#buddy-bot"
         },
         {
@@ -4892,7 +4892,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1456e6ae4dc693333e30",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#buddy-bot"
         },
         {
@@ -4900,7 +4900,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b22ddacd9efffb237a1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#buddy-bot"
         },
         {
@@ -4908,7 +4908,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6cf8c83d7b7a96e259f1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#buddy-bot"
         },
         {
@@ -4916,7 +4916,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-81f135c0f610d662314e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#buddy-bot"
         },
         {
@@ -4924,7 +4924,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-53382d7cfed45d174bd6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#buddy-bot"
         },
         {
@@ -4932,7 +4932,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e6b786a90b5cf5cfc8fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#buddy-bot"
         },
         {
@@ -4940,7 +4940,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-169a9586650b98b83f35",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#buddy-bot"
         }
       ],
@@ -5353,7 +5353,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f70d285bd94d3461d8fd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#god-mode-bot"
         },
         {
@@ -5361,7 +5361,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f00cb1cdc042a16fed0b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#god-mode-bot"
         },
         {
@@ -5369,7 +5369,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-11479c808c8991e7d380",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#god-mode-bot"
         },
         {
@@ -5377,7 +5377,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-115e4c5593640c4cd980",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#god-mode-bot"
         },
         {
@@ -5385,7 +5385,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a9a8518b167c952a3646",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#god-mode-bot"
         },
         {
@@ -5393,7 +5393,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d38ccfde781f59e73123",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#god-mode-bot"
         },
         {
@@ -5401,7 +5401,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fc80f0e1346ed77813b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#god-mode-bot"
         },
         {
@@ -5409,7 +5409,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dc1a1087419f82632063",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#god-mode-bot"
         }
       ],
@@ -5828,7 +5828,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a48b974bee5fb4c9d72f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#global-bot-network"
         },
         {
@@ -5836,7 +5836,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4969f6331d6139f770bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#global-bot-network"
         },
         {
@@ -5844,7 +5844,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-453f512d835c368c906a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#global-bot-network"
         },
         {
@@ -5852,7 +5852,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-99c5851b26fa8e0274bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#global-bot-network"
         },
         {
@@ -5860,7 +5860,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-21fc987dc754014d8f66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#global-bot-network"
         },
         {
@@ -5868,7 +5868,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0c8984d3d2b15a026c9a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#global-bot-network"
         },
         {
@@ -5876,7 +5876,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f430d550c277ff59f900",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#global-bot-network"
         },
         {
@@ -5884,7 +5884,7 @@
           "source": "App_bots/CommandCore.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b5c57fe55e63ef09b8ad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/CommandCore.json#global-bot-network"
         }
       ],
