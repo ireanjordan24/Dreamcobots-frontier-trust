@@ -527,7 +527,7 @@ export function buildFleetCatalog() {
             source: `App_bots/${content.division}.json`,
             evidence_level: "catalog_declared",
             test_id: `capability-test-${digest}`,
-            test_status: "reported_by_fleet_e2e",
+            test_status: "not_yet_verified",
             test_evidence: `website/data/bot-capability-tests/${content.division}.json#${profile.slug}`,
           };
         }),
