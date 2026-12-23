@@ -204,7 +204,7 @@
           "source": "App_bots/DreamStreaming.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de59d68a3b24b1ad1453",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamStreaming.json#channel-planner"
         }
       ],
@@ -532,7 +532,7 @@
           "source": "App_bots/DreamStreaming.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d0a63bae007cd75aa345",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamStreaming.json#thumbnail-brief"
         }
       ],
@@ -860,7 +860,7 @@
           "source": "App_bots/DreamStreaming.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-133413ece7acb4f9b2d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamStreaming.json#script-coach"
         }
       ],
@@ -1188,7 +1188,7 @@
           "source": "App_bots/DreamStreaming.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2e513c56b1ea229967b4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamStreaming.json#premiere-checklist"
         }
       ],
@@ -1516,7 +1516,7 @@
           "source": "App_bots/DreamStreaming.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-482900331ee0a560b16b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamStreaming.json#audience-notes"
         }
       ],

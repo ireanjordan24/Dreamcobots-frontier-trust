@@ -212,7 +212,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-22a31ed0e32cd948efcd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#btc-wallet"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5c1df3f8d7789bafa570",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#btc-wallet"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7f427b0870b309f33163",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#btc-wallet"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c1bf726d3ff1e104cf6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#btc-wallet"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb7cc646e44a5c308f92",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#btc-wallet"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4702c48dbce6573b167f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#btc-wallet"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e8117df5a662b51d9e0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#btc-wallet"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-533de90f58d27f7efb67",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#btc-wallet"
         }
       ],
@@ -609,7 +609,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b22ad768a52cbd81264f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#eth-defi"
         },
         {
@@ -617,7 +617,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5cfd47345257924ebb2c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#eth-defi"
         },
         {
@@ -625,7 +625,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b108a076b88d93d1190e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#eth-defi"
         },
         {
@@ -633,7 +633,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8006b92843d042aedbbc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#eth-defi"
         },
         {
@@ -641,7 +641,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-39e799a0ed6ea03fa8ae",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#eth-defi"
         },
         {
@@ -649,7 +649,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-962aacae7c4ac2145ca4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#eth-defi"
         },
         {
@@ -657,7 +657,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aa786c75eb260eda0213",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#eth-defi"
         },
         {
@@ -665,7 +665,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2eaf957eb00d2e5ff9f3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#eth-defi"
         }
       ],
@@ -1003,7 +1003,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4ed9fd415c05379df669",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#mining-monitor"
         },
         {
@@ -1011,7 +1011,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0ed845ece6ffd60640bd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#mining-monitor"
         },
         {
@@ -1019,7 +1019,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d6b4212f6e953da3789c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#mining-monitor"
         },
         {
@@ -1027,7 +1027,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5deae366ff86cb6a4425",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#mining-monitor"
         },
         {
@@ -1035,7 +1035,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8540ce0189b2be43a506",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#mining-monitor"
         },
         {
@@ -1043,7 +1043,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-33935d9b0d12f33486cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#mining-monitor"
         },
         {
@@ -1051,7 +1051,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-149c61d9eeb059b5e818",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#mining-monitor"
         },
         {
@@ -1059,7 +1059,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4f9149854fcfca9ce219",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#mining-monitor"
         }
       ],
@@ -1399,7 +1399,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d8dd90dff0aaa40b06cb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#nft-portfolio"
         },
         {
@@ -1407,7 +1407,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a436d84796c8664ddb2c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#nft-portfolio"
         },
         {
@@ -1415,7 +1415,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-84ca6d1493c52090581a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#nft-portfolio"
         },
         {
@@ -1423,7 +1423,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6550ed6440d16ed883c8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#nft-portfolio"
         },
         {
@@ -1431,7 +1431,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c78e6cfb88fa996469b6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#nft-portfolio"
         },
         {
@@ -1439,7 +1439,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-416252fab40e13bea78f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#nft-portfolio"
         },
         {
@@ -1447,7 +1447,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-671f8dc96f8638303c61",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#nft-portfolio"
         },
         {
@@ -1455,7 +1455,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ade0100a7d059c7f0260",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#nft-portfolio"
         }
       ],
@@ -1792,7 +1792,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d1b6e3b837b489390f6e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-tax"
         },
         {
@@ -1800,7 +1800,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cef7f5f59605b11a15b3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-tax"
         },
         {
@@ -1808,7 +1808,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3770e637b0235c7f3000",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-tax"
         },
         {
@@ -1816,7 +1816,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f2e71e800398b4540fd3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-tax"
         },
         {
@@ -1824,7 +1824,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-da1c492d157b6b7370cd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-tax"
         },
         {
@@ -1832,7 +1832,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2767125df382438bd7f8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-tax"
         },
         {
@@ -1840,7 +1840,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-76cb24e6d816f8f40448",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-tax"
         },
         {
@@ -1848,7 +1848,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e4fb3b7b1fd5d76a230f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-tax"
         }
       ],
@@ -2185,7 +2185,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fd01922b468c18f6c212",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#trading-bot-mgr"
         },
         {
@@ -2193,7 +2193,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8f6e867a62c7e68b7fee",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#trading-bot-mgr"
         },
         {
@@ -2201,7 +2201,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-875f1bd7233fd215296a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#trading-bot-mgr"
         },
         {
@@ -2209,7 +2209,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-69bba670c65ce37efc0d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#trading-bot-mgr"
         },
         {
@@ -2217,7 +2217,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b1ef7d76a8191d7a2bf9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#trading-bot-mgr"
         },
         {
@@ -2225,7 +2225,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-796d3680819fbd010430",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#trading-bot-mgr"
         },
         {
@@ -2233,7 +2233,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bb1ef637830e67622c73",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#trading-bot-mgr"
         },
         {
@@ -2241,7 +2241,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8f24d9d1ab97c1d35700",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#trading-bot-mgr"
         }
       ],
@@ -2591,7 +2591,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f65b55ebbf8d789919ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#defi-yield"
         },
         {
@@ -2599,7 +2599,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-735e663346eda16e481d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#defi-yield"
         },
         {
@@ -2607,7 +2607,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-80acc244583ba1ebc7fd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#defi-yield"
         },
         {
@@ -2615,7 +2615,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3c7711780f42d0ac7559",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#defi-yield"
         },
         {
@@ -2623,7 +2623,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cd50e8c56c1152edbc45",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#defi-yield"
         },
         {
@@ -2631,7 +2631,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e065cb2ae3b079000ce1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#defi-yield"
         },
         {
@@ -2639,7 +2639,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1713231e4bb2eb03fb25",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#defi-yield"
         },
         {
@@ -2647,7 +2647,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b555dca20c10e3b4923a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#defi-yield"
         }
       ],
@@ -2984,7 +2984,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d01e28042c8dc7a659b1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#blockchain-analytics"
         },
         {
@@ -2992,7 +2992,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-762b7909a5a801a4c459",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#blockchain-analytics"
         },
         {
@@ -3000,7 +3000,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-308df732f70d26fd7225",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#blockchain-analytics"
         },
         {
@@ -3008,7 +3008,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-725b4810355d495dfbc6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#blockchain-analytics"
         },
         {
@@ -3016,7 +3016,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15cdc816a96eca538730",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#blockchain-analytics"
         },
         {
@@ -3024,7 +3024,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5e9498474d6641862d0b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#blockchain-analytics"
         },
         {
@@ -3032,7 +3032,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9129e4446676837ad264",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#blockchain-analytics"
         },
         {
@@ -3040,7 +3040,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-04c92df8f708b0533bf7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#blockchain-analytics"
         }
       ],
@@ -3378,7 +3378,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7b0428acccee63025024",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#token-launch"
         },
         {
@@ -3386,7 +3386,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ea63c2aa4c69b2761af",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#token-launch"
         },
         {
@@ -3394,7 +3394,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a42bc9790c16e9d0dd43",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#token-launch"
         },
         {
@@ -3402,7 +3402,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-510d544306636d7d9b0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#token-launch"
         },
         {
@@ -3410,7 +3410,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66aef924587b57646ae0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#token-launch"
         },
         {
@@ -3418,7 +3418,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-483dde45c15b675a4f0d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#token-launch"
         },
         {
@@ -3426,7 +3426,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e68a53424910f7f2e9b7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#token-launch"
         },
         {
@@ -3434,7 +3434,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f5830a3386ca94078e94",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#token-launch"
         }
       ],
@@ -3779,7 +3779,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b9dd5b1a43d2a87f3459",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-security"
         },
         {
@@ -3787,7 +3787,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fce7f92d211363a60613",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-security"
         },
         {
@@ -3795,7 +3795,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b114c1817e941df62f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-security"
         },
         {
@@ -3803,7 +3803,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8fb027dfa77c2ffe64c9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-security"
         },
         {
@@ -3811,7 +3811,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3013cf5aa5d899a0f7b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-security"
         },
         {
@@ -3819,7 +3819,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7e61190d3c8def01acef",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-security"
         },
         {
@@ -3827,7 +3827,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0725cb2e71245235a05a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-security"
         },
         {
@@ -3835,7 +3835,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-df8ed3c60ca5a0bca4bd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-security"
         }
       ],
@@ -4182,7 +4182,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c97840970db2557e1c90",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#market-maker"
         },
         {
@@ -4190,7 +4190,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9f4d01c5beec20e2c6ed",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#market-maker"
         },
         {
@@ -4198,7 +4198,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-56c120a3cf863e369d70",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#market-maker"
         },
         {
@@ -4206,7 +4206,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2cd7672342c9888e9c5f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#market-maker"
         },
         {
@@ -4214,7 +4214,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13048feb326c932ec837",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#market-maker"
         },
         {
@@ -4222,7 +4222,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-613ccd9ad58eeafbff9d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#market-maker"
         },
         {
@@ -4230,7 +4230,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9155c5883bd4fa0982f4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#market-maker"
         },
         {
@@ -4238,7 +4238,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15319e4bb6bb620f039b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#market-maker"
         }
       ],
@@ -4575,7 +4575,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ca6a1872ecbf5fd5c46e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-fund-mgr"
         },
         {
@@ -4583,7 +4583,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9fc0ac1a9ac87dc05ed1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-fund-mgr"
         },
         {
@@ -4591,7 +4591,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ccb87b4cc90173026459",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-fund-mgr"
         },
         {
@@ -4599,7 +4599,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f27b77647fbce4c56d7c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-fund-mgr"
         },
         {
@@ -4607,7 +4607,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-954263002fe70ec377a8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-fund-mgr"
         },
         {
@@ -4615,7 +4615,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab73bfbe132662491167",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-fund-mgr"
         },
         {
@@ -4623,7 +4623,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a49d4a607a59379d28a1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-fund-mgr"
         },
         {
@@ -4631,7 +4631,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-18420bc76bc73f5b9363",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-fund-mgr"
         }
       ],
@@ -4968,7 +4968,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31bbc8840ac1df14b766",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#gas-tracker"
         },
         {
@@ -4976,7 +4976,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e2fb7961d999068bb9dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#gas-tracker"
         },
         {
@@ -4984,7 +4984,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-25dc1bfe0411cf0f7335",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#gas-tracker"
         },
         {
@@ -4992,7 +4992,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3141171a19b597e5595a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#gas-tracker"
         },
         {
@@ -5000,7 +5000,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8eae3352c6f79876d64f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#gas-tracker"
         },
         {
@@ -5008,7 +5008,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6d5d8ab67ba60c49ac51",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#gas-tracker"
         },
         {
@@ -5016,7 +5016,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-855fa86d80aa8558f984",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#gas-tracker"
         },
         {
@@ -5024,7 +5024,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-82a690899376310c8b2e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#gas-tracker"
         }
       ],
@@ -5363,7 +5363,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-80ae4dd1eb20b0fcef03",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-news"
         },
         {
@@ -5371,7 +5371,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ba895837f78a9ce0d567",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-news"
         },
         {
@@ -5379,7 +5379,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d4b0a78282af7ba2bf36",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-news"
         },
         {
@@ -5387,7 +5387,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d0bcf0a0edd1d8bab290",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-news"
         },
         {
@@ -5395,7 +5395,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c313f01d97f1fb0d837f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-news"
         },
         {
@@ -5403,7 +5403,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-75a6f4a5a4a408d5f210",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-news"
         },
         {
@@ -5411,7 +5411,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b8942a7f1ce55db176c2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-news"
         },
         {
@@ -5419,7 +5419,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0e34b17e80083a9d46e4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-news"
         }
       ],
@@ -5756,7 +5756,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6dd443d4fe990d5ec19a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#staking-mgr"
         },
         {
@@ -5764,7 +5764,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-babcd01eb5a43bd14ce4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#staking-mgr"
         },
         {
@@ -5772,7 +5772,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-53741573d455e81e5231",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#staking-mgr"
         },
         {
@@ -5780,7 +5780,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0755c5faeac6e7fcb4b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#staking-mgr"
         },
         {
@@ -5788,7 +5788,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4222832714cf5871e2b3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#staking-mgr"
         },
         {
@@ -5796,7 +5796,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-015d4fd0f76e2ccdfbd2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#staking-mgr"
         },
         {
@@ -5804,7 +5804,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-36f31ef3f97857bcdcad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#staking-mgr"
         },
         {
@@ -5812,7 +5812,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-afa152977f517f9f2059",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#staking-mgr"
         }
       ],
@@ -6155,7 +6155,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d63118f5ce6de5ecfb6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#dao-governance"
         },
         {
@@ -6163,7 +6163,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ec701cd75b68ec0dd7e1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#dao-governance"
         },
         {
@@ -6171,7 +6171,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c32c4b1628f3f63c13cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#dao-governance"
         },
         {
@@ -6179,7 +6179,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-84869b46c6c1edcb9e86",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#dao-governance"
         },
         {
@@ -6187,7 +6187,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb47f3505d31287f58ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#dao-governance"
         },
         {
@@ -6195,7 +6195,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-880fd35646850e41abdd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#dao-governance"
         },
         {
@@ -6203,7 +6203,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f2f6071d82fc837fdb1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#dao-governance"
         },
         {
@@ -6211,7 +6211,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-52885932ea1700ad5dca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#dao-governance"
         }
       ],
@@ -6548,7 +6548,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-02e90f2ce58110d87524",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-compliance"
         },
         {
@@ -6556,7 +6556,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-efbe3af462a135c26798",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-compliance"
         },
         {
@@ -6564,7 +6564,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3a1007ad039833391ed8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-compliance"
         },
         {
@@ -6572,7 +6572,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fbb6d3ab7381ce2a53c9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-compliance"
         },
         {
@@ -6580,7 +6580,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-50c1302e6ca6ccafed7c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-compliance"
         },
         {
@@ -6588,7 +6588,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-608dcc7d44854974fdb9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-compliance"
         },
         {
@@ -6596,7 +6596,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5eac48dec5455e6835a8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-compliance"
         },
         {
@@ -6604,7 +6604,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ded6abf4c2c4b4027536",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#crypto-compliance"
         }
       ],
@@ -6941,7 +6941,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a0ea2027e8c6100aecf6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#cross-chain-bridge"
         },
         {
@@ -6949,7 +6949,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dcdbf3bd841efd83d5dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#cross-chain-bridge"
         },
         {
@@ -6957,7 +6957,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d1757f189b4db3feb08",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#cross-chain-bridge"
         },
         {
@@ -6965,7 +6965,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3cd4bfb26c8ff0a334f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#cross-chain-bridge"
         },
         {
@@ -6973,7 +6973,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b60194b59acc38856a73",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#cross-chain-bridge"
         },
         {
@@ -6981,7 +6981,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-73ec7950ea05be3148fb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#cross-chain-bridge"
         },
         {
@@ -6989,7 +6989,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-79b6fa402f05940af932",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#cross-chain-bridge"
         },
         {
@@ -6997,7 +6997,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0507918ad7f4b547492a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#cross-chain-bridge"
         }
       ],
@@ -7337,7 +7337,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-04e4d8919a85ccbd6101",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#whale-tracker"
         },
         {
@@ -7345,7 +7345,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-33dc6bfbc93f6d0dbae4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#whale-tracker"
         },
         {
@@ -7353,7 +7353,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dd66cccedc49ed1565fe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#whale-tracker"
         },
         {
@@ -7361,7 +7361,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20bd74f998f0d04adccd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#whale-tracker"
         },
         {
@@ -7369,7 +7369,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f345719045546db19c33",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#whale-tracker"
         },
         {
@@ -7377,7 +7377,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c9695de391caa2faae29",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#whale-tracker"
         },
         {
@@ -7385,7 +7385,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae427c5a8db6e53e4109",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#whale-tracker"
         },
         {
@@ -7393,7 +7393,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fc73981b09fd98ef82b1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#whale-tracker"
         }
       ],
@@ -7731,7 +7731,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2906d4e9242cb3ea5e42",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#stock-trading-bot"
         },
         {
@@ -7739,7 +7739,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-29d6a424d2fb7c2dc371",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#stock-trading-bot"
         },
         {
@@ -7747,7 +7747,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-80cd867b100e3303cd96",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#stock-trading-bot"
         },
         {
@@ -7755,7 +7755,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66917b60d7dc7dd290a3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#stock-trading-bot"
         },
         {
@@ -7763,7 +7763,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c52ea339c787cdfbcc22",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#stock-trading-bot"
         },
         {
@@ -7771,7 +7771,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0e9f114d049dffd20a61",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#stock-trading-bot"
         },
         {
@@ -7779,7 +7779,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-68294198fc9fedc966ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#stock-trading-bot"
         },
         {
@@ -7787,7 +7787,7 @@
           "source": "App_bots/DreamCrypto.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9a16eea94e6bcee57436",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCrypto.json#stock-trading-bot"
         }
       ],

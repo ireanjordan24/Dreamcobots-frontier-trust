@@ -212,7 +212,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c273f868c63b1a8b486f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#kitchen-order"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e5ce296a3b0311a4679c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#kitchen-order"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-73fd12835cf78c79eae2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#kitchen-order"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-285931a65b1a5200b340",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#kitchen-order"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-466e2d3811b68e07a8f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#kitchen-order"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2bd29718d756383f1ea9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#kitchen-order"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d56e75df2f23db9c74e5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#kitchen-order"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4fcd40cd956c5ef893b8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#kitchen-order"
         }
       ],
@@ -605,7 +605,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cd4617693c4809cf2592",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-inventory"
         },
         {
@@ -613,7 +613,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c21269b7d70fb39d3195",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-inventory"
         },
         {
@@ -621,7 +621,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-042ead488f533e8c1865",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-inventory"
         },
         {
@@ -629,7 +629,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c3220dd0aab5033656e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-inventory"
         },
         {
@@ -637,7 +637,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cae7c0eceebe7c9cf507",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-inventory"
         },
         {
@@ -645,7 +645,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eefb3c7e0c286f57a28b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-inventory"
         },
         {
@@ -653,7 +653,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0ce0ee31fffbc8f1229d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-inventory"
         },
         {
@@ -661,7 +661,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae9504ec43839261d8b3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-inventory"
         }
       ],
@@ -1004,7 +1004,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d3a3ec842f9cf7566f4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#reservation-ai"
         },
         {
@@ -1012,7 +1012,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ebb0f9627119c0262955",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#reservation-ai"
         },
         {
@@ -1020,7 +1020,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-92683d39252958bf843f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#reservation-ai"
         },
         {
@@ -1028,7 +1028,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a9d6ba8a18fbea27f643",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#reservation-ai"
         },
         {
@@ -1036,7 +1036,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-272606d278d2879b74da",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#reservation-ai"
         },
         {
@@ -1044,7 +1044,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-11649d079c6071a11950",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#reservation-ai"
         },
         {
@@ -1052,7 +1052,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7dbf8073e4bf672b1771",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#reservation-ai"
         },
         {
@@ -1060,7 +1060,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-596a4a38dc4c0e58a9b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#reservation-ai"
         }
       ],
@@ -1397,7 +1397,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1e60c996b28a13e339e4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#pos-analytics"
         },
         {
@@ -1405,7 +1405,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bdb93c5579d18895901e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#pos-analytics"
         },
         {
@@ -1413,7 +1413,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bf604ca00e208de97b8e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#pos-analytics"
         },
         {
@@ -1421,7 +1421,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-38ccc54e3e74a60ee36d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#pos-analytics"
         },
         {
@@ -1429,7 +1429,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ccd6b46a462804d88588",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#pos-analytics"
         },
         {
@@ -1437,7 +1437,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1067bcfab5ea1543d4f3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#pos-analytics"
         },
         {
@@ -1445,7 +1445,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bf53a347a001c82bc053",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#pos-analytics"
         },
         {
@@ -1453,7 +1453,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c29e819ad3b4405c8aef",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#pos-analytics"
         }
       ],
@@ -1797,7 +1797,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-53ccf45ae478edbe2b91",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#menu-engineer"
         },
         {
@@ -1805,7 +1805,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5ea42e9e1281f9a8a7e2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#menu-engineer"
         },
         {
@@ -1813,7 +1813,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-abf190d7450556f2801b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#menu-engineer"
         },
         {
@@ -1821,7 +1821,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5205d124d876500a2e13",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#menu-engineer"
         },
         {
@@ -1829,7 +1829,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-27669b791619ad71fc4e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#menu-engineer"
         },
         {
@@ -1837,7 +1837,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b043e24b1218930b0d87",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#menu-engineer"
         },
         {
@@ -1845,7 +1845,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7abe52e66a1a3f22b206",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#menu-engineer"
         },
         {
@@ -1853,7 +1853,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6463ee99bf8231682760",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#menu-engineer"
         }
       ],
@@ -2194,7 +2194,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a3eb63462d32199296df",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-cost-ctrl"
         },
         {
@@ -2202,7 +2202,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ff949ae4cf4acaa758fd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-cost-ctrl"
         },
         {
@@ -2210,7 +2210,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab4f71aeb0349eb9399b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-cost-ctrl"
         },
         {
@@ -2218,7 +2218,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0d80338b901e41780aaf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-cost-ctrl"
         },
         {
@@ -2226,7 +2226,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ddcf44049b1e953da08",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-cost-ctrl"
         },
         {
@@ -2234,7 +2234,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3f078a7808f483a6584a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-cost-ctrl"
         },
         {
@@ -2242,7 +2242,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e0ece05ad2df73eb3a4a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-cost-ctrl"
         },
         {
@@ -2250,7 +2250,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0b4c2e46de1e79023c4b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-cost-ctrl"
         }
       ],
@@ -2593,7 +2593,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d610c39d40e19fe7bd05",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#health-inspection"
         },
         {
@@ -2601,7 +2601,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-320eafb872b825b303f4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#health-inspection"
         },
         {
@@ -2609,7 +2609,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4262db375215ef42b6ed",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#health-inspection"
         },
         {
@@ -2617,7 +2617,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bc0539f8bbbb988d7fd9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#health-inspection"
         },
         {
@@ -2625,7 +2625,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ff929cb412fc9307d544",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#health-inspection"
         },
         {
@@ -2633,7 +2633,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-39ee11043edc70fde540",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#health-inspection"
         },
         {
@@ -2641,7 +2641,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c7f26a6b66268f10b085",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#health-inspection"
         },
         {
@@ -2649,7 +2649,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cffdd17dd1a5bb38641a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#health-inspection"
         }
       ],
@@ -2989,7 +2989,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-486e84eb4bf51997e5b1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#catering-coordinator"
         },
         {
@@ -2997,7 +2997,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2522a7efc87c27e61f18",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#catering-coordinator"
         },
         {
@@ -3005,7 +3005,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e50662cdc97521a19051",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#catering-coordinator"
         },
         {
@@ -3013,7 +3013,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-84df8930ae37ea02cf8c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#catering-coordinator"
         },
         {
@@ -3021,7 +3021,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d3161b0b0bb8f1822325",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#catering-coordinator"
         },
         {
@@ -3029,7 +3029,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d94c0eb7ac07e0927756",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#catering-coordinator"
         },
         {
@@ -3037,7 +3037,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-469428584fde687d036c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#catering-coordinator"
         },
         {
@@ -3045,7 +3045,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d9cbfe48de2598fd2724",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#catering-coordinator"
         }
       ],
@@ -3394,7 +3394,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-50815039d9682320e2c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#bartender-ai"
         },
         {
@@ -3402,7 +3402,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0412afad1d9d866ceba4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#bartender-ai"
         },
         {
@@ -3410,7 +3410,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cfb1b823b64a6b9df0cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#bartender-ai"
         },
         {
@@ -3418,7 +3418,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8e17f100c4854b63794f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#bartender-ai"
         },
         {
@@ -3426,7 +3426,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-29bec34026b4068da124",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#bartender-ai"
         },
         {
@@ -3434,7 +3434,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-afab5594bf782ffbc0e6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#bartender-ai"
         },
         {
@@ -3442,7 +3442,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab7c7f308fa3a6d0f259",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#bartender-ai"
         },
         {
@@ -3450,7 +3450,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e65fbe8931b635aa7432",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#bartender-ai"
         }
       ],
@@ -3787,7 +3787,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a85694dac5e2f788bdf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#delivery-integration"
         },
         {
@@ -3795,7 +3795,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-184982d74a713feeb28d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#delivery-integration"
         },
         {
@@ -3803,7 +3803,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bf4d00c6766d0148ad07",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#delivery-integration"
         },
         {
@@ -3811,7 +3811,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-99fddfe94339c7e1dccf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#delivery-integration"
         },
         {
@@ -3819,7 +3819,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-90adb95aaccc005662d1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#delivery-integration"
         },
         {
@@ -3827,7 +3827,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5e385aaa7df23a8ee1c1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#delivery-integration"
         },
         {
@@ -3835,7 +3835,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c5f749a11b2a26de736e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#delivery-integration"
         },
         {
@@ -3843,7 +3843,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-28b61b69c0e952df2105",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#delivery-integration"
         }
       ],
@@ -4186,7 +4186,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5bc52c4db6a5abdd5d11",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#staff-scheduler-food"
         },
         {
@@ -4194,7 +4194,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fa4a15106f483b6e5310",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#staff-scheduler-food"
         },
         {
@@ -4202,7 +4202,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-02dbc5641a4fae4ff22d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#staff-scheduler-food"
         },
         {
@@ -4210,7 +4210,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3f41cb112e65c12fc677",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#staff-scheduler-food"
         },
         {
@@ -4218,7 +4218,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d2d8d29b626781341ddc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#staff-scheduler-food"
         },
         {
@@ -4226,7 +4226,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c7c06f3e70c96151e49a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#staff-scheduler-food"
         },
         {
@@ -4234,7 +4234,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8f36155de65e7c6d5abe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#staff-scheduler-food"
         },
         {
@@ -4242,7 +4242,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2c17ea91bf4e4b486cd9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#staff-scheduler-food"
         }
       ],
@@ -4579,7 +4579,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0d16383a914098e2d15f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#franchise-ops"
         },
         {
@@ -4587,7 +4587,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15ec229c3627849a8a55",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#franchise-ops"
         },
         {
@@ -4595,7 +4595,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8785037cfb3997702ffd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#franchise-ops"
         },
         {
@@ -4603,7 +4603,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-003a7b80c2b0c4e2013b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#franchise-ops"
         },
         {
@@ -4611,7 +4611,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-55fe150cf126290da408",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#franchise-ops"
         },
         {
@@ -4619,7 +4619,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8471af5e2de33bff5a2f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#franchise-ops"
         },
         {
@@ -4627,7 +4627,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e15426d8cc120a08494",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#franchise-ops"
         },
         {
@@ -4635,7 +4635,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-719e84e80b2ebbafe7a9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#franchise-ops"
         }
       ],
@@ -4972,7 +4972,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-241f2862461960ab562b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-analytics-elite"
         },
         {
@@ -4980,7 +4980,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f185f2db9547359a3e7f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-analytics-elite"
         },
         {
@@ -4988,7 +4988,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ad6ea375e45351acf59e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-analytics-elite"
         },
         {
@@ -4996,7 +4996,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4d1185a4a6bfe2518a75",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-analytics-elite"
         },
         {
@@ -5004,7 +5004,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c99f4bafd29eb361b364",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-analytics-elite"
         },
         {
@@ -5012,7 +5012,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1ff1016e51ba730dc18f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-analytics-elite"
         },
         {
@@ -5020,7 +5020,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31279743bbace14e80b4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-analytics-elite"
         },
         {
@@ -5028,7 +5028,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d5342a83382178e08309",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-analytics-elite"
         }
       ],
@@ -5365,7 +5365,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d4f2ed0afa0ea37aaaa0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#ghost-kitchen"
         },
         {
@@ -5373,7 +5373,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c801ea6259065a81646",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#ghost-kitchen"
         },
         {
@@ -5381,7 +5381,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66a8bf59ffe09a42855c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#ghost-kitchen"
         },
         {
@@ -5389,7 +5389,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6e0a81d352e724ca3608",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#ghost-kitchen"
         },
         {
@@ -5397,7 +5397,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e25e744a6cc73ae00723",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#ghost-kitchen"
         },
         {
@@ -5405,7 +5405,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0d75f1c9a93b3319f409",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#ghost-kitchen"
         },
         {
@@ -5413,7 +5413,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-05cefbf50a6c4ff09a3d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#ghost-kitchen"
         },
         {
@@ -5421,7 +5421,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c1af89456c31f583b7aa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#ghost-kitchen"
         }
       ],
@@ -5758,7 +5758,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4b7784cce2d3f13e77a1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#tip-calculator"
         },
         {
@@ -5766,7 +5766,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1d5fd7ad79af3b6aa65c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#tip-calculator"
         },
         {
@@ -5774,7 +5774,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de93d6cb4da0f6b4264e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#tip-calculator"
         },
         {
@@ -5782,7 +5782,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8a1bcb840b67c5c13b03",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#tip-calculator"
         },
         {
@@ -5790,7 +5790,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7133b01c2e3a8f4e488e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#tip-calculator"
         },
         {
@@ -5798,7 +5798,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3ed722397c4ff5b4d18",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#tip-calculator"
         },
         {
@@ -5806,7 +5806,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0f91d8145b2c5642485c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#tip-calculator"
         },
         {
@@ -5814,7 +5814,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3bd0844ed1163359d93e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#tip-calculator"
         }
       ],
@@ -6155,7 +6155,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ad3ff84a1cfe0ceceaf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#recipe-scaler"
         },
         {
@@ -6163,7 +6163,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-def9b6572b6c249923ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#recipe-scaler"
         },
         {
@@ -6171,7 +6171,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a40e4287e1a1df847185",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#recipe-scaler"
         },
         {
@@ -6179,7 +6179,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8f2f849a3138a7930a26",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#recipe-scaler"
         },
         {
@@ -6187,7 +6187,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c6d9575639ef75459c55",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#recipe-scaler"
         },
         {
@@ -6195,7 +6195,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-352a17c875983b785a6f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#recipe-scaler"
         },
         {
@@ -6203,7 +6203,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-00bad0b4cfd7ef17338a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#recipe-scaler"
         },
         {
@@ -6211,7 +6211,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5811f6e61c6534bc1de6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#recipe-scaler"
         }
       ],
@@ -6550,7 +6550,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-53093db721d7b336d487",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#wine-sommelier"
         },
         {
@@ -6558,7 +6558,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-76c94461699c16ea79ba",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#wine-sommelier"
         },
         {
@@ -6566,7 +6566,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c654c83fa6ce0fecbc1d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#wine-sommelier"
         },
         {
@@ -6574,7 +6574,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-900254efaf4d0d077130",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#wine-sommelier"
         },
         {
@@ -6582,7 +6582,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-07803f10409a40dbf7c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#wine-sommelier"
         },
         {
@@ -6590,7 +6590,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-92fe8fdfd76487c4ef83",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#wine-sommelier"
         },
         {
@@ -6598,7 +6598,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-24d8e5df1bd347b39d56",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#wine-sommelier"
         },
         {
@@ -6606,7 +6606,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ca8d16ccd22c697d3a3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#wine-sommelier"
         }
       ],
@@ -6943,7 +6943,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5c4f543a67384d3c98f7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-truck-ops"
         },
         {
@@ -6951,7 +6951,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-df8c7a035d964b25af13",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-truck-ops"
         },
         {
@@ -6959,7 +6959,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5857d9fec798f96c885e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-truck-ops"
         },
         {
@@ -6967,7 +6967,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e0d804986f9a149a9742",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-truck-ops"
         },
         {
@@ -6975,7 +6975,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-640ef69f0b9cc425b377",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-truck-ops"
         },
         {
@@ -6983,7 +6983,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-670ffef8a4ee404b0679",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-truck-ops"
         },
         {
@@ -6991,7 +6991,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-53814e309185bfa4b121",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-truck-ops"
         },
         {
@@ -6999,7 +6999,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e1cc0fd9cae70573a73b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#food-truck-ops"
         }
       ],
@@ -7350,7 +7350,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c42c836d89b069241a75",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#hotel-room-service"
         },
         {
@@ -7358,7 +7358,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3e5797897b13af04c06e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#hotel-room-service"
         },
         {
@@ -7366,7 +7366,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5c59136308adc22509e6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#hotel-room-service"
         },
         {
@@ -7374,7 +7374,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4bbc7675bf194c62fe5d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#hotel-room-service"
         },
         {
@@ -7382,7 +7382,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-59dad6631dc3d9d0974a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#hotel-room-service"
         },
         {
@@ -7390,7 +7390,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-47552eccf5c1f9e64e1f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#hotel-room-service"
         },
         {
@@ -7398,7 +7398,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66dd207d7436c257f9b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#hotel-room-service"
         },
         {
@@ -7406,7 +7406,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-10ea62c4398bf9d9a5fd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#hotel-room-service"
         }
       ],
@@ -7743,7 +7743,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6063a2ce85bd3fbb533e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#sustainability-food"
         },
         {
@@ -7751,7 +7751,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15bd88e4c63d09b82507",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#sustainability-food"
         },
         {
@@ -7759,7 +7759,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-37ba3eec276f7d4839d9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#sustainability-food"
         },
         {
@@ -7767,7 +7767,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1e3e34fd262995d7f323",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#sustainability-food"
         },
         {
@@ -7775,7 +7775,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c52153912f82fa2d7aea",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#sustainability-food"
         },
         {
@@ -7783,7 +7783,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3fbdc935e7071285df6c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#sustainability-food"
         },
         {
@@ -7791,7 +7791,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c61aa5f18fa54ae0db3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#sustainability-food"
         },
         {
@@ -7799,7 +7799,7 @@
           "source": "App_bots/DreamFood.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dce57bd8405fc75a539a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFood.json#sustainability-food"
         }
       ],

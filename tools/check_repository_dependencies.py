@@ -41,6 +41,8 @@ def local_python_roots() -> set[str]:
     roots = {path.stem for path in ROOT.glob("*.py")}
     roots.update(path.name for path in ROOT.iterdir() if path.is_dir() and not path.name.startswith("."))
     roots.update(path.stem for path in python_files())
+    # compile_md_bots.py creates this package before its generated-runtime tests import it.
+    roots.add("runtime")
     return roots
 
 

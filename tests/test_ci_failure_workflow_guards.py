@@ -35,6 +35,29 @@ class CiFailureWorkflowGuardTests(unittest.TestCase):
         text = (ROOT / ".github/workflows/actions-failure-watch.yml").read_text(encoding="utf-8")
         self.assertNotIn("Download failed job logs", text)
         self.assertNotIn("job-logs", text)
+        self.assertIn("failure-evidence/metadata", text)
+
+    def test_dependency_review_workflow_has_balanced_manifest_detection_regex(self):
+        workflow = (ROOT / ".github/workflows/dependency-review.yml").read_text(encoding="utf-8")
+        self.assertIn('packages.lock.json)$"; then', workflow)
+        self.assertIn("requirements[^/]*\\.txt$", workflow)
+        self.assertNotIn("packages.lock.json); then", workflow)
+
+    def test_preventive_engineering_workflow_keeps_dependency_review_job_complete(self):
+        workflow = (ROOT / ".github/workflows/buddy-preventive-engineering.yml").read_text(encoding="utf-8")
+        self.assertEqual(workflow.count("\n  summary:\n"), 1)
+        self.assertLess(workflow.index("  dependency_review:"), workflow.index("  summary:"))
+        self.assertIn('echo "changed=true" >> "$GITHUB_OUTPUT"', workflow)
+        self.assertIn("pip-audit -r", workflow)
+        self.assertIn("Record no dependency changes", workflow)
+
+    def test_unified_benchmark_workflow_avoids_unrelated_fallback_and_secret_false_positives(self):
+        text = (ROOT / ".github/workflows/dreamco-unified-system.yml").read_text(encoding="utf-8")
+        self.assertIn("tools/run_optional_script.py tools/run_500_model_benchmarks.py", text)
+        self.assertNotIn("--fallback tools/run_everything_now.py", text)
+        self.assertIn("(?<![A-Za-z0-9])sk-", text)
+        self.assertIn("(?<![A-Za-z0-9])ghp_", text)
+        self.assertIn("(?<![A-Za-z0-9])github_pat_", text)
 
 
 if __name__ == "__main__":

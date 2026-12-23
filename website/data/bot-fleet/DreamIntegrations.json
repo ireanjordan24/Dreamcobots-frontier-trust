@@ -204,7 +204,7 @@
           "source": "App_bots/DreamIntegrations.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0c8f72870f385c883035",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamIntegrations.json#api-map"
         }
       ],
@@ -538,7 +538,7 @@
           "source": "App_bots/DreamIntegrations.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-47412851520285bf0e2e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamIntegrations.json#webhook-tester"
         }
       ],
@@ -872,7 +872,7 @@
           "source": "App_bots/DreamIntegrations.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-397d1e59594645748239",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamIntegrations.json#auth-matrix"
         }
       ],
@@ -1206,7 +1206,7 @@
           "source": "App_bots/DreamIntegrations.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d8aa0c07339b529747d0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamIntegrations.json#idempotency-check"
         }
       ],
@@ -1540,7 +1540,7 @@
           "source": "App_bots/DreamIntegrations.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-54c9717173b2293a7ae8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamIntegrations.json#integration-runbook"
         }
       ],
