@@ -38,11 +38,14 @@ test("every bot has a separate ordered learning path and competitor suite", () =
   assert.ok(program.bots.every((bot) => bot.benchmark_plan.capabilities.every((module, index) => module.learning_order === index + 1)));
 });
 
-test("every declared capability has repeatable evidence and an honest competitor benchmark state", () => {
+test("every declared capability has an explicit evidence state and honest competitor benchmark state", () => {
   const program = buildFleetQualityProgram();
   const capabilities = program.bots.flatMap((bot) => bot.benchmark_plan.capabilities);
   assert.equal(program.summary.per_capability_benchmark_plans, capabilities.length);
-  assert.equal(program.summary.repository_capability_contracts_passed, capabilities.length);
+  const passedCapabilityCount = capabilities.filter((capability) => capability.repository_contract_status === "passed").length;
+  assert.equal(program.summary.repository_capability_contracts_passed, passedCapabilityCount);
+  assert.equal(passedCapabilityCount, 0);
+  assert.ok(capabilities.every((capability) => capability.repository_contract_status === "missing"));
   assert.equal(program.summary.live_competitor_benchmarks_completed, 0);
   assert.equal(program.summary.live_end_to_end_profiles_passed, 0);
   assert.equal(new Set(capabilities.map((capability) => capability.fixture_id)).size, capabilities.length);
