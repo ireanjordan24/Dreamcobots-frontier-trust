@@ -3947,6 +3947,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:a094e37b6f73eb84",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:a3e8d06a95f85f3c",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:f28b2e8f69240681",
       "type": "routes_to"
     },
@@ -4042,6 +4052,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:112cd0807614ba9e",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:6c9848830e2c2537",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:3ed924d8d19b5ca0",
       "type": "routes_to"
     },
@@ -4057,7 +4077,17 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:4c1f986401dd21b1",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:1f90f3d85fd2618e",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:8e535556ec930a69",
       "type": "routes_to"
     },
     {
@@ -4127,6 +4157,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:483902641aef294c",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:34398b13d488ad87",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:a85dabd321ca44b8",
       "type": "routes_to"
     },
@@ -4142,12 +4182,22 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:484619f66f1988cf",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:8bd6a65308f3ac13",
       "type": "routes_to"
     },
     {
       "from": "buddy:learning-os",
       "to": "repo:75a689be8422cd61",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:6ab303ebafff4b04",
       "type": "routes_to"
     },
     {
@@ -16484,6 +16534,36 @@
     },
     {
       "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-capability-tests/DreamAffiliate.json"
+      ],
+      "id": "repo:a094e37b6f73eb84",
+      "kind": "repository_component",
+      "name": "DreamAffiliate.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamAffiliate.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-capability-tests/DreamAgency.json"
+      ],
+      "id": "repo:a3e8d06a95f85f3c",
+      "kind": "repository_component",
+      "name": "DreamAgency.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamAgency.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "agents",
         "tools",
         "interfaces"
@@ -16774,6 +16854,36 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-capability-tests/DreamFoundry.json"
+      ],
+      "id": "repo:112cd0807614ba9e",
+      "kind": "repository_component",
+      "name": "DreamFoundry.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamFoundry.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-capability-tests/DreamFranchise.json"
+      ],
+      "id": "repo:6c9848830e2c2537",
+      "kind": "repository_component",
+      "name": "DreamFranchise.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamFranchise.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-capability-tests/DreamGlobal.json"
       ],
       "id": "repo:3ed924d8d19b5ca0",
@@ -16819,6 +16929,21 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-capability-tests/DreamIntegrations.json"
+      ],
+      "id": "repo:4c1f986401dd21b1",
+      "kind": "repository_component",
+      "name": "DreamIntegrations.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamIntegrations.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-capability-tests/DreamLegal.json"
       ],
       "id": "repo:1f90f3d85fd2618e",
@@ -16826,6 +16951,21 @@
       "name": "DreamLegal.json",
       "readiness": "source_verified",
       "source_path": "website/data/bot-capability-tests/DreamLegal.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-capability-tests/DreamLicensing.json"
+      ],
+      "id": "repo:8e535556ec930a69",
+      "kind": "repository_component",
+      "name": "DreamLicensing.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamLicensing.json",
       "status": "connected"
     },
     {
@@ -17029,6 +17169,36 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-capability-tests/DreamRobotics.json"
+      ],
+      "id": "repo:483902641aef294c",
+      "kind": "repository_component",
+      "name": "DreamRobotics.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamRobotics.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-capability-tests/DreamSaaS.json"
+      ],
+      "id": "repo:34398b13d488ad87",
+      "kind": "repository_component",
+      "name": "DreamSaaS.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamSaaS.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-capability-tests/DreamSalesPro.json"
       ],
       "id": "repo:a85dabd321ca44b8",
@@ -17074,6 +17244,21 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-capability-tests/DreamStreaming.json"
+      ],
+      "id": "repo:484619f66f1988cf",
+      "kind": "repository_component",
+      "name": "DreamStreaming.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamStreaming.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-capability-tests/DreamTrade.json"
       ],
       "id": "repo:8bd6a65308f3ac13",
@@ -17096,6 +17281,21 @@
       "name": "DreamTransport.json",
       "readiness": "source_verified",
       "source_path": "website/data/bot-capability-tests/DreamTransport.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-capability-tests/DreamTravel.json"
+      ],
+      "id": "repo:6ab303ebafff4b04",
+      "kind": "repository_component",
+      "name": "DreamTravel.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-capability-tests/DreamTravel.json",
       "status": "connected"
     },
     {
@@ -20383,30 +20583,30 @@
     "category_counts": {
       "agents": 5,
       "benchmarks": 141,
-      "interfaces": 435,
+      "interfaces": 445,
       "learning": 74,
       "memory": 4,
       "models": 77,
       "ontology": 15,
       "resources": 55,
       "runtime_workflows": 124,
-      "tools": 305,
+      "tools": 315,
       "wrappers_adapters": 33
     },
     "competitor_or_baseline_reference_count": 209,
-    "edge_count": 1061,
+    "edge_count": 1071,
     "external_reference_count": 1975,
-    "node_count": 1062,
+    "node_count": 1072,
     "readiness_counts": {
       "adapter_ready": 10,
       "credentials_required": 3,
       "owner_export_required": 1,
       "repository_verified": 1,
-      "source_verified": 1046,
+      "source_verified": 1056,
       "terms_and_authorization_required": 1
     },
     "status_counts": {
-      "connected": 1047,
+      "connected": 1057,
       "partial": 15
     },
     "unlinked_node_count": 0
