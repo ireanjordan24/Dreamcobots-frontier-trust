@@ -21,7 +21,8 @@ test("DreamSearch indexes the complete routed fleet and reference catalogs", () 
   const capabilityCount = fleet.summary.declared_capability_slots;
   assert.equal(index.summary.indexed_bot_profiles, fleet.summary.profiles);
   assert.equal(index.summary.searchable_capability_terms, capabilityCount);
-  assert.equal(index.summary.indexed_divisions, 45);
+  const systemMap = JSON.parse(readFileSync("website/data/repository-system-map.json", "utf8"));
+  assert.equal(index.summary.indexed_divisions, systemMap.divisions.length);
   assert.equal(index.summary.indexed_models, 500);
   assert.ok(index.summary.indexed_organizations >= 280);
   assert.equal(index.summary.indexed_providers, 200);
