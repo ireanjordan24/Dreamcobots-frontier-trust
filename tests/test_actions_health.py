@@ -26,6 +26,16 @@ class ActionsHealthAuditTest(unittest.TestCase):
         self.assertIn('git push origin "HEAD:${HEAD_BRANCH}"', workflow)
         self.assertNotIn("git push --force", workflow)
 
+    def test_actions_prospectus_matches_the_current_health_inventory(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        health = json.loads((root / "config/generated/actions-health-report.json").read_text(encoding="utf-8"))
+        prospectus = json.loads((root / "config/generated/actions-prospectus.json").read_text(encoding="utf-8"))
+        public_prospectus = json.loads((root / "website/data/actions-prospectus.json").read_text(encoding="utf-8"))
+        self.assertEqual(prospectus["summary"]["workflows"], health["workflow_count"])
+        self.assertEqual(len(prospectus["workflows"]), health["workflow_count"])
+        self.assertEqual(public_prospectus["workflow_count"], health["workflow_count"])
+        self.assertEqual(public_prospectus["schema"], prospectus["schema"])
+
     def test_all_workflows_pass_the_static_health_gate(self) -> None:
         result = main()
         report = json.loads(OUT_JSON.read_text(encoding="utf-8"))
