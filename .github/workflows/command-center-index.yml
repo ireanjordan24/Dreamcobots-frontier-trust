@@ -26,18 +26,26 @@ jobs:
           ref: ${{ github.event.pull_request.head.ref }}
           fetch-depth: 0
           persist-credentials: true
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
+      - name: Install repository dependencies
+        run: npm ci
       - name: Verify generator tests
         run: python3 -m unittest tests.test_command_center_data
-      - name: Regenerate command-center data
-        run: python3 tools/generate_command_center_data.py
+      - name: Regenerate command-center and DreamSearch data
+        run: |
+          python3 tools/generate_command_center_data.py
+          npx tsx tools/generate_dreamco_search_index.ts
       - name: Commit generated command-center data to owner PR branch without force push
         env:
           HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
-          git add command-center/data/*.json website/data/command-center/*.json
+          git add command-center/data/*.json website/data/command-center/*.json config/generated/dreamco_search_index.json website/data/dreamco-search-index.js reports/DREAMCO_SEARCH_INDEX.md
           if git diff --cached --quiet -- command-center/data/ website/data/command-center/; then
             echo "Command-center data is already current."
             exit 0
@@ -79,17 +87,25 @@ jobs:
         run: |
           git fetch origin "${HEAD_BRANCH}"
           git checkout -B "${HEAD_BRANCH}" "origin/${HEAD_BRANCH}"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
+      - name: Install repository dependencies
+        run: npm ci
       - name: Verify generator tests
         run: python3 -m unittest tests.test_command_center_data
       - name: Verify generated data is current
-        run: python3 tools/generate_command_center_data.py --check
+        run: |
+          python3 tools/generate_command_center_data.py --check
+          npm run buddy:search
       - name: Verify command-center route and controls
         run: node --test tests/command-center-page.test.mjs
       - name: Verify JSON syntax
         run: |
-          for file in command-center/data/*.json website/data/command-center/*.json; do
+          for file in command-center/data/*.json website/data/command-center/*.json config/generated/dreamco_search_index.json; do
             python3 -m json.tool "$file" >/dev/null
           done
