@@ -2201,10 +2201,12 @@
       "goal": "evidence data",
       "purpose": "Keep generated registries and dashboards current",
       "what_happens": [
+        "Install repository dependencies",
         "Verify generator tests",
-        "Regenerate command-center data",
+        "Regenerate command-center and DreamSearch data",
         "Commit generated command-center data to owner PR branch without force push",
         "Refresh owner PR checkout after generated data publication",
+        "Install repository dependencies",
         "Verify generator tests",
         "Verify generated data is current",
         "Verify command-center route and controls",
