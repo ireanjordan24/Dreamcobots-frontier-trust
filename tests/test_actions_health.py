@@ -27,6 +27,7 @@ class ActionsHealthAuditTest(unittest.TestCase):
         self.assertNotIn("git push --force", workflow)
 
     def test_actions_prospectus_matches_the_current_health_inventory(self) -> None:
+        self.assertEqual(main(), 0)
         root = Path(__file__).resolve().parents[1]
         health = json.loads((root / "config/generated/actions-health-report.json").read_text(encoding="utf-8"))
         prospectus = json.loads((root / "config/generated/actions-prospectus.json").read_text(encoding="utf-8"))
