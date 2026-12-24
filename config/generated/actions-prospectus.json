@@ -2202,8 +2202,10 @@
       "purpose": "Keep generated registries and dashboards current",
       "what_happens": [
         "Verify generator tests",
-        "Regenerate command-center data on owner PR",
-        "Commit generated command-center data to owner PR branch",
+        "Regenerate command-center data",
+        "Commit generated command-center data to owner PR branch without force push",
+        "Refresh owner PR checkout after generated data publication",
+        "Verify generator tests",
         "Verify generated data is current",
         "Verify command-center route and controls",
         "Verify JSON syntax"
@@ -2222,12 +2224,12 @@
       "runtime_status": "unknown_until_run_evidence_loaded",
       "errors": [],
       "warnings": [],
-      "runner_jobs": 1,
+      "runner_jobs": 2,
       "controls": {
         "permissions_declared": true,
-        "concurrency_declared": false,
-        "job_timeouts_declared": 1,
-        "runner_jobs": 1,
+        "concurrency_declared": true,
+        "job_timeouts_declared": 2,
+        "runner_jobs": 2,
         "artifacts_declared": false
       },
       "upgrades": [
