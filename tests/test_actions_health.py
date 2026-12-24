@@ -29,7 +29,7 @@ class ActionsHealthAuditTest(unittest.TestCase):
     def test_owner_pr_refreshes_and_commits_current_actions_prospectus(self) -> None:
         workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "actions-health.yml").read_text(encoding="utf-8")
         self.assertIn("python3 tools/build_actions_prospectus.py", workflow)
-        self.assertIn("git add -f config/generated/actions-prospectus.json website/data/actions-prospectus.json", workflow)
+        self.assertIn("git add -A config/generated website/data reports", workflow)
         self.assertIn("rm -f config/generated/actions-health-report.json", workflow)
         self.assertNotIn("git add -f config/generated/actions-health-report.json", workflow)
         self.assertIn("Verify Actions prospectus is current", workflow)
