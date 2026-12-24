@@ -30,6 +30,8 @@ class ActionsHealthAuditTest(unittest.TestCase):
         workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "actions-health.yml").read_text(encoding="utf-8")
         self.assertIn("python3 tools/build_actions_prospectus.py", workflow)
         self.assertIn("git add -f config/generated/actions-prospectus.json website/data/actions-prospectus.json", workflow)
+        self.assertIn("rm -f config/generated/actions-health-report.json", workflow)
+        self.assertNotIn("git add -f config/generated/actions-health-report.json", workflow)
         self.assertIn("Verify Actions prospectus is current", workflow)
 
     def test_all_workflows_pass_the_static_health_gate(self) -> None:
