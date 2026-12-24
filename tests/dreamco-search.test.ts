@@ -22,6 +22,7 @@ test("DreamSearch indexes the complete routed fleet and reference catalogs", () 
   assert.equal(index.summary.indexed_bot_profiles, fleet.summary.profiles);
   assert.equal(index.summary.searchable_capability_terms, capabilityCount);
   assert.equal(index.summary.indexed_divisions, fleet.summary.divisions);
+  assert.equal(index.documents.filter((item) => item.type === "division").length, fleet.summary.divisions);
   assert.equal(index.summary.indexed_models, 500);
   assert.ok(index.summary.indexed_organizations >= 280);
   assert.equal(index.summary.indexed_providers, 200);
