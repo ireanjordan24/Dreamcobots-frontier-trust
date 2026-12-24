@@ -3912,6 +3912,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:992302402305bc51",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:f480279c60ef3e25",
       "type": "routes_to"
     },
@@ -16381,6 +16386,20 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/actions-health-report.json"
+      ],
+      "id": "repo:992302402305bc51",
+      "kind": "repository_component",
+      "name": "actions-health-report.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/actions-health-report.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/actions-prospectus.json"
       ],
       "id": "repo:f480279c60ef3e25",
@@ -20364,7 +20383,7 @@
     "category_counts": {
       "agents": 5,
       "benchmarks": 141,
-      "interfaces": 434,
+      "interfaces": 435,
       "learning": 74,
       "memory": 4,
       "models": 77,
@@ -20375,19 +20394,19 @@
       "wrappers_adapters": 33
     },
     "competitor_or_baseline_reference_count": 209,
-    "edge_count": 1060,
+    "edge_count": 1061,
     "external_reference_count": 1975,
-    "node_count": 1061,
+    "node_count": 1062,
     "readiness_counts": {
       "adapter_ready": 10,
       "credentials_required": 3,
       "owner_export_required": 1,
       "repository_verified": 1,
-      "source_verified": 1045,
+      "source_verified": 1046,
       "terms_and_authorization_required": 1
     },
     "status_counts": {
-      "connected": 1046,
+      "connected": 1047,
       "partial": 15
     },
     "unlinked_node_count": 0
