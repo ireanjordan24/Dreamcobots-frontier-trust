@@ -551,7 +551,7 @@
         "Static audit diagnostics",
         "Generate current Actions prospectus on owner PR",
         "Install locked Node dependencies for generated registries",
-        "Regenerate canonical fleet and quality artifacts on owner PR",
+        "Regenerate canonical fleet, quality, calculator, and learning graph artifacts on owner PR",
         "Commit generated Actions health and prospectus evidence to owner PR branch",
         "Verify Actions prospectus is current",
         "Live audit of GitHub Actions state",
@@ -1779,7 +1779,11 @@
         "Checkout exact PR head",
         "Detect dependency manifest changes",
         "Enforce preventive gate",
-        "Dependency review",
+        "Set up Node for complete lockfile audit",
+        "Set up Python for requirements audit",
+        "Probe GitHub dependency graph availability",
+        "Review dependency changes with GitHub",
+        "Full dependency audit fallback when GitHub graph is unavailable",
         "Record no dependency changes",
         "Enforce preventive gate"
       ],
@@ -2377,7 +2381,11 @@
       "purpose": "Reduce security, dependency, and credential risk",
       "what_happens": [
         "Detect dependency manifest changes",
-        "Review dependency changes",
+        "Set up Node for complete lockfile audit",
+        "Set up Python for requirements audit",
+        "Probe GitHub dependency graph availability",
+        "Review dependency changes with GitHub",
+        "Full dependency audit fallback when GitHub graph is unavailable",
         "Record no dependency changes"
       ],
       "outputs": [

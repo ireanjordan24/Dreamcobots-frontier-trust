@@ -37,6 +37,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:cf2c00d88c26c1af",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:0af7f383dcdf57c3",
       "type": "routes_to"
     },
@@ -77,7 +82,22 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:d709e32b42ef9b78",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:8afe55b6509250f6",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:d99c7896dfe818c6",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:4795e9b091bdc906",
       "type": "routes_to"
     },
     {
@@ -112,6 +132,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:1d5937ab15217197",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:486800e3b1d9d3ad",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:22d5d0468a6ed023",
       "type": "routes_to"
     },
@@ -127,7 +157,22 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:b52f606b5393ead9",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:64e0ea092fcadcde",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:1d23e2f97a1f0ae4",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:94ea8c9e53204830",
       "type": "routes_to"
     },
     {
@@ -153,6 +198,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:ae51176d6c4d9d83",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:9faf580cb4b63be8",
       "type": "routes_to"
     },
     {
@@ -222,6 +272,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:237223d8684fa3bc",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:65ce08ffef7a85ec",
       "type": "routes_to"
     },
@@ -238,6 +293,26 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:a2da0412f601b38b",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:64499e990f84a93a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:170664ec55b49c0a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:d933434b73b78d4e",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:1b9c650a8fbf4cb0",
       "type": "routes_to"
     },
     {
@@ -272,7 +347,7 @@
     },
     {
       "from": "buddy:learning-os",
-      "to": "repo:267452bb53d388a7",
+      "to": "repo:b9c2c4e79a5fdaec",
       "type": "routes_to"
     },
     {
@@ -482,6 +557,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:71b82be6aae982e0",
+      "type": "trained_by"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:c332a5ebdd7e953b",
       "type": "trained_by"
     },
@@ -503,6 +583,21 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:74510ecc9f626041",
+      "type": "trained_by"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:b87f1865ccbe1c35",
+      "type": "trained_by"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:e9d07090a78fe9fd",
+      "type": "trained_by"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:5e4730f1c152d99f",
       "type": "trained_by"
     },
     {
@@ -1622,6 +1717,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:991602881d6b2b1e",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:89f6a51100d4948f",
       "type": "routes_to"
     },
@@ -1917,6 +2017,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:9d01fc0388aeccb0",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:1c7cea7dd7cb1eee",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:a3d5a0164f4a9ead",
       "type": "trained_by"
     },
@@ -1957,6 +2067,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:da90de26007e2ef5",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:7c29d9e3c15f6be9",
       "type": "routes_to"
     },
@@ -1987,6 +2102,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:00345e54706f5f5c",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:3da0d10ce073e7c5",
       "type": "routes_to"
     },
@@ -1999,6 +2119,11 @@
       "from": "buddy:learning-os",
       "to": "repo:ae75d405620b9a81",
       "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:5dba59eee0d3d2d9",
+      "type": "trained_by"
     },
     {
       "from": "buddy:learning-os",
@@ -2083,6 +2208,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:f0ba3e292c3db84b",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:6d6057670f902792",
       "type": "routes_to"
     },
     {
@@ -2397,6 +2527,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:c2a51d4d02ec76ad",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:b41499b697b2e4d4",
       "type": "routes_to"
     },
@@ -2407,7 +2542,17 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:248fd98ca429c855",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:87c7903ab9171a2a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:291b5481b6f95ad4",
       "type": "routes_to"
     },
     {
@@ -2448,6 +2593,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:087c1775bb71f73f",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:213558a1e452ef38",
       "type": "routes_to"
     },
     {
@@ -2527,6 +2677,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:c908636d8012130e",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:3805d45958336fbb",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:889327002a7cc1d2",
       "type": "routes_to"
     },
@@ -2568,6 +2728,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:a365144fb0e5b5ef",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:7469ddd0b18e8d1f",
       "type": "routes_to"
     },
     {
@@ -2667,7 +2832,17 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:33a5540efe2a85c5",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:8e5d8a3143d39678",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:8671cfd9ef080f4a",
       "type": "routes_to"
     },
     {
@@ -2678,6 +2853,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:1acb3657e3dd500f",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:1b630fc8ea06f2bb",
       "type": "routes_to"
     },
     {
@@ -2718,6 +2898,26 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:1d13b6c4f522c978",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:ff79b3e2a8027cbb",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:d9cc46d47e29ae12",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:e404b466f2976fea",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:d5abd54f462f8b2d",
       "type": "routes_to"
     },
     {
@@ -2847,6 +3047,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:7a464e190fa24101",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:14253c466dc4d0ad",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:64ad8917fefdb7dc",
       "type": "routes_to"
     },
@@ -2907,7 +3117,17 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:296347402098412a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:f259b7afd1d93527",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:be9d8543018473d3",
       "type": "routes_to"
     },
     {
@@ -2918,6 +3138,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:36f066503f2a4202",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:1cc79e50145d9fc0",
       "type": "routes_to"
     },
     {
@@ -2953,6 +3178,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:3e4559b71d07624c",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:8f0fcae1f8f9f43c",
       "type": "routes_to"
     },
     {
@@ -3157,7 +3387,22 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:6e2ba4dac3b510d1",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:c6fe15d093bcbfa5",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:1d964ba44b404b3a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:4c0ec8cbaf0dfc5d",
       "type": "routes_to"
     },
     {
@@ -3172,7 +3417,22 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:55db924b52e95253",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:6da7413a6a8a9e96",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:273e462805f97c86",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:c5f05ff6c9483d14",
       "type": "routes_to"
     },
     {
@@ -3198,6 +3458,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:3d68336794f791d4",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:1adf96fe7fce6a53",
       "type": "routes_to"
     },
     {
@@ -3232,7 +3497,17 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:5cc0fa9e329b7b08",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:aecff0b2a605ff6a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:c60f92cb4dce0743",
       "type": "routes_to"
     },
     {
@@ -3273,6 +3548,16 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:0975a3a136a2e26d",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:f881d9b05899d8f7",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:d78c4e0f2f8e089a",
       "type": "routes_to"
     },
     {
@@ -3352,6 +3637,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:ecadf1d40ccc7f88",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:2829ff830577c7ed",
       "type": "routes_to"
     },
@@ -3423,6 +3713,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:ff7755d32f0ee3db",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:c981ff6a99738b6b",
       "type": "routes_to"
     },
     {
@@ -3507,6 +3802,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:985fa81efa56c068",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:d5ccbe36513d8198",
       "type": "routes_to"
     },
@@ -3518,6 +3818,16 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:7b60b871a94c4b96",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:f1a525adfbca657b",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:cea9002b5d82c581",
       "type": "routes_to"
     },
     {
@@ -3538,6 +3848,16 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:c7c34aadc64df2d7",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:a61cbee356c206f0",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:2b9e3ce97c1b845b",
       "type": "routes_to"
     },
     {
@@ -3862,6 +4182,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:5c6c8faec2f2a9a4",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:59391a06a8f589dd",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:1850a6279cecde05",
       "type": "routes_to"
     },
@@ -3957,6 +4287,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:97d88d269e001144",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:6cbce90a32df396c",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:425714dfff06fc6a",
       "type": "routes_to"
     },
@@ -3972,7 +4312,17 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:d5079bfbe4e228e3",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:72ea3d8e8bb34237",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:f418b83ad4cbc428",
       "type": "routes_to"
     },
     {
@@ -4042,6 +4392,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:8137e6e9e9ca918a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:dd9c1cf70faa8a0e",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:bf1f81fc89ddcc63",
       "type": "routes_to"
     },
@@ -4057,6 +4417,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:c93816c2200e0a0b",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:2ffed7b24d89bcdd",
       "type": "routes_to"
     },
@@ -4067,12 +4432,22 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:80becb80151619f9",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:33a1673e4fa19fa4",
       "type": "routes_to"
     },
     {
       "from": "buddy:learning-os",
       "to": "repo:00d7c17ece29a4d9",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:1cc6e8b0eb59ffc2",
       "type": "routes_to"
     },
     {
@@ -4347,7 +4722,27 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:4222965cfbbd6112",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:0ae8c4627a9ee2fd",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:e7542c30cf9272c5",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:0911aa99887b2ba1",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:5da3c33e6f4dac98",
       "type": "routes_to"
     },
     {
@@ -4382,6 +4777,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:f28145534d9a0c97",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:29d9a12d2b9e6cc3",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:dd6e9ec6ba46d1b4",
       "type": "routes_to"
     },
@@ -4398,6 +4803,16 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:ba7d5c0f117c9817",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:b2ae83a4723bb216",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:6de5ec3c9dc4a227",
       "type": "routes_to"
     },
     {
@@ -4443,6 +4858,21 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:5913c6785cafdb49",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:2db0872257ee1015",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:c307472439bef856",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:52e9bdd325c36bfb",
       "type": "routes_to"
     },
     {
@@ -4542,7 +4972,22 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:af4d4e29fcd3484f",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:f21818a5fe5fd464",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:e319b987091cf592",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:db43bf7af9612c53",
       "type": "routes_to"
     },
     {
@@ -4583,6 +5028,11 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:bcae3f00405fe905",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:8cb9d6e4da5bb742",
       "type": "routes_to"
     },
     {
@@ -4672,6 +5122,11 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:16b5eb114ac2e2c4",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:4a0f39f2e7e8e817",
       "type": "routes_to"
     },
@@ -4707,6 +5162,16 @@
     },
     {
       "from": "buddy:learning-os",
+      "to": "repo:5ab7e1db9fc65405",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:b8585a2ab53edfff",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
       "to": "repo:d926a2ed197fbb8c",
       "type": "routes_to"
     },
@@ -4733,6 +5198,16 @@
     {
       "from": "buddy:learning-os",
       "to": "repo:f65c84cb95aab09a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:b4e7696bd213707a",
+      "type": "routes_to"
+    },
+    {
+      "from": "buddy:learning-os",
+      "to": "repo:9506d205bf4d65ff",
       "type": "routes_to"
     },
     {
@@ -4947,6 +5422,20 @@
     },
     {
       "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/autonomous-systems-builder.yml"
+      ],
+      "id": "repo:cf2c00d88c26c1af",
+      "kind": "repository_component",
+      "name": "autonomous-systems-builder.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/autonomous-systems-builder.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "benchmarks",
         "runtime_workflows"
       ],
@@ -5070,6 +5559,34 @@
         "runtime_workflows"
       ],
       "evidence": [
+        ".github/workflows/bot-production-readiness.yml"
+      ],
+      "id": "repo:d709e32b42ef9b78",
+      "kind": "repository_component",
+      "name": "bot-production-readiness.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/bot-production-readiness.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/branch-health-daily.yml"
+      ],
+      "id": "repo:8afe55b6509250f6",
+      "kind": "repository_component",
+      "name": "branch-health-daily.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/branch-health-daily.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
         ".github/workflows/buddy-1000-source-learning.yml"
       ],
       "id": "repo:d99c7896dfe818c6",
@@ -5077,6 +5594,20 @@
       "name": "buddy-1000-source-learning.yml",
       "readiness": "source_verified",
       "source_path": ".github/workflows/buddy-1000-source-learning.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/buddy-24h-sandbox-soak.yml"
+      ],
+      "id": "repo:4795e9b091bdc906",
+      "kind": "repository_component",
+      "name": "buddy-24h-sandbox-soak.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/buddy-24h-sandbox-soak.yml",
       "status": "connected"
     },
     {
@@ -5170,6 +5701,34 @@
         "runtime_workflows"
       ],
       "evidence": [
+        ".github/workflows/buddy-hub-learning-packages.yml"
+      ],
+      "id": "repo:1d5937ab15217197",
+      "kind": "repository_component",
+      "name": "buddy-hub-learning-packages.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/buddy-hub-learning-packages.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/buddy-learning-proof.yml"
+      ],
+      "id": "repo:486800e3b1d9d3ad",
+      "kind": "repository_component",
+      "name": "buddy-learning-proof.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/buddy-learning-proof.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
         ".github/workflows/buddy-learning-regression.yml"
       ],
       "id": "repo:22d5d0468a6ed023",
@@ -5212,6 +5771,20 @@
         "runtime_workflows"
       ],
       "evidence": [
+        ".github/workflows/buddy-repository-intake.yml"
+      ],
+      "id": "repo:b52f606b5393ead9",
+      "kind": "repository_component",
+      "name": "buddy-repository-intake.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/buddy-repository-intake.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
         ".github/workflows/buddy-sandbox-bootcamp.yml"
       ],
       "id": "repo:64e0ea092fcadcde",
@@ -5219,6 +5792,34 @@
       "name": "buddy-sandbox-bootcamp.yml",
       "readiness": "source_verified",
       "source_path": ".github/workflows/buddy-sandbox-bootcamp.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/buddy-task-outcome-verifier.yml"
+      ],
+      "id": "repo:1d23e2f97a1f0ae4",
+      "kind": "repository_component",
+      "name": "buddy-task-outcome-verifier.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/buddy-task-outcome-verifier.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/build-updates-now.yml"
+      ],
+      "id": "repo:94ea8c9e53204830",
+      "kind": "repository_component",
+      "name": "build-updates-now.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/build-updates-now.yml",
       "status": "connected"
     },
     {
@@ -5289,6 +5890,20 @@
       "name": "command-center-index.yml",
       "readiness": "source_verified",
       "source_path": ".github/workflows/command-center-index.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/compile-md-bots.yml"
+      ],
+      "id": "repo:9faf580cb4b63be8",
+      "kind": "repository_component",
+      "name": "compile-md-bots.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/compile-md-bots.yml",
       "status": "connected"
     },
     {
@@ -5479,6 +6094,20 @@
         "runtime_workflows"
       ],
       "evidence": [
+        ".github/workflows/frontier-claim-trust-gate.yml"
+      ],
+      "id": "repo:237223d8684fa3bc",
+      "kind": "repository_component",
+      "name": "frontier-claim-trust-gate.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/frontier-claim-trust-gate.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
         ".github/workflows/full-system-certification.yml"
       ],
       "id": "repo:65ce08ffef7a85ec",
@@ -5528,6 +6157,62 @@
       "name": "greenkeeper-root-cause.yml",
       "readiness": "source_verified",
       "source_path": ".github/workflows/greenkeeper-root-cause.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/grok-owner-systems.yml"
+      ],
+      "id": "repo:64499e990f84a93a",
+      "kind": "repository_component",
+      "name": "grok-owner-systems.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/grok-owner-systems.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/grok-team.yml"
+      ],
+      "id": "repo:170664ec55b49c0a",
+      "kind": "repository_component",
+      "name": "grok-team.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/grok-team.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/grok-twins-hf-study.yml"
+      ],
+      "id": "repo:d933434b73b78d4e",
+      "kind": "repository_component",
+      "name": "grok-twins-hf-study.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/grok-twins-hf-study.yml",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "runtime_workflows"
+      ],
+      "evidence": [
+        ".github/workflows/intelligent-issue-cleaner.yml"
+      ],
+      "id": "repo:1b9c650a8fbf4cb0",
+      "kind": "repository_component",
+      "name": "intelligent-issue-cleaner.yml",
+      "readiness": "source_verified",
+      "source_path": ".github/workflows/intelligent-issue-cleaner.yml",
       "status": "connected"
     },
     {
@@ -5620,13 +6305,13 @@
         "runtime_workflows"
       ],
       "evidence": [
-        ".github/workflows/pages.yml"
+        ".github/workflows/original-bot-placement.yml"
       ],
-      "id": "repo:267452bb53d388a7",
+      "id": "repo:b9c2c4e79a5fdaec",
       "kind": "repository_component",
-      "name": "pages.yml",
+      "name": "original-bot-placement.yml",
       "readiness": "source_verified",
-      "source_path": ".github/workflows/pages.yml",
+      "source_path": ".github/workflows/original-bot-placement.yml",
       "status": "connected"
     },
     {
@@ -6218,6 +6903,20 @@
         "learning"
       ],
       "evidence": [
+        "buddy/learning/learning_strategies_catalog.json"
+      ],
+      "id": "repo:71b82be6aae982e0",
+      "kind": "repository_component",
+      "name": "learning_strategies_catalog.json",
+      "readiness": "source_verified",
+      "source_path": "buddy/learning/learning_strategies_catalog.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "learning"
+      ],
+      "evidence": [
         "buddy/learning/mastery_decision.py"
       ],
       "id": "repo:c332a5ebdd7e953b",
@@ -6283,6 +6982,48 @@
       "name": "open_code_perspective.py",
       "readiness": "source_verified",
       "source_path": "buddy/learning/open_code_perspective.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "learning"
+      ],
+      "evidence": [
+        "buddy/learning/reasoning_and_learning_registry.py"
+      ],
+      "id": "repo:b87f1865ccbe1c35",
+      "kind": "repository_component",
+      "name": "reasoning_and_learning_registry.py",
+      "readiness": "source_verified",
+      "source_path": "buddy/learning/reasoning_and_learning_registry.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "learning"
+      ],
+      "evidence": [
+        "buddy/learning/reasoning_and_learning_registry_test.py"
+      ],
+      "id": "repo:e9d07090a78fe9fd",
+      "kind": "repository_component",
+      "name": "reasoning_and_learning_registry_test.py",
+      "readiness": "source_verified",
+      "source_path": "buddy/learning/reasoning_and_learning_registry_test.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "learning"
+      ],
+      "evidence": [
+        "buddy/learning/reasoning_techniques_catalog.json"
+      ],
+      "id": "repo:5e4730f1c152d99f",
+      "kind": "repository_component",
+      "name": "reasoning_techniques_catalog.json",
+      "readiness": "source_verified",
+      "source_path": "buddy/learning/reasoning_techniques_catalog.json",
       "status": "connected"
     },
     {
@@ -9425,6 +10166,20 @@
         "resources"
       ],
       "evidence": [
+        "config/buddy-study-resources-1001-1100-must-have.json"
+      ],
+      "id": "repo:991602881d6b2b1e",
+      "kind": "repository_component",
+      "name": "buddy-study-resources-1001-1100-must-have.json",
+      "readiness": "source_verified",
+      "source_path": "config/buddy-study-resources-1001-1100-must-have.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "resources"
+      ],
+      "evidence": [
         "config/buddy-study-resources-101-200.json"
       ],
       "id": "repo:89f6a51100d4948f",
@@ -10255,6 +11010,34 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "config/hf-capability-download-map.json"
+      ],
+      "id": "repo:9d01fc0388aeccb0",
+      "kind": "repository_component",
+      "name": "hf-capability-download-map.json",
+      "readiness": "source_verified",
+      "source_path": "config/hf-capability-download-map.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "config/huggingface-capability-packs.json"
+      ],
+      "id": "repo:1c7cea7dd7cb1eee",
+      "kind": "repository_component",
+      "name": "huggingface-capability-packs.json",
+      "readiness": "source_verified",
+      "source_path": "config/huggingface-capability-packs.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "learning"
       ],
       "evidence": [
@@ -10367,6 +11150,20 @@
     },
     {
       "categories": [
+        "models"
+      ],
+      "evidence": [
+        "config/model-hub-scan-targets.json"
+      ],
+      "id": "repo:da90de26007e2ef5",
+      "kind": "repository_component",
+      "name": "model-hub-scan-targets.json",
+      "readiness": "source_verified",
+      "source_path": "config/model-hub-scan-targets.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "models",
         "benchmarks"
       ],
@@ -10452,6 +11249,20 @@
     },
     {
       "categories": [
+        "benchmarks"
+      ],
+      "evidence": [
+        "config/pass-all-500-benchmarks.json"
+      ],
+      "id": "repo:00345e54706f5f5c",
+      "kind": "repository_component",
+      "name": "pass-all-500-benchmarks.json",
+      "readiness": "source_verified",
+      "source_path": "config/pass-all-500-benchmarks.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "runtime_workflows"
       ],
       "evidence": [
@@ -10490,6 +11301,20 @@
       "name": "reality_benchmark_suite.json",
       "readiness": "source_verified",
       "source_path": "config/reality_benchmark_suite.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "learning"
+      ],
+      "evidence": [
+        "config/reasoning_learning_marketplace.json"
+      ],
+      "id": "repo:5dba59eee0d3d2d9",
+      "kind": "repository_component",
+      "name": "reasoning_learning_marketplace.json",
+      "readiness": "source_verified",
+      "source_path": "config/reasoning_learning_marketplace.json",
       "status": "connected"
     },
     {
@@ -10728,6 +11553,20 @@
       "name": "adapters.py",
       "readiness": "source_verified",
       "source_path": "dreamco_platform/social/adapters.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "models"
+      ],
+      "evidence": [
+        "foundry/customer_model_builder.py"
+      ],
+      "id": "repo:6d6057670f902792",
+      "kind": "repository_component",
+      "name": "customer_model_builder.py",
+      "readiness": "source_verified",
+      "source_path": "foundry/customer_model_builder.py",
       "status": "connected"
     },
     {
@@ -11608,6 +12447,20 @@
         "tools"
       ],
       "evidence": [
+        "tests/test_build_hf_capability_packs.py"
+      ],
+      "id": "repo:c2a51d4d02ec76ad",
+      "kind": "repository_component",
+      "name": "test_build_hf_capability_packs.py",
+      "readiness": "source_verified",
+      "source_path": "tests/test_build_hf_capability_packs.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
         "tests/test_capability_scorecard.py"
       ],
       "id": "repo:b41499b697b2e4d4",
@@ -11633,6 +12486,20 @@
     },
     {
       "categories": [
+        "resources"
+      ],
+      "evidence": [
+        "tests/test_check_must_have_study_resources.py"
+      ],
+      "id": "repo:248fd98ca429c855",
+      "kind": "repository_component",
+      "name": "test_check_must_have_study_resources.py",
+      "readiness": "source_verified",
+      "source_path": "tests/test_check_must_have_study_resources.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "interfaces"
       ],
       "evidence": [
@@ -11643,6 +12510,20 @@
       "name": "test_command_center_data.py",
       "readiness": "source_verified",
       "source_path": "tests/test_command_center_data.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "models"
+      ],
+      "evidence": [
+        "tests/test_customer_model_builder.py"
+      ],
+      "id": "repo:291b5481b6f95ad4",
+      "kind": "repository_component",
+      "name": "test_customer_model_builder.py",
+      "readiness": "source_verified",
+      "source_path": "tests/test_customer_model_builder.py",
       "status": "connected"
     },
     {
@@ -11757,6 +12638,20 @@
       "name": "actions_recovery_dashboard.py",
       "readiness": "source_verified",
       "source_path": "tools/actions_recovery_dashboard.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/assign_grok_playbook.py"
+      ],
+      "id": "repo:213558a1e452ef38",
+      "kind": "repository_component",
+      "name": "assign_grok_playbook.py",
+      "readiness": "source_verified",
+      "source_path": "tools/assign_grok_playbook.py",
       "status": "connected"
     },
     {
@@ -11981,6 +12876,34 @@
         "tools"
       ],
       "evidence": [
+        "tools/branch_conflict_team.py"
+      ],
+      "id": "repo:c908636d8012130e",
+      "kind": "repository_component",
+      "name": "branch_conflict_team.py",
+      "readiness": "source_verified",
+      "source_path": "tools/branch_conflict_team.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/branch_health_daily.py"
+      ],
+      "id": "repo:3805d45958336fbb",
+      "kind": "repository_component",
+      "name": "branch_health_daily.py",
+      "readiness": "source_verified",
+      "source_path": "tools/branch_health_daily.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
         "tools/buddy_bootcamp_engine.py"
       ],
       "id": "repo:889327002a7cc1d2",
@@ -12101,6 +13024,20 @@
       "name": "buddy_masterbot_training_lane.py",
       "readiness": "source_verified",
       "source_path": "tools/buddy_masterbot_training_lane.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/buddy_scan_hubs.py"
+      ],
+      "id": "repo:7469ddd0b18e8d1f",
+      "kind": "repository_component",
+      "name": "buddy_scan_hubs.py",
+      "readiness": "source_verified",
+      "source_path": "tools/buddy_scan_hubs.py",
       "status": "connected"
     },
     {
@@ -12380,6 +13317,21 @@
     },
     {
       "categories": [
+        "models",
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_customer_model_plan.py"
+      ],
+      "id": "repo:33a5540efe2a85c5",
+      "kind": "repository_component",
+      "name": "build_customer_model_plan.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_customer_model_plan.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "tools"
       ],
       "evidence": [
@@ -12390,6 +13342,20 @@
       "name": "build_division_superbot_manifests.py",
       "readiness": "source_verified",
       "source_path": "tools/build_division_superbot_manifests.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_dream_systems.py"
+      ],
+      "id": "repo:8671cfd9ef080f4a",
+      "kind": "repository_component",
+      "name": "build_dream_systems.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_dream_systems.py",
       "status": "connected"
     },
     {
@@ -12418,6 +13384,20 @@
       "name": "build_fleet_shared_improvement_adoption_map.py",
       "readiness": "source_verified",
       "source_path": "tools/build_fleet_shared_improvement_adoption_map.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_foundry_guides.py"
+      ],
+      "id": "repo:1b630fc8ea06f2bb",
+      "kind": "repository_component",
+      "name": "build_foundry_guides.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_foundry_guides.py",
       "status": "connected"
     },
     {
@@ -12533,6 +13513,62 @@
       "name": "build_government_signal_gap_backlog.py",
       "readiness": "source_verified",
       "source_path": "tools/build_government_signal_gap_backlog.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_grok_bot_twins.py"
+      ],
+      "id": "repo:ff79b3e2a8027cbb",
+      "kind": "repository_component",
+      "name": "build_grok_bot_twins.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_grok_bot_twins.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_grok_caretakers.py"
+      ],
+      "id": "repo:d9cc46d47e29ae12",
+      "kind": "repository_component",
+      "name": "build_grok_caretakers.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_grok_caretakers.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_hf_capability_packs.py"
+      ],
+      "id": "repo:e404b466f2976fea",
+      "kind": "repository_component",
+      "name": "build_hf_capability_packs.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_hf_capability_packs.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_hf_download_packages.py"
+      ],
+      "id": "repo:d5abd54f462f8b2d",
+      "kind": "repository_component",
+      "name": "build_hf_download_packages.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_hf_download_packages.py",
       "status": "connected"
     },
     {
@@ -12894,6 +13930,34 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_updates_now.py"
+      ],
+      "id": "repo:7a464e190fa24101",
+      "kind": "repository_component",
+      "name": "build_updates_now.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_updates_now.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/build_user_money_map.py"
+      ],
+      "id": "repo:14253c466dc4d0ad",
+      "kind": "repository_component",
+      "name": "build_user_money_map.py",
+      "readiness": "source_verified",
+      "source_path": "tools/build_user_money_map.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "benchmarks",
         "tools"
       ],
@@ -13066,6 +14130,20 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/check_frontier_claim_trust_gates.py"
+      ],
+      "id": "repo:296347402098412a",
+      "kind": "repository_component",
+      "name": "check_frontier_claim_trust_gates.py",
+      "readiness": "source_verified",
+      "source_path": "tools/check_frontier_claim_trust_gates.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "benchmarks",
         "tools"
       ],
@@ -13077,6 +14155,21 @@
       "name": "check_guardrails_benchmark_program.py",
       "readiness": "source_verified",
       "source_path": "tools/check_guardrails_benchmark_program.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "resources",
+        "tools"
+      ],
+      "evidence": [
+        "tools/check_must_have_study_resources.py"
+      ],
+      "id": "repo:be9d8543018473d3",
+      "kind": "repository_component",
+      "name": "check_must_have_study_resources.py",
+      "readiness": "source_verified",
+      "source_path": "tools/check_must_have_study_resources.py",
       "status": "connected"
     },
     {
@@ -13105,6 +14198,20 @@
       "name": "check_shared_fleet_improvement_inheritance.py",
       "readiness": "source_verified",
       "source_path": "tools/check_shared_fleet_improvement_inheritance.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/compile_md_bots.py"
+      ],
+      "id": "repo:1cc79e50145d9fc0",
+      "kind": "repository_component",
+      "name": "compile_md_bots.py",
+      "readiness": "source_verified",
+      "source_path": "tools/compile_md_bots.py",
       "status": "connected"
     },
     {
@@ -13204,6 +14311,20 @@
       "name": "dreamco_generator_factory.py",
       "readiness": "source_verified",
       "source_path": "tools/dreamco_generator_factory.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/ensure_bots_production_ready.py"
+      ],
+      "id": "repo:8f0fcae1f8f9f43c",
+      "kind": "repository_component",
+      "name": "ensure_bots_production_ready.py",
+      "readiness": "source_verified",
+      "source_path": "tools/ensure_bots_production_ready.py",
       "status": "connected"
     },
     {
@@ -13785,6 +14906,34 @@
         "tools"
       ],
       "evidence": [
+        "tools/grok_run_owner_systems.py"
+      ],
+      "id": "repo:6e2ba4dac3b510d1",
+      "kind": "repository_component",
+      "name": "grok_run_owner_systems.py",
+      "readiness": "source_verified",
+      "source_path": "tools/grok_run_owner_systems.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/grow_fleet_and_playbook.py"
+      ],
+      "id": "repo:c6fe15d093bcbfa5",
+      "kind": "repository_component",
+      "name": "grow_fleet_and_playbook.py",
+      "readiness": "source_verified",
+      "source_path": "tools/grow_fleet_and_playbook.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
         "tools/idea_to_superbot_issue.py"
       ],
       "id": "repo:1d964ba44b404b3a",
@@ -13792,6 +14941,20 @@
       "name": "idea_to_superbot_issue.py",
       "readiness": "source_verified",
       "source_path": "tools/idea_to_superbot_issue.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/issue_cleaner/clean_issues.py"
+      ],
+      "id": "repo:4c0ec8cbaf0dfc5d",
+      "kind": "repository_component",
+      "name": "clean_issues.py",
+      "readiness": "source_verified",
+      "source_path": "tools/issue_cleaner/clean_issues.py",
       "status": "connected"
     },
     {
@@ -13824,6 +14987,20 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/place_original_bots.py"
+      ],
+      "id": "repo:55db924b52e95253",
+      "kind": "repository_component",
+      "name": "place_original_bots.py",
+      "readiness": "source_verified",
+      "source_path": "tools/place_original_bots.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "benchmarks",
         "tools"
       ],
@@ -13835,6 +15012,34 @@
       "name": "plan_parallel_benchmark_gaps.py",
       "readiness": "source_verified",
       "source_path": "tools/plan_parallel_benchmark_gaps.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/plan_pass_all_500.py"
+      ],
+      "id": "repo:273e462805f97c86",
+      "kind": "repository_component",
+      "name": "plan_pass_all_500.py",
+      "readiness": "source_verified",
+      "source_path": "tools/plan_pass_all_500.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/plan_us_weights.py"
+      ],
+      "id": "repo:c5f05ff6c9483d14",
+      "kind": "repository_component",
+      "name": "plan_us_weights.py",
+      "readiness": "source_verified",
+      "source_path": "tools/plan_us_weights.py",
       "status": "connected"
     },
     {
@@ -13905,6 +15110,20 @@
       "name": "production_readiness_gate.py",
       "readiness": "source_verified",
       "source_path": "tools/production_readiness_gate.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/prove_buddy_learning.py"
+      ],
+      "id": "repo:1adf96fe7fce6a53",
+      "kind": "repository_component",
+      "name": "prove_buddy_learning.py",
+      "readiness": "source_verified",
+      "source_path": "tools/prove_buddy_learning.py",
       "status": "connected"
     },
     {
@@ -13998,6 +15217,20 @@
         "tools"
       ],
       "evidence": [
+        "tools/register_grok_team.py"
+      ],
+      "id": "repo:5cc0fa9e329b7b08",
+      "kind": "repository_component",
+      "name": "register_grok_team.py",
+      "readiness": "source_verified",
+      "source_path": "tools/register_grok_team.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
         "tools/repo_capability_auditor.py"
       ],
       "id": "repo:aecff0b2a605ff6a",
@@ -14005,6 +15238,20 @@
       "name": "repo_capability_auditor.py",
       "readiness": "source_verified",
       "source_path": "tools/repo_capability_auditor.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/run_24h_sandbox_soak.py"
+      ],
+      "id": "repo:c60f92cb4dce0743",
+      "kind": "repository_component",
+      "name": "run_24h_sandbox_soak.py",
+      "readiness": "source_verified",
+      "source_path": "tools/run_24h_sandbox_soak.py",
       "status": "connected"
     },
     {
@@ -14119,6 +15366,34 @@
       "name": "run_universal_verification.ts",
       "readiness": "source_verified",
       "source_path": "tools/run_universal_verification.ts",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/run_weight_balancer.py"
+      ],
+      "id": "repo:f881d9b05899d8f7",
+      "kind": "repository_component",
+      "name": "run_weight_balancer.py",
+      "readiness": "source_verified",
+      "source_path": "tools/run_weight_balancer.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
+        "tools/scan_bot_fleet.py"
+      ],
+      "id": "repo:d78c4e0f2f8e089a",
+      "kind": "repository_component",
+      "name": "scan_bot_fleet.py",
+      "readiness": "source_verified",
+      "source_path": "tools/scan_bot_fleet.py",
       "status": "connected"
     },
     {
@@ -14337,6 +15612,20 @@
         "tools"
       ],
       "evidence": [
+        "tools/verify_task_outcome.py"
+      ],
+      "id": "repo:ecadf1d40ccc7f88",
+      "kind": "repository_component",
+      "name": "verify_task_outcome.py",
+      "readiness": "source_verified",
+      "source_path": "tools/verify_task_outcome.py",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "evidence": [
         "tools/video_evidence_validator.py"
       ],
       "id": "repo:2829ff830577c7ed",
@@ -14544,6 +15833,20 @@
       "name": "bots.js",
       "readiness": "source_verified",
       "source_path": "website/bots.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/branch-health.html"
+      ],
+      "id": "repo:c981ff6a99738b6b",
+      "kind": "repository_component",
+      "name": "branch-health.html",
+      "readiness": "source_verified",
+      "source_path": "website/branch-health.html",
       "status": "connected"
     },
     {
@@ -14775,6 +16078,20 @@
         "interfaces"
       ],
       "evidence": [
+        "website/build.html"
+      ],
+      "id": "repo:985fa81efa56c068",
+      "kind": "repository_component",
+      "name": "build.html",
+      "readiness": "source_verified",
+      "source_path": "website/build.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/calculator-engine.js"
       ],
       "id": "repo:d5ccbe36513d8198",
@@ -14810,6 +16127,34 @@
       "name": "calculator.js",
       "readiness": "source_verified",
       "source_path": "website/calculator.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/chat-data.js"
+      ],
+      "id": "repo:f1a525adfbca657b",
+      "kind": "repository_component",
+      "name": "chat-data.js",
+      "readiness": "source_verified",
+      "source_path": "website/chat-data.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/chat-sync.html"
+      ],
+      "id": "repo:cea9002b5d82c581",
+      "kind": "repository_component",
+      "name": "chat-sync.html",
+      "readiness": "source_verified",
+      "source_path": "website/chat-sync.html",
       "status": "connected"
     },
     {
@@ -14866,6 +16211,34 @@
       "name": "collection-vault.js",
       "readiness": "source_verified",
       "source_path": "website/collection-vault.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/command.html"
+      ],
+      "id": "repo:a61cbee356c206f0",
+      "kind": "repository_component",
+      "name": "command.html",
+      "readiness": "source_verified",
+      "source_path": "website/command.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/connect-desk.html"
+      ],
+      "id": "repo:2b9e3ce97c1b845b",
+      "kind": "repository_component",
+      "name": "connect-desk.html",
+      "readiness": "source_verified",
+      "source_path": "website/connect-desk.html",
       "status": "connected"
     },
     {
@@ -15812,6 +17185,34 @@
     },
     {
       "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-fleet/DreamAffiliate.json"
+      ],
+      "id": "repo:5c6c8faec2f2a9a4",
+      "kind": "repository_component",
+      "name": "DreamAffiliate.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamAffiliate.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-fleet/DreamAgency.json"
+      ],
+      "id": "repo:59391a06a8f589dd",
+      "kind": "repository_component",
+      "name": "DreamAgency.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamAgency.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "agents",
         "interfaces"
       ],
@@ -16082,6 +17483,34 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-fleet/DreamFoundry.json"
+      ],
+      "id": "repo:97d88d269e001144",
+      "kind": "repository_component",
+      "name": "DreamFoundry.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamFoundry.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-fleet/DreamFranchise.json"
+      ],
+      "id": "repo:6cbce90a32df396c",
+      "kind": "repository_component",
+      "name": "DreamFranchise.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamFranchise.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-fleet/DreamGlobal.json"
       ],
       "id": "repo:425714dfff06fc6a",
@@ -16124,6 +17553,20 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-fleet/DreamIntegrations.json"
+      ],
+      "id": "repo:d5079bfbe4e228e3",
+      "kind": "repository_component",
+      "name": "DreamIntegrations.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamIntegrations.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-fleet/DreamLegal.json"
       ],
       "id": "repo:72ea3d8e8bb34237",
@@ -16131,6 +17574,20 @@
       "name": "DreamLegal.json",
       "readiness": "source_verified",
       "source_path": "website/data/bot-fleet/DreamLegal.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-fleet/DreamLicensing.json"
+      ],
+      "id": "repo:f418b83ad4cbc428",
+      "kind": "repository_component",
+      "name": "DreamLicensing.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamLicensing.json",
       "status": "connected"
     },
     {
@@ -16320,6 +17777,34 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-fleet/DreamRobotics.json"
+      ],
+      "id": "repo:8137e6e9e9ca918a",
+      "kind": "repository_component",
+      "name": "DreamRobotics.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamRobotics.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/bot-fleet/DreamSaaS.json"
+      ],
+      "id": "repo:dd9c1cf70faa8a0e",
+      "kind": "repository_component",
+      "name": "DreamSaaS.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamSaaS.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-fleet/DreamSalesPro.json"
       ],
       "id": "repo:bf1f81fc89ddcc63",
@@ -16362,6 +17847,20 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-fleet/DreamStreaming.json"
+      ],
+      "id": "repo:c93816c2200e0a0b",
+      "kind": "repository_component",
+      "name": "DreamStreaming.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamStreaming.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-fleet/DreamTrade.json"
       ],
       "id": "repo:2ffed7b24d89bcdd",
@@ -16390,6 +17889,20 @@
         "interfaces"
       ],
       "evidence": [
+        "website/data/bot-fleet/DreamTravel.json"
+      ],
+      "id": "repo:80becb80151619f9",
+      "kind": "repository_component",
+      "name": "DreamTravel.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/bot-fleet/DreamTravel.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/data/bot-fleet/GameTitan.json"
       ],
       "id": "repo:33a1673e4fa19fa4",
@@ -16411,6 +17924,20 @@
       "name": "MasterbotProfilesExcluded.json",
       "readiness": "source_verified",
       "source_path": "website/data/bot-fleet/MasterbotProfilesExcluded.json",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/data/branch-health.json"
+      ],
+      "id": "repo:1cc6e8b0eb59ffc2",
+      "kind": "repository_component",
+      "name": "branch-health.json",
+      "readiness": "source_verified",
+      "source_path": "website/data/branch-health.json",
       "status": "connected"
     },
     {
@@ -17185,6 +18712,48 @@
         "interfaces"
       ],
       "evidence": [
+        "website/desk-chrome.js"
+      ],
+      "id": "repo:4222965cfbbd6112",
+      "kind": "repository_component",
+      "name": "desk-chrome.js",
+      "readiness": "source_verified",
+      "source_path": "website/desk-chrome.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/desks.html"
+      ],
+      "id": "repo:0ae8c4627a9ee2fd",
+      "kind": "repository_component",
+      "name": "desks.html",
+      "readiness": "source_verified",
+      "source_path": "website/desks.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/devices.html"
+      ],
+      "id": "repo:e7542c30cf9272c5",
+      "kind": "repository_component",
+      "name": "devices.html",
+      "readiness": "source_verified",
+      "source_path": "website/devices.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/divisions.html"
       ],
       "id": "repo:0911aa99887b2ba1",
@@ -17192,6 +18761,20 @@
       "name": "divisions.html",
       "readiness": "source_verified",
       "source_path": "website/divisions.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/divisions.js"
+      ],
+      "id": "repo:5da3c33e6f4dac98",
+      "kind": "repository_component",
+      "name": "divisions.js",
+      "readiness": "source_verified",
+      "source_path": "website/divisions.js",
       "status": "connected"
     },
     {
@@ -17283,6 +18866,34 @@
         "interfaces"
       ],
       "evidence": [
+        "website/goals.html"
+      ],
+      "id": "repo:f28145534d9a0c97",
+      "kind": "repository_component",
+      "name": "goals.html",
+      "readiness": "source_verified",
+      "source_path": "website/goals.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/goals.js"
+      ],
+      "id": "repo:29d9a12d2b9e6cc3",
+      "kind": "repository_component",
+      "name": "goals.js",
+      "readiness": "source_verified",
+      "source_path": "website/goals.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/government.html"
       ],
       "id": "repo:dd6e9ec6ba46d1b4",
@@ -17332,6 +18943,34 @@
       "name": "hollywood-career.js",
       "readiness": "source_verified",
       "source_path": "website/hollywood-career.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/hub.html"
+      ],
+      "id": "repo:b2ae83a4723bb216",
+      "kind": "repository_component",
+      "name": "hub.html",
+      "readiness": "source_verified",
+      "source_path": "website/hub.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/hub.js"
+      ],
+      "id": "repo:6de5ec3c9dc4a227",
+      "kind": "repository_component",
+      "name": "hub.js",
+      "readiness": "source_verified",
+      "source_path": "website/hub.js",
       "status": "connected"
     },
     {
@@ -17458,6 +19097,48 @@
       "name": "leads.js",
       "readiness": "source_verified",
       "source_path": "website/leads.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/learn-hf.html"
+      ],
+      "id": "repo:2db0872257ee1015",
+      "kind": "repository_component",
+      "name": "learn-hf.html",
+      "readiness": "source_verified",
+      "source_path": "website/learn-hf.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/learn-hf.js"
+      ],
+      "id": "repo:c307472439bef856",
+      "kind": "repository_component",
+      "name": "learn-hf.js",
+      "readiness": "source_verified",
+      "source_path": "website/learn-hf.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/learn.html"
+      ],
+      "id": "repo:52e9bdd325c36bfb",
+      "kind": "repository_component",
+      "name": "learn.html",
+      "readiness": "source_verified",
+      "source_path": "website/learn.html",
       "status": "connected"
     },
     {
@@ -17732,6 +19413,20 @@
     },
     {
       "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/ops.html"
+      ],
+      "id": "repo:af4d4e29fcd3484f",
+      "kind": "repository_component",
+      "name": "ops.html",
+      "readiness": "source_verified",
+      "source_path": "website/ops.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
         "runtime_workflows",
         "interfaces"
       ],
@@ -17743,6 +19438,34 @@
       "name": "orchestration.html",
       "readiness": "source_verified",
       "source_path": "website/orchestration.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/os.html"
+      ],
+      "id": "repo:e319b987091cf592",
+      "kind": "repository_component",
+      "name": "os.html",
+      "readiness": "source_verified",
+      "source_path": "website/os.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/os.js"
+      ],
+      "id": "repo:db43bf7af9612c53",
+      "kind": "repository_component",
+      "name": "os.js",
+      "readiness": "source_verified",
+      "source_path": "website/os.js",
       "status": "connected"
     },
     {
@@ -17855,6 +19578,20 @@
       "name": "pricing.html",
       "readiness": "source_verified",
       "source_path": "website/pricing.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/recover.html"
+      ],
+      "id": "repo:8cb9d6e4da5bb742",
+      "kind": "repository_component",
+      "name": "recover.html",
+      "readiness": "source_verified",
+      "source_path": "website/recover.html",
       "status": "connected"
     },
     {
@@ -18104,6 +19841,20 @@
         "interfaces"
       ],
       "evidence": [
+        "website/sources.html"
+      ],
+      "id": "repo:16b5eb114ac2e2c4",
+      "kind": "repository_component",
+      "name": "sources.html",
+      "readiness": "source_verified",
+      "source_path": "website/sources.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/studio.html"
       ],
       "id": "repo:4a0f39f2e7e8e817",
@@ -18202,6 +19953,34 @@
         "interfaces"
       ],
       "evidence": [
+        "website/tasks.html"
+      ],
+      "id": "repo:5ab7e1db9fc65405",
+      "kind": "repository_component",
+      "name": "tasks.html",
+      "readiness": "source_verified",
+      "source_path": "website/tasks.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/tasks.js"
+      ],
+      "id": "repo:b8585a2ab53edfff",
+      "kind": "repository_component",
+      "name": "tasks.js",
+      "readiness": "source_verified",
+      "source_path": "website/tasks.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
         "website/test-center.html"
       ],
       "id": "repo:d926a2ed197fbb8c",
@@ -18279,6 +20058,34 @@
       "name": "voice-command-center.js",
       "readiness": "source_verified",
       "source_path": "website/voice-command-center.js",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/wiring.html"
+      ],
+      "id": "repo:b4e7696bd213707a",
+      "kind": "repository_component",
+      "name": "wiring.html",
+      "readiness": "source_verified",
+      "source_path": "website/wiring.html",
+      "status": "connected"
+    },
+    {
+      "categories": [
+        "interfaces"
+      ],
+      "evidence": [
+        "website/work.html"
+      ],
+      "id": "repo:9506d205bf4d65ff",
+      "kind": "repository_component",
+      "name": "work.html",
+      "readiness": "source_verified",
+      "source_path": "website/work.html",
       "status": "connected"
     },
     {
@@ -18558,13 +20365,13 @@
         "learning",
         "benchmarks"
       ],
-      "competitor_or_baseline_count": 208,
+      "competitor_or_baseline_count": 209,
       "evidence": [],
       "id": "referenced-source-index",
       "kind": "referenced_source_index",
       "name": "Repository study and benchmark source index",
       "readiness": "terms_and_authorization_required",
-      "reference_count": 1804,
+      "reference_count": 1975,
       "resolution": "Rebuild the graph to resolve each individual tracked URL from repository source before use.",
       "source_path": "tools/build_buddy_learning_os_connection_graph.py",
       "status": "partial"
@@ -18575,31 +20382,31 @@
   "summary": {
     "category_counts": {
       "agents": 5,
-      "benchmarks": 140,
-      "interfaces": 398,
-      "learning": 69,
+      "benchmarks": 141,
+      "interfaces": 435,
+      "learning": 74,
       "memory": 4,
-      "models": 73,
+      "models": 77,
       "ontology": 15,
-      "resources": 52,
-      "runtime_workflows": 109,
-      "tools": 273,
+      "resources": 55,
+      "runtime_workflows": 124,
+      "tools": 305,
       "wrappers_adapters": 33
     },
-    "competitor_or_baseline_reference_count": 208,
-    "edge_count": 966,
-    "external_reference_count": 1804,
-    "node_count": 967,
+    "competitor_or_baseline_reference_count": 209,
+    "edge_count": 1061,
+    "external_reference_count": 1975,
+    "node_count": 1062,
     "readiness_counts": {
       "adapter_ready": 10,
       "credentials_required": 3,
       "owner_export_required": 1,
       "repository_verified": 1,
-      "source_verified": 951,
+      "source_verified": 1046,
       "terms_and_authorization_required": 1
     },
     "status_counts": {
-      "connected": 952,
+      "connected": 1047,
       "partial": 15
     },
     "unlinked_node_count": 0
