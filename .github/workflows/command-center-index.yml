@@ -46,13 +46,13 @@ jobs:
           HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
           git add command-center/data/*.json website/data/command-center/*.json config/generated/dreamco_search_index.json website/data/dreamco-search-index.js reports/DREAMCO_SEARCH_INDEX.md
-          if git diff --cached --quiet -- command-center/data/ website/data/command-center/; then
-            echo "Command-center data is already current."
+          if git diff --cached --quiet; then
+            echo "Command-center and DreamSearch data are already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: regenerate canonical command-center data"
+          git commit -m "chore: regenerate canonical command-center and DreamSearch data"
           for attempt in 1 2 3; do
             git fetch origin "${HEAD_BRANCH}"
             if ! git rebase "origin/${HEAD_BRANCH}"; then
