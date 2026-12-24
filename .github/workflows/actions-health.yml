@@ -91,8 +91,6 @@ jobs:
         env:
           HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
-          # Static health reports are transient run evidence, not canonical source files.
-          rm -f config/generated/actions-health-report.json reports/ACTIONS_HEALTH_REPORT.md website/data/actions-health-report.json
           git add -A config/generated website/data reports
           git add -f config/master_bot_registry.json
           if git diff --cached --quiet; then
