@@ -1778,7 +1778,6 @@
         "Record changed-file risk signals",
         "Checkout exact PR head",
         "Detect dependency manifest changes",
-        "Enforce preventive gate",
         "Set up Node for complete lockfile audit",
         "Set up Python for requirements audit",
         "Probe GitHub dependency graph availability",
@@ -1802,12 +1801,12 @@
       "runtime_status": "unknown_until_run_evidence_loaded",
       "errors": [],
       "warnings": [],
-      "runner_jobs": 4,
+      "runner_jobs": 3,
       "controls": {
         "permissions_declared": true,
         "concurrency_declared": true,
         "job_timeouts_declared": 1,
-        "runner_jobs": 4,
+        "runner_jobs": 3,
         "artifacts_declared": false
       },
       "upgrades": [
