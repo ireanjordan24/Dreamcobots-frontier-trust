@@ -94,6 +94,8 @@ jobs:
           node --import tsx tools/generate_buddy_success_program.ts
       - name: Regenerate gap plan
         run: python3 tools/plan_parallel_benchmark_gaps.py
+      - name: Regenerate canonical fleet end-to-end evidence
+        run: node --import tsx tools/run_bot_fleet_e2e.ts
       - name: Run lane-owned suites through universal verification
         env:
           BENCHMARK_BUILDER_LANE: ${{ matrix.lane }}
