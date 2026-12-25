@@ -2104,6 +2104,7 @@
         "Static syntax and type audit",
         "Refresh deterministic generated registries",
         "Full repository verification",
+        "Regenerate canonical fleet end-to-end evidence",
         "Fleet end-to-end verification",
         "Python policy and platform regression suites",
         "Supply-chain audit",
@@ -3742,6 +3743,7 @@
         "Validate guardrails before lane execution",
         "Regenerate canonical generated state",
         "Regenerate gap plan",
+        "Regenerate canonical fleet end-to-end evidence",
         "Run lane-owned suites through universal verification",
         "Guardrail invariant"
       ],
@@ -4178,6 +4180,7 @@
         "Audit all bots categories divisions and specialist agents",
         "Refresh derived repository registry after all generators",
         "Regenerate current learning graph and calculator catalogs",
+        "Regenerate canonical fleet end-to-end evidence",
         "Run DreamCo Universal Verification Engine",
         "Save debugging evidence"
       ],
