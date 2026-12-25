@@ -4,7 +4,7 @@ DreamSearch is a generated, local-first index. It does not claim live internet r
 
 ## Inventory
 
-- Search documents: 2,469
+- Search documents: 2,479
 - Bot profiles: 1,101
 - Searchable bot capability terms: 8,460
 - Divisions: 55
@@ -18,7 +18,7 @@ DreamSearch is a generated, local-first index. It does not claim live internet r
 | --- | ---: |
 | bot | 1,101 |
 | capability | 17 |
-| division | 45 |
+| division | 55 |
 | library | 6 |
 | model | 500 |
 | organization | 296 |

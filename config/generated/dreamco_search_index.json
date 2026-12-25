@@ -256,11 +256,11 @@
     }
   },
   "summary": {
-    "documents": 2469,
+    "documents": 2479,
     "counts_by_type": {
       "bot": 1101,
       "capability": 17,
-      "division": 45,
+      "division": 55,
       "library": 6,
       "model": 500,
       "organization": 296,
@@ -43541,6 +43541,44 @@
       "search_text": "dreamadmin reduce administrative work through organized scheduling records correspondence and operating procedures dreamco division dreamadmin production evidence required repository catalog division specialists buddy 21 bots 100 capability contracts individuals office teams executive assistants calendar operations document organization meeting support records management office workflows analytics compliance contacts contracts directory source researcher fixture curator candidate runner quality grader security reviewer cost and latency analyst regression verifier release reporter"
     },
     {
+      "id": "division:dreamaffiliate",
+      "type": "division",
+      "title": "DreamAffiliate",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamAffiliate",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamAffiliate.json",
+      "search_text": "dreamaffiliate registered dreamco division with 5 catalog bot profiles dreamco division dreamaffiliate production evidence required repository catalog division specialists buddy 5 bots"
+    },
+    {
+      "id": "division:dreamagency",
+      "type": "division",
+      "title": "DreamAgency",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamAgency",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamAgency.json",
+      "search_text": "dreamagency registered dreamco division with 5 catalog bot profiles dreamco division dreamagency production evidence required repository catalog division specialists buddy 5 bots"
+    },
+    {
       "id": "division:dreamagents",
       "type": "division",
       "title": "DreamAgents",
@@ -44321,6 +44359,44 @@
       "search_text": "dreamfood support menu kitchen inventory purchasing safety delivery and food business operations dreamco division dreamfood production evidence required repository catalog division specialists buddy 20 bots 100 capability contracts restaurants food producers hospitality operators menu planning inventory kitchen operations food safety planning delivery operations analytics bar beverage catering compliance source researcher fixture curator candidate runner quality grader security reviewer cost and latency analyst regression verifier release reporter"
     },
     {
+      "id": "division:dreamfoundry",
+      "type": "division",
+      "title": "DreamFoundry",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamFoundry",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamFoundry.json",
+      "search_text": "dreamfoundry registered dreamco division with 5 catalog bot profiles dreamco division dreamfoundry production evidence required repository catalog division specialists buddy 5 bots"
+    },
+    {
+      "id": "division:dreamfranchise",
+      "type": "division",
+      "title": "DreamFranchise",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamFranchise",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamFranchise.json",
+      "search_text": "dreamfranchise registered dreamco division with 5 catalog bot profiles dreamco division dreamfranchise production evidence required repository catalog division specialists buddy 5 bots"
+    },
+    {
       "id": "division:dreamglobal",
       "type": "division",
       "title": "DreamGlobal",
@@ -44444,6 +44520,25 @@
       "search_text": "dreaminfluence build authentic audiences partnerships campaigns and creator operations with measurable trust dreamco division dreaminfluence production evidence required repository catalog division specialists buddy 25 bots 100 capability contracts creators brands community teams audience research creator strategy partnerships campaign operations trust measurement advocacy scoring brand perception campaign alignment cross industry global influence source researcher fixture curator candidate runner quality grader security reviewer cost and latency analyst regression verifier release reporter"
     },
     {
+      "id": "division:dreamintegrations",
+      "type": "division",
+      "title": "DreamIntegrations",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamIntegrations",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamIntegrations.json",
+      "search_text": "dreamintegrations registered dreamco division with 5 catalog bot profiles dreamco division dreamintegrations production evidence required repository catalog division specialists buddy 5 bots"
+    },
+    {
       "id": "division:dreamlegal",
       "type": "division",
       "title": "DreamLegal",
@@ -44483,6 +44578,25 @@
       "evidence_level": "repository_catalog",
       "evidence": "config/generated/buddy_success_program.json",
       "search_text": "dreamlegal organize legal information documents deadlines issue spotting and attorney ready work packets dreamco division dreamlegal production evidence required repository catalog division specialists buddy 25 bots 100 capability contracts individuals business teams legal professionals legal research document preparation contract organization deadline tracking professional handoff audit reporting compliance forecasting compliance monitoring contract analysis contract management source researcher fixture curator candidate runner quality grader security reviewer cost and latency analyst regression verifier release reporter"
+    },
+    {
+      "id": "division:dreamlicensing",
+      "type": "division",
+      "title": "DreamLicensing",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamLicensing",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamLicensing.json",
+      "search_text": "dreamlicensing registered dreamco division with 5 catalog bot profiles dreamco division dreamlicensing production evidence required repository catalog division specialists buddy 5 bots"
     },
     {
       "id": "division:dreamloans",
@@ -45019,6 +45133,44 @@
       "search_text": "dreamretail improve merchandising inventory pricing customer service commerce operations and store performance dreamco division dreamretail production evidence required repository catalog division specialists buddy 26 bots 100 capability contracts retailers commerce teams store operators merchandising inventory pricing commerce operations customer service brand protection catalog management competitor monitoring cross sell upsell customer ltv source researcher fixture curator candidate runner quality grader security reviewer cost and latency analyst regression verifier release reporter"
     },
     {
+      "id": "division:dreamrobotics",
+      "type": "division",
+      "title": "DreamRobotics",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamRobotics",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamRobotics.json",
+      "search_text": "dreamrobotics registered dreamco division with 5 catalog bot profiles dreamco division dreamrobotics production evidence required repository catalog division specialists buddy 5 bots"
+    },
+    {
+      "id": "division:dreamsaas",
+      "type": "division",
+      "title": "DreamSaaS",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamSaaS",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamSaaS.json",
+      "search_text": "dreamsaas registered dreamco division with 5 catalog bot profiles dreamco division dreamsaas production evidence required repository catalog division specialists buddy 5 bots"
+    },
+    {
       "id": "division:dreamsalespro",
       "type": "division",
       "title": "DreamSalesPro",
@@ -45142,6 +45294,25 @@
       "search_text": "dreamsocial plan create schedule moderate and measure consented social media and community work dreamco division dreamsocial production evidence required repository catalog division specialists buddy 33 bots 100 capability contracts creators brands community managers social strategy content scheduling community management moderation performance analytics content marketing advocacy analytics case management source researcher fixture curator candidate runner quality grader security reviewer cost and latency analyst regression verifier release reporter"
     },
     {
+      "id": "division:dreamstreaming",
+      "type": "division",
+      "title": "DreamStreaming",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamStreaming",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamStreaming.json",
+      "search_text": "dreamstreaming registered dreamco division with 5 catalog bot profiles dreamco division dreamstreaming production evidence required repository catalog division specialists buddy 5 bots"
+    },
+    {
       "id": "division:dreamtrade",
       "type": "division",
       "title": "DreamTrade",
@@ -45222,6 +45393,25 @@
       "evidence_level": "repository_catalog",
       "evidence": "config/generated/buddy_success_program.json",
       "search_text": "dreamtransport improve routing fleet planning dispatch maintenance safety and transportation operations dreamco division dreamtransport production evidence required repository catalog division specialists buddy 19 bots 100 capability contracts fleet operators drivers logistics teams route planning fleet operations dispatch transport safety planning vehicle maintenance analytics asset tracking autonomous cold chain compliance source researcher fixture curator candidate runner quality grader security reviewer cost and latency analyst regression verifier release reporter"
+    },
+    {
+      "id": "division:dreamtravel",
+      "type": "division",
+      "title": "DreamTravel",
+      "summary": "Registered DreamCo division with 5 catalog bot profiles.",
+      "url": "success.html#divisions",
+      "keywords": [
+        "division",
+        "specialists",
+        "Buddy",
+        "5 bots"
+      ],
+      "category": "DreamCo division",
+      "division": "DreamTravel",
+      "status": "production_evidence_required",
+      "evidence_level": "repository_catalog",
+      "evidence": "App_bots/DreamTravel.json",
+      "search_text": "dreamtravel registered dreamco division with 5 catalog bot profiles dreamco division dreamtravel production evidence required repository catalog division specialists buddy 5 bots"
     },
     {
       "id": "division:gametitan",
