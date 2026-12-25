@@ -26,6 +26,14 @@ class ActionsHealthAuditTest(unittest.TestCase):
         self.assertIn('git push origin "HEAD:${HEAD_BRANCH}"', workflow)
         self.assertNotIn("git push --force", workflow)
 
+    def test_owner_pr_refreshes_and_commits_current_actions_prospectus(self) -> None:
+        workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "actions-health.yml").read_text(encoding="utf-8")
+        self.assertIn("python3 tools/build_actions_prospectus.py", workflow)
+        self.assertIn("git add -A config/generated website/data reports", workflow)
+        self.assertIn("git add -A config/generated website/data reports", workflow)
+        self.assertNotIn("rm -f config/generated/actions-health-report.json", workflow)
+        self.assertIn("Verify Actions prospectus is current", workflow)
+
     def test_all_workflows_pass_the_static_health_gate(self) -> None:
         result = main()
         report = json.loads(OUT_JSON.read_text(encoding="utf-8"))

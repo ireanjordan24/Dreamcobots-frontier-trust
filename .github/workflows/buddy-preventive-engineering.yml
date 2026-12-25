@@ -68,23 +68,7 @@ jobs:
         id: dependency-changes
         shell: bash
         run: |
-          if git diff --name-only "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" | grep -Eq '(^|/)(package.json|package-lock.json|npm-shrinkwrap.json|requirements[^/]*\\.txt|pyproject.toml|poetry.lock|Pipfile.lock|Cargo.toml|Cargo.lock|go.mod|go.sum|Gemfile.lock|composer.lock|packages.lock.json)
-  summary:
-    needs: [preflight, dependency_review]
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - name: Enforce preventive gate
-        run: |
-          echo "preflight=${{ needs.preflight.result }}"
-          echo "dependency_review=${{ needs.dependency_review.result }}"
-          if [ "${{ needs.preflight.result }}" != "success" ] || \
-             { [ "${{ github.event_name }}" = "pull_request" ] && [ "${{ needs.dependency_review.result }}" != "success" ]; }; then
-            echo "Preventive engineering gate failed."
-            exit 1
-          fi
-          echo "Preventive gate passed. CodeQL remains owned by the repository security workflow."
-; then
+          if git diff --name-only "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" | grep -Eq '(^|/)(package\.json|package-lock\.json|npm-shrinkwrap\.json|requirements[^/]*\.txt|pyproject\.toml|poetry\.lock|Pipfile\.lock|Cargo\.toml|Cargo\.lock|go\.mod|go\.sum|Gemfile\.lock|composer\.lock|packages\.lock\.json)$'; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -129,7 +113,7 @@ jobs:
             npm ci --ignore-scripts
             npm audit --audit-level=low
           fi
-          mapfile -t requirements_files < <(git ls-files | grep -E '(^|/)requirements[^/]*\\.txt$' || true)
+          mapfile -t requirements_files < <(git ls-files | grep -E '(^|/)requirements[^/]*\.txt$' || true)
           if [ "${#requirements_files[@]}" -gt 0 ]; then
             python -m pip install --disable-pip-version-check pip-audit
             for manifest in "${requirements_files[@]}"; do

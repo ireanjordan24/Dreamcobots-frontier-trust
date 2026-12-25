@@ -65,6 +65,10 @@ jobs:
         run: |
           python3 tools/build_buddy_learning_os_connection_graph.py
           python3 tools/generate_buddy_bot_calculators.py
+      - name: Regenerate canonical fleet end-to-end evidence
+        run: node --import tsx tools/run_bot_fleet_e2e.ts
+      - name: Regenerate canonical Command Center data
+        run: python3 tools/generate_command_center_data.py
       - name: Run DreamCo Universal Verification Engine
         run: npx tsx tools/run_universal_verification.ts
       - name: Save debugging evidence

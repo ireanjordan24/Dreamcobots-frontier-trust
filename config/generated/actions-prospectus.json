@@ -551,7 +551,7 @@
         "Static audit diagnostics",
         "Generate current Actions prospectus on owner PR",
         "Install locked Node dependencies for generated registries",
-        "Regenerate canonical fleet and quality artifacts on owner PR",
+        "Regenerate canonical fleet, quality, calculator, and learning graph artifacts on owner PR",
         "Commit generated Actions health and prospectus evidence to owner PR branch",
         "Verify Actions prospectus is current",
         "Live audit of GitHub Actions state",
@@ -1778,8 +1778,11 @@
         "Record changed-file risk signals",
         "Checkout exact PR head",
         "Detect dependency manifest changes",
-        "Enforce preventive gate",
-        "Dependency review",
+        "Set up Node for complete lockfile audit",
+        "Set up Python for requirements audit",
+        "Probe GitHub dependency graph availability",
+        "Review dependency changes with GitHub",
+        "Full dependency audit fallback when GitHub graph is unavailable",
         "Record no dependency changes",
         "Enforce preventive gate"
       ],
@@ -1798,12 +1801,12 @@
       "runtime_status": "unknown_until_run_evidence_loaded",
       "errors": [],
       "warnings": [],
-      "runner_jobs": 4,
+      "runner_jobs": 3,
       "controls": {
         "permissions_declared": true,
         "concurrency_declared": true,
         "job_timeouts_declared": 1,
-        "runner_jobs": 4,
+        "runner_jobs": 3,
         "artifacts_declared": false
       },
       "upgrades": [
@@ -2100,6 +2103,7 @@
         "Static syntax and type audit",
         "Refresh deterministic generated registries",
         "Full repository verification",
+        "Regenerate canonical fleet end-to-end evidence",
         "Fleet end-to-end verification",
         "Python policy and platform regression suites",
         "Supply-chain audit",
@@ -2197,9 +2201,13 @@
       "goal": "evidence data",
       "purpose": "Keep generated registries and dashboards current",
       "what_happens": [
+        "Install repository dependencies",
         "Verify generator tests",
-        "Regenerate command-center data on owner PR",
-        "Commit generated command-center data to owner PR branch",
+        "Regenerate command-center and DreamSearch data",
+        "Commit generated command-center data to owner PR branch without force push",
+        "Refresh owner PR checkout after generated data publication",
+        "Install repository dependencies",
+        "Verify generator tests",
         "Verify generated data is current",
         "Verify command-center route and controls",
         "Verify JSON syntax"
@@ -2218,12 +2226,12 @@
       "runtime_status": "unknown_until_run_evidence_loaded",
       "errors": [],
       "warnings": [],
-      "runner_jobs": 1,
+      "runner_jobs": 2,
       "controls": {
         "permissions_declared": true,
-        "concurrency_declared": false,
-        "job_timeouts_declared": 1,
-        "runner_jobs": 1,
+        "concurrency_declared": true,
+        "job_timeouts_declared": 2,
+        "runner_jobs": 2,
         "artifacts_declared": false
       },
       "upgrades": [
@@ -2377,7 +2385,11 @@
       "purpose": "Reduce security, dependency, and credential risk",
       "what_happens": [
         "Detect dependency manifest changes",
-        "Review dependency changes",
+        "Set up Node for complete lockfile audit",
+        "Set up Python for requirements audit",
+        "Probe GitHub dependency graph availability",
+        "Review dependency changes with GitHub",
+        "Full dependency audit fallback when GitHub graph is unavailable",
         "Record no dependency changes"
       ],
       "outputs": [
@@ -3730,6 +3742,8 @@
         "Validate guardrails before lane execution",
         "Regenerate canonical generated state",
         "Regenerate gap plan",
+        "Regenerate canonical fleet end-to-end evidence",
+        "Regenerate canonical Command Center data",
         "Run lane-owned suites through universal verification",
         "Guardrail invariant"
       ],
@@ -4166,6 +4180,8 @@
         "Audit all bots categories divisions and specialist agents",
         "Refresh derived repository registry after all generators",
         "Regenerate current learning graph and calculator catalogs",
+        "Regenerate canonical fleet end-to-end evidence",
+        "Regenerate canonical Command Center data",
         "Run DreamCo Universal Verification Engine",
         "Save debugging evidence"
       ],

@@ -37,7 +37,8 @@ class CommandCenterDataTests(unittest.TestCase):
         actual = {path.relative_to(ROOT).as_posix() for path in MODULE.repository_files()}
         self.assertTrue(actual)
         self.assertTrue(actual.issubset(tracked))
-        self.assertNotIn("config/generated/actions-health-report.json", actual)
+        for path in MODULE.GENERATED_RUN_EVIDENCE:
+            self.assertNotIn(path, actual)
         self.assertNotIn("tmp/dreamco-verification/latest.json", actual)
 
     def test_all_statuses_use_evidence_taxonomy(self):

@@ -6,13 +6,18 @@ import { buildFleetQualityProgram } from "../tools/generate_buddy_fleet_quality_
 
 test("every fleet profile has a governed production build and learning plan", () => {
   const program = buildFleetQualityProgram();
-  assert.equal(program.summary.profiles, 1051);
-  assert.equal(program.summary.per_bot_build_plans, 1051);
-  assert.equal(program.summary.per_bot_dependency_plans, 1051);
-  assert.equal(program.summary.per_bot_release_plans, 1051);
-  assert.equal(program.summary.per_bot_learning_plans, 1051);
-  assert.equal(program.summary.unique_learning_paths, 1051);
-  assert.equal(program.summary.unique_competitor_benchmark_suites, 1051);
+  const profileCount = program.bots.length;
+  const capabilityCount = program.bots.reduce(
+    (total, bot) => total + bot.benchmark_plan.capabilities.length,
+    0,
+  );
+  assert.equal(program.summary.profiles, profileCount);
+  assert.equal(program.summary.per_bot_build_plans, profileCount);
+  assert.equal(program.summary.per_bot_dependency_plans, profileCount);
+  assert.equal(program.summary.per_bot_release_plans, profileCount);
+  assert.equal(program.summary.per_bot_learning_plans, profileCount);
+  assert.equal(program.summary.unique_learning_paths, profileCount);
+  assert.equal(program.summary.unique_competitor_benchmark_suites, profileCount);
   assert.equal(program.summary.production_ready_profiles, 0);
   assert.ok(program.bots.every((bot) => bot.build_plan.completed_phases.includes("repository_contract")));
   assert.ok(program.bots.every((bot) => bot.build_plan.remaining_phases.includes("dependency_closure")));
@@ -25,10 +30,10 @@ test("every bot has a separate ordered learning path and competitor suite", () =
   const pathIds = program.bots.map((bot) => bot.learning_path.path_id);
   const suiteIds = program.bots.map((bot) => bot.competitor_benchmark.suite_id);
   const modules = program.bots.flatMap((bot) => bot.benchmark_plan.capabilities);
-  assert.equal(new Set(pathIds).size, 1051);
-  assert.equal(new Set(suiteIds).size, 1051);
-  assert.equal(new Set(modules.map((module) => module.learning_module_id)).size, 8408);
-  assert.equal(new Set(modules.map((module) => module.competitor_benchmark_id)).size, 8408);
+  assert.equal(new Set(pathIds).size, program.bots.length);
+  assert.equal(new Set(suiteIds).size, program.bots.length);
+  assert.equal(new Set(modules.map((module) => module.learning_module_id)).size, modules.length);
+  assert.equal(new Set(modules.map((module) => module.competitor_benchmark_id)).size, modules.length);
   assert.ok(program.bots.every((bot) => bot.learning_path.module_count === bot.benchmark_plan.capabilities.length));
   assert.ok(program.bots.every((bot) => bot.learning_path.stages.length >= 8));
   assert.ok(program.bots.every((bot) => bot.learning_path.stages[0].status === "passed_repository_evidence"));
@@ -39,12 +44,16 @@ test("every bot has a separate ordered learning path and competitor suite", () =
 
 test("every declared capability has repeatable evidence and an honest competitor benchmark state", () => {
   const program = buildFleetQualityProgram();
-  assert.equal(program.summary.per_capability_benchmark_plans, 8408);
-  assert.equal(program.summary.repository_capability_contracts_passed, 8408);
+  const capabilityCount = program.bots.reduce(
+    (total, bot) => total + bot.benchmark_plan.capabilities.length,
+    0,
+  );
+  assert.equal(program.summary.per_capability_benchmark_plans, capabilityCount);
+  assert.equal(program.summary.repository_capability_contracts_passed, capabilityCount);
   assert.equal(program.summary.live_competitor_benchmarks_completed, 0);
   assert.equal(program.summary.live_end_to_end_profiles_passed, 0);
   const capabilities = program.bots.flatMap((bot) => bot.benchmark_plan.capabilities);
-  assert.equal(new Set(capabilities.map((capability) => capability.fixture_id)).size, 8408);
+  assert.equal(new Set(capabilities.map((capability) => capability.fixture_id)).size, capabilities.length);
   assert.ok(capabilities.every((capability) => capability.repository_contract_status === "passed"));
   assert.ok(capabilities.every((capability) => capability.live_competitor_benchmark_status === "not_run"));
   assert.ok(capabilities.every((capability) => capability.live_end_to_end_status === "not_run"));

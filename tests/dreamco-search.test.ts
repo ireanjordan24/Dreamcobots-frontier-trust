@@ -18,16 +18,18 @@ const index = JSON.parse(readFileSync("config/generated/dreamco_search_index.jso
 const fleet = JSON.parse(readFileSync("config/generated/bots.catalog.json", "utf8"));
 
 test("DreamSearch indexes the complete routed fleet and reference catalogs", () => {
-  assert.equal(index.summary.indexed_bot_profiles, 1051);
-  assert.equal(index.summary.searchable_capability_terms, 8408);
-  assert.equal(index.summary.indexed_divisions, 45);
+  const capabilityCount = fleet.summary.declared_capability_slots;
+  assert.equal(index.summary.indexed_bot_profiles, fleet.summary.profiles);
+  assert.equal(index.summary.searchable_capability_terms, capabilityCount);
+  assert.equal(index.summary.indexed_divisions, fleet.summary.divisions);
+  assert.equal(index.documents.filter((item) => item.type === "division").length, fleet.summary.divisions);
   assert.equal(index.summary.indexed_models, 500);
   assert.ok(index.summary.indexed_organizations >= 280);
   assert.equal(index.summary.indexed_providers, 200);
   assert.equal(index.summary.web_results_claimed, 0);
 
   const indexedBots = new Set(index.documents.filter((item) => item.type === "bot").map((item) => item.id.slice(4)));
-  assert.equal(indexedBots.size, 1051);
+  assert.equal(indexedBots.size, fleet.bots.length);
   for (const bot of fleet.bots) assert.ok(indexedBots.has(bot.identity.slug), `missing search record for ${bot.identity.slug}`);
 });
 

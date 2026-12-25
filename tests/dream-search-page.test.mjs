@@ -34,9 +34,14 @@ test('DreamSearch renders repository records without injecting indexed HTML', ()
 test('DreamSearch publishes the current governed repository inventory', () => {
   assert.equal(searchIndex.schema, 'dreamco.search_index.v1');
   assert.ok(searchIndex.documents.length >= 2300);
-  assert.equal(searchIndex.summary.counts_by_type.bot, 1051);
+  const botDocuments = searchIndex.documents.filter((document) => document.type === 'bot');
+  const fleet = JSON.parse(readFileSync('config/generated/bots.catalog.json', 'utf8'));
+  assert.equal(searchIndex.summary.counts_by_type.bot, botDocuments.length);
+  assert.equal(searchIndex.summary.counts_by_type.bot, fleet.summary.profiles);
+  assert.ok(botDocuments.length >= 1000);
   assert.equal(searchIndex.summary.counts_by_type.model, 500);
-  assert.equal(searchIndex.summary.counts_by_type.division, 45);
+  assert.equal(searchIndex.summary.counts_by_type.division, fleet.summary.divisions);
+  assert.equal(searchIndex.summary.indexed_divisions, fleet.summary.divisions);
 });
 
 test('DreamSearch web mode remains user initiated and privacy gated', () => {
