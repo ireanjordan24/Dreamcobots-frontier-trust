@@ -152,16 +152,19 @@ export function buildDreamSearchIndex() {
     }));
   }
 
-  for (const division of systemMap.divisions) {
+  for (const division of fleet.divisions) {
+    const systemDivision = systemMap.divisions.find((item) => item.name === division.name);
     const production = successProgram.divisions.find((item) => item.name === division.name);
     documents.push(document({
-      id: `division:${division.id}`,
+      id: `division:${systemDivision?.id || slug(division.name)}`,
       type: "division",
       title: division.name,
-      summary: production?.charter.purpose || division.mission,
-      url: `success.html#divisions`,
+      summary: production?.charter.purpose
+        || systemDivision?.mission
+        || `Registered DreamCo division with ${division.profile_count} catalog bot profiles.`,
+      url: "success.html#divisions",
       keywords: unique([
-        "division", "specialists", "Buddy", `${division.registered_bots} bots`,
+        "division", "specialists", "Buddy", `${division.profile_count} bots`,
         production ? `${production.capabilities.count} capability contracts` : undefined,
         ...(production?.charter.serves || []),
         ...(production?.capabilities.focuses || []),
@@ -171,7 +174,11 @@ export function buildDreamSearchIndex() {
       division: division.name,
       status: production?.production_readiness.production_ready ? "production_evidence_passed" : "production_evidence_required",
       evidence_level: "repository_catalog",
-      evidence: production ? "config/generated/buddy_success_program.json" : "config/master_bot_registry.json",
+      evidence: production
+        ? "config/generated/buddy_success_program.json"
+        : systemDivision
+          ? "config/master_bot_registry.json"
+          : division.source,
     }));
   }
 
