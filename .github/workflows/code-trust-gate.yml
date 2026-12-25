@@ -78,6 +78,8 @@ jobs:
           node --import tsx tools/generate_buddy_success_program.ts
       - name: Full repository verification
         run: npm run test:repository
+      - name: Regenerate canonical fleet end-to-end evidence
+        run: node --import tsx tools/run_bot_fleet_e2e.ts
       - name: Fleet end-to-end verification
         run: npm run buddy:fleet:e2e
       - name: Python policy and platform regression suites
