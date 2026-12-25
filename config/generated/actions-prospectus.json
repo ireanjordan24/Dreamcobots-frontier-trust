@@ -3743,6 +3743,7 @@
         "Regenerate canonical generated state",
         "Regenerate gap plan",
         "Regenerate canonical fleet end-to-end evidence",
+        "Regenerate canonical Command Center data",
         "Run lane-owned suites through universal verification",
         "Guardrail invariant"
       ],
@@ -4180,6 +4181,7 @@
         "Refresh derived repository registry after all generators",
         "Regenerate current learning graph and calculator catalogs",
         "Regenerate canonical fleet end-to-end evidence",
+        "Regenerate canonical Command Center data",
         "Run DreamCo Universal Verification Engine",
         "Save debugging evidence"
       ],
