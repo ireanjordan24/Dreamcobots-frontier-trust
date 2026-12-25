@@ -40,7 +40,8 @@ test('DreamSearch publishes the current governed repository inventory', () => {
   assert.equal(searchIndex.summary.counts_by_type.bot, fleet.summary.profiles);
   assert.ok(botDocuments.length >= 1000);
   assert.equal(searchIndex.summary.counts_by_type.model, 500);
-  assert.equal(searchIndex.summary.counts_by_type.division, 45);
+  assert.equal(searchIndex.summary.counts_by_type.division, fleet.summary.divisions);
+  assert.equal(searchIndex.summary.indexed_divisions, fleet.summary.divisions);
 });
 
 test('DreamSearch web mode remains user initiated and privacy gated', () => {
