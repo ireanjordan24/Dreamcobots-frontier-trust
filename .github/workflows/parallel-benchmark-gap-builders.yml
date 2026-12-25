@@ -96,6 +96,8 @@ jobs:
         run: python3 tools/plan_parallel_benchmark_gaps.py
       - name: Regenerate canonical fleet end-to-end evidence
         run: node --import tsx tools/run_bot_fleet_e2e.ts
+      - name: Regenerate canonical Command Center data
+        run: python3 tools/generate_command_center_data.py
       - name: Run lane-owned suites through universal verification
         env:
           BENCHMARK_BUILDER_LANE: ${{ matrix.lane }}
