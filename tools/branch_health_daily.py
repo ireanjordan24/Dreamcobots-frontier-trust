@@ -30,7 +30,7 @@ REQUIRED = [
     "website/connections.html",
     "website/wiring.html",
     "website/desks.css",
-    ".github/workflows/pages.yml",
+    ".github/workflows/deploy-buddy-pages.yml",
     "AGENTS.md",
     "README.md",
 ]

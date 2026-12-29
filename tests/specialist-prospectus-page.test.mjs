@@ -11,7 +11,7 @@ const divisions = JSON.parse(readFileSync('website/data/command-center/divisions
 const worker = readFileSync('website/service-worker.js', 'utf8');
 
 test('every registered bot has a prospectus and shares the local specialist questionnaire', () => {
-  assert.equal(fleet.summary.profiles, 1051);
+  assert.ok(fleet.summary.profiles >= 1051, 'the fleet must not lose registered profiles');
   assert.equal(fleet.bots.length, fleet.summary.profiles);
   assert.ok(fleet.bots.every((bot) => bot.identity?.slug && bot.mission && bot.capability_search));
   assert.match(botsHtml, /id="specialist-matcher-form"/);
@@ -33,8 +33,8 @@ test('specialist matching is deterministic and supports direct division links', 
 });
 
 test('every generated division gets a prospectus, roster, and questionnaire', () => {
-  assert.equal(divisions.summary.registered_divisions, 45);
-  assert.equal(divisions.items.length, 45);
+  assert.ok(divisions.summary.registered_divisions >= 45, 'registered divisions must not disappear');
+  assert.equal(divisions.items.length, divisions.summary.registered_divisions);
   assert.ok(divisions.items.every((division) => division.bot_ids.length > 0 && division.evidence_refs.length > 0));
   assert.match(divisionsHtml, /Every division, one prospectus and questionnaire/);
   assert.match(divisionsSource, /data-division-prospectus/);

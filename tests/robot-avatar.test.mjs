@@ -29,11 +29,12 @@ test('all division seeds can produce bounded robot descriptors', () => {
   assert.ok(descriptors.every((descriptor) => descriptor.badgeSides >= 4 && descriptor.badgeSides <= 7));
 });
 
-test('all 1,051 fleet profiles receive a stable robot identity code', () => {
+test('all fleet profiles receive a stable robot identity code', () => {
   const fleet = JSON.parse(readFileSync('config/generated/bots.catalog.json', 'utf8'));
   const codes = fleet.bots.map((bot) => context.window.DREAMCO_ROBOT_AVATAR.describe(
     bot.identity.slug, bot.identity.division, bot.identity.category,
   ).identityCode);
-  assert.equal(codes.length, 1051);
-  assert.equal(new Set(codes).size, 1051);
+  assert.ok(codes.length >= 1051, 'the fleet must not lose registered profiles');
+  assert.equal(codes.length, fleet.summary.profiles);
+  assert.equal(new Set(codes).size, codes.length);
 });
