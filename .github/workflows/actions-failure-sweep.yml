@@ -73,6 +73,16 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          issues_enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.has_issues')
+          case "$issues_enabled" in
+            true) ;;
+            false)
+              printf '\n**Issue filing blocked:** repository Issues are disabled. Failure evidence remains in the sweep artifact.\n' >> "$GITHUB_STEP_SUMMARY"
+              echo "::warning::Issue filing blocked: repository Issues are disabled."
+              exit 0
+              ;;
+            *) echo "::error::Unable to determine repository Issues setting."; exit 1 ;;
+          esac
           python3 - <<'PY' > sweep/ids.txt
           import json
           from pathlib import Path
