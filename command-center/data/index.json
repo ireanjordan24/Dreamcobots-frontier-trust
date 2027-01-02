@@ -31,10 +31,10 @@
       "sha256": "3fd57a192b70e079c4b86e3b934c48dc8ea1dd29503ea72e68c127f5630bc968"
     },
     {
-      "bytes": 30632,
+      "bytes": 30649,
       "name": "repository-inventory.json",
       "schema": "dreamco.command_center.repository_inventory.v2",
-      "sha256": "0f31f39eef637c5ceb8383156ff5f1266ffc99bbbae6d95f07e61aaed3904bf8"
+      "sha256": "fbbd24551e96cdaff02a923f3fcb7fca5948a55ebf4dffcd242ce61db5eb8d82"
     },
     {
       "bytes": 1139,
