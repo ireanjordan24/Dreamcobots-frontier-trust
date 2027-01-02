@@ -91898,7 +91898,7 @@
     }
   ],
   "schema": "dreamco.command_center.capabilities.v1",
-  "source_sha256": "175c13ea4ae6f71e1ea365cfa80e99105576098a3dc0b81515f1b6f4171cc0a7",
+  "source_sha256": "ab2bb64ffda645aaa572cb34a2cae3f4b30dc60bccac0cfdc3f36e8b1ce0069b",
   "summary": {
     "bot_capability_edges": 8460,
     "unique_capabilities": 6211

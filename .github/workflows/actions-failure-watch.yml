@@ -63,22 +63,22 @@ jobs:
       EVENT_NAME: ${{ github.event.workflow_run.event }}
     steps:
       - name: Create evidence directory
-        run: mkdir -p failure-evidence
+        run: mkdir -p failure-evidence/metadata
       - name: Collect run and job metadata
         shell: bash
         run: |
           set -euo pipefail
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" > failure-evidence/run.json
-          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/jobs?per_page=100" > failure-evidence/jobs-pages.json
-          jq -s '{jobs: map(.jobs // []) | add}' failure-evidence/jobs-pages.json > failure-evidence/jobs.json
-          jq -r '.jobs[] | select(.conclusion != "success" and .conclusion != "skipped" and .conclusion != null) | [.id,.name,.conclusion] | @tsv' failure-evidence/jobs.json > failure-evidence/failed-jobs.tsv || true
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" > failure-evidence/metadata/run.json
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/jobs?per_page=100" > failure-evidence/metadata/jobs-pages.json
+          jq -s '{jobs: map(.jobs // []) | add}' failure-evidence/metadata/jobs-pages.json > failure-evidence/metadata/jobs.json
+          jq -r '.jobs[] | select(.conclusion != "success" and .conclusion != "skipped" and .conclusion != null) | [.id,.name,.conclusion] | @tsv' failure-evidence/metadata/jobs.json > failure-evidence/metadata/failed-jobs.tsv || true
       - name: Build failure report and root-cause key
         shell: bash
         run: |
           python3 - <<'PY'
           import hashlib, json, os
           from pathlib import Path
-          jobs=json.loads(Path('failure-evidence/jobs.json').read_text()).get('jobs',[])
+          jobs=json.loads(Path('failure-evidence/metadata/jobs.json').read_text()).get('jobs',[])
           failed=[j for j in jobs if j.get('conclusion') not in (None,'success','skipped')]
           startup = os.environ['RUN_CONCLUSION'] == 'startup_failure' and not jobs
           first_job=failed[0].get('name','unknown-job') if failed else ('workflow-initialization' if startup else 'unknown-job')
@@ -90,7 +90,7 @@ jobs:
               if first_step != 'unknown-step': break
           workflow=os.environ['WORKFLOW_NAME']
           key=hashlib.sha256(f'{workflow}|{first_job}|{first_step}'.lower().encode()).hexdigest()[:16]
-          Path('failure-evidence/root-cause-key.txt').write_text(key+'\n')
+          Path('failure-evidence/metadata/root-cause-key.txt').write_text(key+'\n')
           classification='workflow_startup_failure_no_jobs' if startup else 'job_or_step_failure'
           lines=['# DreamCo Actions Failure','',f"Workflow: **{workflow}**",f"Run: **#{os.environ['RUN_NUMBER']}**",f"Conclusion: **{os.environ['RUN_CONCLUSION']}**",f"Event: **{os.environ['EVENT_NAME']}**",f"Branch: `{os.environ['HEAD_BRANCH']}`",f"Commit: `{os.environ['HEAD_SHA']}`",f"Classification: **{classification}**",f"Run URL: {os.environ['RUN_URL']}",f"Root-cause key: `{key}`",f"First failing job: **{first_job}**",f"First failing step: **{first_step}**",'','## Failed jobs']
           if not failed: lines.append('- No failed job was returned; inspect run metadata/artifacts.')
@@ -100,19 +100,19 @@ jobs:
               if step.get('conclusion') not in (None,'success','skipped'):
                 lines.append(f"  - step: {step.get('name')} — {step.get('conclusion')}")
           lines += ['', '## Repair lifecycle', '- Detected: capture the failing run and first failing step.', '- Reproduced: establish the smallest reproducible root cause.', '- Repairing: make the smallest safe fix without weakening tests.', '- Verification: run the focused test and dependent regression suite.', '- Resolved: close the issue only after successful verification.']
-          Path('failure-evidence/report.md').write_text('\n'.join(lines)+'\n')
+          Path('failure-evidence/metadata/report.md').write_text('\n'.join(lines)+'\n')
           PY
-          cat failure-evidence/report.md >> "$GITHUB_STEP_SUMMARY"
+          cat failure-evidence/metadata/report.md >> "$GITHUB_STEP_SUMMARY"
       - name: Upsert one root-cause issue
         if: github.event.repository.has_issues == true
         shell: bash
         run: |
           set -euo pipefail
-          key=$(cat failure-evidence/root-cause-key.txt)
+          key=$(cat failure-evidence/metadata/root-cause-key.txt)
           title="DreamCo failure root cause [$key]: $WORKFLOW_NAME"
           existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$key in:title" --json number --jq '.[0].number // empty')
           if [ -z "$existing" ]; then
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file failure-evidence/report.md
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file failure-evidence/metadata/report.md
           else
             gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "New evidence for root-cause key $key: run #$RUN_NUMBER — $RUN_URL"
             echo "Updated root-cause issue #$existing" >> "$GITHUB_STEP_SUMMARY"
@@ -122,6 +122,6 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: actions-failure-${{ github.event.workflow_run.id }}
-          path: failure-evidence/
+          path: failure-evidence/metadata/
           if-no-files-found: warn
           retention-days: 14

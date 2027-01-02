@@ -212,7 +212,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-01be9f4488d457982de1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#listing-optimizer"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-38b693f7f174d989ce25",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#listing-optimizer"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d407061d7d10a2949f32",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#listing-optimizer"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-abaa90afcebfd1db9423",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#listing-optimizer"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-917e24d8e94f91685574",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#listing-optimizer"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-65a03ca1a85d5dd79e03",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#listing-optimizer"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-641cabd1528f580af5bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#listing-optimizer"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-224e8cc002f6c8420737",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#listing-optimizer"
         }
       ],
@@ -725,7 +725,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-934c86e181866f23d68e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#dynamic-pricing"
         },
         {
@@ -733,7 +733,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b524e392b9c25d92bc25",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#dynamic-pricing"
         },
         {
@@ -741,7 +741,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0c7abafb7afec98ac061",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#dynamic-pricing"
         },
         {
@@ -749,7 +749,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-501eae8e804ca91daf95",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#dynamic-pricing"
         },
         {
@@ -757,7 +757,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-646f3494baf865d054b7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#dynamic-pricing"
         },
         {
@@ -765,7 +765,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6062faeb5fb659f582bf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#dynamic-pricing"
         },
         {
@@ -773,7 +773,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d3200ab4d506ca51248b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#dynamic-pricing"
         },
         {
@@ -781,7 +781,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-77de5f01cb4ce9475f02",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#dynamic-pricing"
         }
       ],
@@ -1162,7 +1162,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4702b535d2c43d2a3f5f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#demand-forecaster"
         },
         {
@@ -1170,7 +1170,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4cbeddc96152bd0aeafe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#demand-forecaster"
         },
         {
@@ -1178,7 +1178,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cda1953f6b6959723d60",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#demand-forecaster"
         },
         {
@@ -1186,7 +1186,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3704313d077076d0ffdc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#demand-forecaster"
         },
         {
@@ -1194,7 +1194,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8affd52155b8ad9aefdb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#demand-forecaster"
         },
         {
@@ -1202,7 +1202,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85909dd711e4c53e7284",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#demand-forecaster"
         },
         {
@@ -1210,7 +1210,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b7bffb9d2702c043c6b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#demand-forecaster"
         },
         {
@@ -1218,7 +1218,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ec61470fce66a3975a45",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#demand-forecaster"
         }
       ],
@@ -1653,7 +1653,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c074f183178c32ed32b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#fraud-shield"
         },
         {
@@ -1661,7 +1661,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c7f274d436dfd91f7d61",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#fraud-shield"
         },
         {
@@ -1669,7 +1669,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-24993f9576e9cbcc4f9d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#fraud-shield"
         },
         {
@@ -1677,7 +1677,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b86829d0bcfde6fbb6c6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#fraud-shield"
         },
         {
@@ -1685,7 +1685,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7578e56b088b2039dffb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#fraud-shield"
         },
         {
@@ -1693,7 +1693,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-330f42762444354ad0a0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#fraud-shield"
         },
         {
@@ -1701,7 +1701,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-45201573f8efa8fb9bcf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#fraud-shield"
         },
         {
@@ -1709,7 +1709,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb7f80e35e2de77f6325",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#fraud-shield"
         }
       ],
@@ -2167,7 +2167,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4dd338725fafa27ade08",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#marketplace-hub"
         },
         {
@@ -2175,7 +2175,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d4ddd8d938009e48d083",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#marketplace-hub"
         },
         {
@@ -2183,7 +2183,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5c9d6a888f77dedf8e14",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#marketplace-hub"
         },
         {
@@ -2191,7 +2191,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-10bc109de4486b85f835",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#marketplace-hub"
         },
         {
@@ -2199,7 +2199,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-32a6c0cbe704d8f46796",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#marketplace-hub"
         },
         {
@@ -2207,7 +2207,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6b3aed4e18f1b1fa81f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#marketplace-hub"
         },
         {
@@ -2215,7 +2215,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab051ff69c5e52b26d1f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#marketplace-hub"
         },
         {
@@ -2223,7 +2223,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f041b17a8f7bfc8c7c38",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#marketplace-hub"
         }
       ],
@@ -2680,7 +2680,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ea6a1fb198583d25184d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#inventory-manager"
         },
         {
@@ -2688,7 +2688,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-350ba1b9fe83ea369818",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#inventory-manager"
         },
         {
@@ -2696,7 +2696,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-98bb5fe7ae02c5cd741f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#inventory-manager"
         },
         {
@@ -2704,7 +2704,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a64a04493c8e6153ea03",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#inventory-manager"
         },
         {
@@ -2712,7 +2712,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-17d3a4381a89fc6e5b39",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#inventory-manager"
         },
         {
@@ -2720,7 +2720,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d83e0843d82e71d6bd9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#inventory-manager"
         },
         {
@@ -2728,7 +2728,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-81a417d87d92d81174cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#inventory-manager"
         },
         {
@@ -2736,7 +2736,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3b262ea2a02a1122e68",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#inventory-manager"
         }
       ],
@@ -3123,7 +3123,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-362e7a688ed06c35758e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#shipping-optimizer"
         },
         {
@@ -3131,7 +3131,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-df94938684cec93058c7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#shipping-optimizer"
         },
         {
@@ -3139,7 +3139,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d064747a2a9f650f393",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#shipping-optimizer"
         },
         {
@@ -3147,7 +3147,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de232ffa428e648996c8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#shipping-optimizer"
         },
         {
@@ -3155,7 +3155,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-59f51ced626d5289e7bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#shipping-optimizer"
         },
         {
@@ -3163,7 +3163,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bbdac18a766fff8add06",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#shipping-optimizer"
         },
         {
@@ -3171,7 +3171,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8491f21df67091e3e38a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#shipping-optimizer"
         },
         {
@@ -3179,7 +3179,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2aacdb592da6544e26da",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#shipping-optimizer"
         }
       ],
@@ -3580,7 +3580,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-23ffcd68cbfe0a68cd7c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#customer-segmentation"
         },
         {
@@ -3588,7 +3588,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-33b79438235b6336f396",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#customer-segmentation"
         },
         {
@@ -3596,7 +3596,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2db7892fef3bf62493d0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#customer-segmentation"
         },
         {
@@ -3604,7 +3604,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a1746021331ad18b5750",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#customer-segmentation"
         },
         {
@@ -3612,7 +3612,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-88849e89f6f2adbbc447",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#customer-segmentation"
         },
         {
@@ -3620,7 +3620,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9fb59f89ef796a930e3b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#customer-segmentation"
         },
         {
@@ -3628,7 +3628,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ecda15314b190401b584",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#customer-segmentation"
         },
         {
@@ -3636,7 +3636,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ee7130af9ca485b31fcd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#customer-segmentation"
         }
       ],
@@ -4009,7 +4009,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d48f474ddf2109b73e66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#cross-sell-engine"
         },
         {
@@ -4017,7 +4017,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-22d8dec6857f22ad40f1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#cross-sell-engine"
         },
         {
@@ -4025,7 +4025,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-019769be5724102e4acc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#cross-sell-engine"
         },
         {
@@ -4033,7 +4033,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30caca7323ab3e49c73e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#cross-sell-engine"
         },
         {
@@ -4041,7 +4041,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ffd6db6eb795553e884b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#cross-sell-engine"
         },
         {
@@ -4049,7 +4049,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eba6016544220898baef",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#cross-sell-engine"
         },
         {
@@ -4057,7 +4057,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1c24d4e8e75edf3e935c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#cross-sell-engine"
         },
         {
@@ -4065,7 +4065,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-70c988eb9800e855f87d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#cross-sell-engine"
         }
       ],
@@ -4528,7 +4528,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f434ed020be5e6d619ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#loyalty-program"
         },
         {
@@ -4536,7 +4536,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-754150405fa7dccc8d1b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#loyalty-program"
         },
         {
@@ -4544,7 +4544,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ba66eb24b20bead9210",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#loyalty-program"
         },
         {
@@ -4552,7 +4552,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-21fa23758888edd913cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#loyalty-program"
         },
         {
@@ -4560,7 +4560,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3236ac1e0a7f2b1c4f64",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#loyalty-program"
         },
         {
@@ -4568,7 +4568,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dd6eea3874c9bf2b6120",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#loyalty-program"
         },
         {
@@ -4576,7 +4576,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-53309ffcfe3bd30f8f62",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#loyalty-program"
         },
         {
@@ -4584,7 +4584,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6c577eb705744c0cffd5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#loyalty-program"
         }
       ],
@@ -5047,7 +5047,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3401a9be46485261ed52",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#catalog-manager"
         },
         {
@@ -5055,7 +5055,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-529a2d0c6712fee5ccd0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#catalog-manager"
         },
         {
@@ -5063,7 +5063,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3048d71bdd0e4963fc7e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#catalog-manager"
         },
         {
@@ -5071,7 +5071,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d96e116817e61d02c7a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#catalog-manager"
         },
         {
@@ -5079,7 +5079,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7918ccf9ed127c8c72dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#catalog-manager"
         },
         {
@@ -5087,7 +5087,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dffd7b9ebd4fcce2f852",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#catalog-manager"
         },
         {
@@ -5095,7 +5095,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c5cd74c3b4479e50a1ca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#catalog-manager"
         },
         {
@@ -5103,7 +5103,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4b3a88136994de11fe30",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#catalog-manager"
         }
       ],
@@ -5552,7 +5552,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-db2e06f4983eee79fac0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#review-manager"
         },
         {
@@ -5560,7 +5560,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1fc1925ae5d50ea7b98b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#review-manager"
         },
         {
@@ -5568,7 +5568,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e15b2aeb340f3a70d1cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#review-manager"
         },
         {
@@ -5576,7 +5576,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-793b844dd757ee5a2b94",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#review-manager"
         },
         {
@@ -5584,7 +5584,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4253fefd73245746f456",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#review-manager"
         },
         {
@@ -5592,7 +5592,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f9292a6b67f289760096",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#review-manager"
         },
         {
@@ -5600,7 +5600,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-93144239652608534fc9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#review-manager"
         },
         {
@@ -5608,7 +5608,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab10f232bbf82317b1f6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#review-manager"
         }
       ],
@@ -6065,7 +6065,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a9f895f0f707677aca4b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#returns-optimizer"
         },
         {
@@ -6073,7 +6073,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e1e7ede67543b491f3b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#returns-optimizer"
         },
         {
@@ -6081,7 +6081,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4232d8bd97c829cf1471",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#returns-optimizer"
         },
         {
@@ -6089,7 +6089,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0ed329d9fca42cf00e45",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#returns-optimizer"
         },
         {
@@ -6097,7 +6097,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f6deb7ca3789def5a4af",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#returns-optimizer"
         },
         {
@@ -6105,7 +6105,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5570fa743cea4aa6678d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#returns-optimizer"
         },
         {
@@ -6113,7 +6113,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8546edd30720a9132f1c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#returns-optimizer"
         },
         {
@@ -6121,7 +6121,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f5a8e616e53d325bd209",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#returns-optimizer"
         }
       ],
@@ -6508,7 +6508,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-414fb68afcf8a0e155d1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#warehouse-ops"
         },
         {
@@ -6516,7 +6516,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f9578ad7dd4624e9e7dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#warehouse-ops"
         },
         {
@@ -6524,7 +6524,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e14fa7e42d0059cce934",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#warehouse-ops"
         },
         {
@@ -6532,7 +6532,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1086396794ba2e7c9fd7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#warehouse-ops"
         },
         {
@@ -6540,7 +6540,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2584d669d6e0d98ec0d1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#warehouse-ops"
         },
         {
@@ -6548,7 +6548,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bada53f7deb43740dbe0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#warehouse-ops"
         },
         {
@@ -6556,7 +6556,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5af5fff40f2ac4351314",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#warehouse-ops"
         },
         {
@@ -6564,7 +6564,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-115445701224134f42ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#warehouse-ops"
         }
       ],
@@ -7021,7 +7021,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dbbc664091ace234039c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#visual-merch"
         },
         {
@@ -7029,7 +7029,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b0660fbb7020597c7e75",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#visual-merch"
         },
         {
@@ -7037,7 +7037,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d540236865ccf4bf866",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#visual-merch"
         },
         {
@@ -7045,7 +7045,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-079c9231874ebfd054f5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#visual-merch"
         },
         {
@@ -7053,7 +7053,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cb73c62d5df09d5f76a0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#visual-merch"
         },
         {
@@ -7061,7 +7061,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb54e42bb0bfec63975f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#visual-merch"
         },
         {
@@ -7069,7 +7069,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1073292bfb918ca35a1b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#visual-merch"
         },
         {
@@ -7077,7 +7077,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43e5f5e62d945e2fe83d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#visual-merch"
         }
       ],
@@ -7532,7 +7532,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a975f66ec7dde797a597",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#subscription-box"
         },
         {
@@ -7540,7 +7540,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-51e5b82f55d4aab0d4bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#subscription-box"
         },
         {
@@ -7548,7 +7548,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-245095cd8a67bd71f69b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#subscription-box"
         },
         {
@@ -7556,7 +7556,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-29403729a52340f231fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#subscription-box"
         },
         {
@@ -7564,7 +7564,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c6612e2d0a9f8550403f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#subscription-box"
         },
         {
@@ -7572,7 +7572,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6e163372803c6ed8977e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#subscription-box"
         },
         {
@@ -7580,7 +7580,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66dee3d1c5983d0fd99a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#subscription-box"
         },
         {
@@ -7588,7 +7588,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9af474502b48e738f57a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#subscription-box"
         }
       ],
@@ -8019,7 +8019,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-faa121c7682bfd3168d3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#wholesale-manager"
         },
         {
@@ -8027,7 +8027,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cc5bd65bbf0e3ecdba99",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#wholesale-manager"
         },
         {
@@ -8035,7 +8035,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-be4f8a36c31388aa2fa1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#wholesale-manager"
         },
         {
@@ -8043,7 +8043,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3fd764e1fd940b3abc1e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#wholesale-manager"
         },
         {
@@ -8051,7 +8051,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e28b721971fd4e6edbe8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#wholesale-manager"
         },
         {
@@ -8059,7 +8059,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-953f4d579aed313c2371",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#wholesale-manager"
         },
         {
@@ -8067,7 +8067,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bdcf77e5a8f3e71e18d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#wholesale-manager"
         },
         {
@@ -8075,7 +8075,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-641039505bdea3a500b7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#wholesale-manager"
         }
       ],
@@ -8532,7 +8532,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-474bdf70f7380e52dbc4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#pos-integrator"
         },
         {
@@ -8540,7 +8540,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2a98092e782d4b0aac15",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#pos-integrator"
         },
         {
@@ -8548,7 +8548,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dadea6ef51ceab099b3e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#pos-integrator"
         },
         {
@@ -8556,7 +8556,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b6b5636dc17cd6705baa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#pos-integrator"
         },
         {
@@ -8564,7 +8564,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cc68c6a707c9339246d9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#pos-integrator"
         },
         {
@@ -8572,7 +8572,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f68feff1c47f5317b777",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#pos-integrator"
         },
         {
@@ -8580,7 +8580,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a0487eee3cdbe1a0d1d1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#pos-integrator"
         },
         {
@@ -8588,7 +8588,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6ac19faa2ff32f3d76b9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#pos-integrator"
         }
       ],
@@ -9045,7 +9045,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7492eea3a0c974edfb90",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#seasonal-planner"
         },
         {
@@ -9053,7 +9053,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7c92335b760b563979cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#seasonal-planner"
         },
         {
@@ -9061,7 +9061,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5e087c3dbd3e9b70e958",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#seasonal-planner"
         },
         {
@@ -9069,7 +9069,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a709a7f5f36d10aaa13f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#seasonal-planner"
         },
         {
@@ -9077,7 +9077,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-79a5626c64e9db1db142",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#seasonal-planner"
         },
         {
@@ -9085,7 +9085,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f47a0db295ea29667b38",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#seasonal-planner"
         },
         {
@@ -9093,7 +9093,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6d864adc3b7cc17daabb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#seasonal-planner"
         },
         {
@@ -9101,7 +9101,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-35220dcd09ee61892d74",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#seasonal-planner"
         }
       ],
@@ -9480,7 +9480,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-edf9b24d8e824f8c655d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#brand-protector"
         },
         {
@@ -9488,7 +9488,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-80a10c222be64f17bb38",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#brand-protector"
         },
         {
@@ -9496,7 +9496,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e25a66bb44ea59c368dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#brand-protector"
         },
         {
@@ -9504,7 +9504,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-743da4ef4421df587f95",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#brand-protector"
         },
         {
@@ -9512,7 +9512,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-38feabfc2ba9a360b229",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#brand-protector"
         },
         {
@@ -9520,7 +9520,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb78a5beab7cc598a80c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#brand-protector"
         },
         {
@@ -9528,7 +9528,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6215f30e079e2cf100d0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#brand-protector"
         },
         {
@@ -9536,7 +9536,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2537be778494205fc0db",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#brand-protector"
         }
       ],
@@ -9979,7 +9979,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cb555ce7eaa75aad05a5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#social-commerce"
         },
         {
@@ -9987,7 +9987,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e31f3cc907c3e012b1f8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#social-commerce"
         },
         {
@@ -9995,7 +9995,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-45202e5667f8c14155e8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#social-commerce"
         },
         {
@@ -10003,7 +10003,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d86a55f98cc3e8d8cfaf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#social-commerce"
         },
         {
@@ -10011,7 +10011,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-89a829936613d4fcd353",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#social-commerce"
         },
         {
@@ -10019,7 +10019,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b3a8d7de3968870d221e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#social-commerce"
         },
         {
@@ -10027,7 +10027,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cfe9a8bb6fe09daaef34",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#social-commerce"
         },
         {
@@ -10035,7 +10035,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-afc178954c7d60519ab9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#social-commerce"
         }
       ],
@@ -10498,7 +10498,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f7581abdd98ad19f9bec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#competitor-monitor"
         },
         {
@@ -10506,7 +10506,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d2c018ad630d10f6700",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#competitor-monitor"
         },
         {
@@ -10514,7 +10514,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0dd7ef0d90faa22a36d4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#competitor-monitor"
         },
         {
@@ -10522,7 +10522,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b79b3da13f1657b680e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#competitor-monitor"
         },
         {
@@ -10530,7 +10530,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9df1b1b0ef4de7629fc6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#competitor-monitor"
         },
         {
@@ -10538,7 +10538,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8cbabebe3118658bc3d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#competitor-monitor"
         },
         {
@@ -10546,7 +10546,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6482e64d44348198967b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#competitor-monitor"
         },
         {
@@ -10554,7 +10554,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d32c6b0c8aa66b2f88d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#competitor-monitor"
         }
       ],
@@ -10997,7 +10997,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fc4487b5e32e9d237bf0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#clv-predictor"
         },
         {
@@ -11005,7 +11005,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5f0398cc2544a2beca80",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#clv-predictor"
         },
         {
@@ -11013,7 +11013,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4b8b350530a13855016a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#clv-predictor"
         },
         {
@@ -11021,7 +11021,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bdfd727a2d119361fd65",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#clv-predictor"
         },
         {
@@ -11029,7 +11029,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2ad276d572f3bb588219",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#clv-predictor"
         },
         {
@@ -11037,7 +11037,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f768f85c0f5b682e8924",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#clv-predictor"
         },
         {
@@ -11045,7 +11045,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6eed70637a13127f7a4b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#clv-predictor"
         },
         {
@@ -11053,7 +11053,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1d3802e6ce6c85aee027",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#clv-predictor"
         }
       ],
@@ -11510,7 +11510,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d2469e2f85a94fb4c360",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#product-photo"
         },
         {
@@ -11518,7 +11518,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-179e1f6079bb582d5f10",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#product-photo"
         },
         {
@@ -11526,7 +11526,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-24498c2b005f7efdf6cd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#product-photo"
         },
         {
@@ -11534,7 +11534,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9fa0ef6224e5597ce215",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#product-photo"
         },
         {
@@ -11542,7 +11542,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-96e6c68888f84cbf9541",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#product-photo"
         },
         {
@@ -11550,7 +11550,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8011c57dbc8fe43bef2e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#product-photo"
         },
         {
@@ -11558,7 +11558,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-45ebf767c21df87a4a5e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#product-photo"
         },
         {
@@ -11566,7 +11566,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f8b9a7ddafa8209cd021",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#product-photo"
         }
       ],
@@ -11995,7 +11995,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ae43511cffe57ecb2a8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#supplier-manager"
         },
         {
@@ -12003,7 +12003,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a94cbf69ac14a003d62d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#supplier-manager"
         },
         {
@@ -12011,7 +12011,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e6343a40dbe246e04b79",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#supplier-manager"
         },
         {
@@ -12019,7 +12019,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2c4f15c4af8c32e1e4ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#supplier-manager"
         },
         {
@@ -12027,7 +12027,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-146c84e04ecedca73398",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#supplier-manager"
         },
         {
@@ -12035,7 +12035,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7550147f42043658f903",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#supplier-manager"
         },
         {
@@ -12043,7 +12043,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd6d57c8d1f89462f861",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#supplier-manager"
         },
         {
@@ -12051,7 +12051,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-75889759f5b516b598c4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#supplier-manager"
         }
       ],
@@ -12448,7 +12448,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0dcb22d6308c7fade9a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#discount-dominator"
         },
         {
@@ -12456,7 +12456,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-615550545185be6b5f86",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#discount-dominator"
         },
         {
@@ -12464,7 +12464,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-900f4a61ff7ba97ac719",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#discount-dominator"
         },
         {
@@ -12472,7 +12472,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8de3f4bb2aec7dd50527",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#discount-dominator"
         },
         {
@@ -12480,7 +12480,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-100be5859f58ecea2ede",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#discount-dominator"
         },
         {
@@ -12488,7 +12488,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e04709448c77cc71d6d7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#discount-dominator"
         },
         {
@@ -12496,7 +12496,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9b2b903df4773d3e444a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#discount-dominator"
         },
         {
@@ -12504,7 +12504,7 @@
           "source": "App_bots/DreamRetail.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d2daa4a5347f13050b0f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamRetail.json#discount-dominator"
         }
       ],

@@ -212,7 +212,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6795584a51af14104088",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#nurse-scheduler"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c4a102c367034cbc4dce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#nurse-scheduler"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-195e454eef0a5d3be542",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#nurse-scheduler"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d833708cbb1061440b4c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#nurse-scheduler"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-56447d2ca9fc7691420f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#nurse-scheduler"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-87044eca4887475a0abb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#nurse-scheduler"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-40fa4bfee8fc02ae7d74",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#nurse-scheduler"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1448592ca3e9354fdb1b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#nurse-scheduler"
         }
       ],
@@ -608,7 +608,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ef359bccad3ed4d2a0e8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-intake-ai"
         },
         {
@@ -616,7 +616,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eec45ed32539c0cfd0a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-intake-ai"
         },
         {
@@ -624,7 +624,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b3d9b27df52697a87b67",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-intake-ai"
         },
         {
@@ -632,7 +632,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-36c92c980b5830482efd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-intake-ai"
         },
         {
@@ -640,7 +640,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-086df881a817d94ba60d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-intake-ai"
         },
         {
@@ -648,7 +648,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c6c067585e943dd4366a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-intake-ai"
         },
         {
@@ -656,7 +656,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a006c2b1ae9aa57375f8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-intake-ai"
         },
         {
@@ -664,7 +664,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2756b797a0bd2725f235",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-intake-ai"
         }
       ],
@@ -1007,7 +1007,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-01d80c35aed7afd56c54",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#clinical-decision"
         },
         {
@@ -1015,7 +1015,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9c6eed1e36612c1f1191",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#clinical-decision"
         },
         {
@@ -1023,7 +1023,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae612414c8490cf4e8b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#clinical-decision"
         },
         {
@@ -1031,7 +1031,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3f6d0877e55c24915076",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#clinical-decision"
         },
         {
@@ -1039,7 +1039,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-22d400d59a9843c00d34",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#clinical-decision"
         },
         {
@@ -1047,7 +1047,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a827b7243de924258e6f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#clinical-decision"
         },
         {
@@ -1055,7 +1055,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1c0a693ccefa1f343c60",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#clinical-decision"
         },
         {
@@ -1063,7 +1063,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f2192593656474a0e908",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#clinical-decision"
         }
       ],
@@ -1403,7 +1403,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aa833dc96e0fcb8fae0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#telehealth-assistant"
         },
         {
@@ -1411,7 +1411,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-92745616da7c546961c9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#telehealth-assistant"
         },
         {
@@ -1419,7 +1419,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-112b345f015a66712786",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#telehealth-assistant"
         },
         {
@@ -1427,7 +1427,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7bb1571a0ffc9d9e4b3b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#telehealth-assistant"
         },
         {
@@ -1435,7 +1435,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab3e418d56c87f96e81b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#telehealth-assistant"
         },
         {
@@ -1443,7 +1443,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-295d705520d467e4d4f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#telehealth-assistant"
         },
         {
@@ -1451,7 +1451,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-324cf1d9667e6844c809",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#telehealth-assistant"
         },
         {
@@ -1459,7 +1459,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-476da198a804814680cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#telehealth-assistant"
         }
       ],
@@ -1799,7 +1799,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ded47e967f849b23764",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#pharmacy-inventory"
         },
         {
@@ -1807,7 +1807,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13f35237c5ed63d3f962",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#pharmacy-inventory"
         },
         {
@@ -1815,7 +1815,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a5d3c31dc070d52a2e21",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#pharmacy-inventory"
         },
         {
@@ -1823,7 +1823,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6eb8ff997fb37a6e2cfb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#pharmacy-inventory"
         },
         {
@@ -1831,7 +1831,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-813c277a873bbd2e59f9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#pharmacy-inventory"
         },
         {
@@ -1839,7 +1839,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-322825d5ac7deafa8284",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#pharmacy-inventory"
         },
         {
@@ -1847,7 +1847,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d0f531e3b1bb9d9e4884",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#pharmacy-inventory"
         },
         {
@@ -1855,7 +1855,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8df5bf2b0be05c0a17ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#pharmacy-inventory"
         }
       ],
@@ -2197,7 +2197,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cb64b250a31795aad01e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#therapy-notes-ai"
         },
         {
@@ -2205,7 +2205,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-803e9c77855df7e84ff6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#therapy-notes-ai"
         },
         {
@@ -2213,7 +2213,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e4d00501a21aee23ea72",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#therapy-notes-ai"
         },
         {
@@ -2221,7 +2221,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0395a4f3e42468e533c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#therapy-notes-ai"
         },
         {
@@ -2229,7 +2229,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bac1745ec02018bc022c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#therapy-notes-ai"
         },
         {
@@ -2237,7 +2237,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1bed806bf001df3b2ef0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#therapy-notes-ai"
         },
         {
@@ -2245,7 +2245,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e16a189c1332e1cedbed",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#therapy-notes-ai"
         },
         {
@@ -2253,7 +2253,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-93ec782bd863b9ba5c5e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#therapy-notes-ai"
         }
       ],
@@ -2599,7 +2599,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a7aacd0ef999bebd3bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-billing"
         },
         {
@@ -2607,7 +2607,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-59d8e6da844f44ca0fbe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-billing"
         },
         {
@@ -2615,7 +2615,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-34da8d7d9ddfaf623374",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-billing"
         },
         {
@@ -2623,7 +2623,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-40f16812b941f55b0669",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-billing"
         },
         {
@@ -2631,7 +2631,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-def4542ce454d327e674",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-billing"
         },
         {
@@ -2639,7 +2639,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-af6c11006e657ac6f84a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-billing"
         },
         {
@@ -2647,7 +2647,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8bc81a6e47f7d041fcfe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-billing"
         },
         {
@@ -2655,7 +2655,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8b643a84d9b2340f89ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-billing"
         }
       ],
@@ -3005,7 +3005,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f249e470776b4954a8df",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#radiology-ai"
         },
         {
@@ -3013,7 +3013,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b4997fb5d18ed3f2aeed",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#radiology-ai"
         },
         {
@@ -3021,7 +3021,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1d57fc388f6490453981",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#radiology-ai"
         },
         {
@@ -3029,7 +3029,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5a5633343714d8afcf0d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#radiology-ai"
         },
         {
@@ -3037,7 +3037,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-51c990e5bece820e348b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#radiology-ai"
         },
         {
@@ -3045,7 +3045,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e0f22e21b6429d45418c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#radiology-ai"
         },
         {
@@ -3053,7 +3053,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-894f257ff4ea97e1d78f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#radiology-ai"
         },
         {
@@ -3061,7 +3061,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a963e14dd49df8e9ebcc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#radiology-ai"
         }
       ],
@@ -3401,7 +3401,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e196d17ab8f9d39eac6a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-compliance"
         },
         {
@@ -3409,7 +3409,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-471f581c46be82c1742c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-compliance"
         },
         {
@@ -3417,7 +3417,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5cb71b0011057477da44",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-compliance"
         },
         {
@@ -3425,7 +3425,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-159894962c115e178351",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-compliance"
         },
         {
@@ -3433,7 +3433,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ea1096470d28628026e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-compliance"
         },
         {
@@ -3441,7 +3441,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d00dc18dd6bd8f5e5a15",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-compliance"
         },
         {
@@ -3449,7 +3449,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b630a89dcd4d5ab554cd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-compliance"
         },
         {
@@ -3457,7 +3457,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e67801ba08dee48b2705",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-compliance"
         }
       ],
@@ -3797,7 +3797,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b84eaaad268dd3c0641f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#lab-results-tracker"
         },
         {
@@ -3805,7 +3805,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-861e3f33e3eb191782b8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#lab-results-tracker"
         },
         {
@@ -3813,7 +3813,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2fe4ca6d5d4b16b2e2b4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#lab-results-tracker"
         },
         {
@@ -3821,7 +3821,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-89826f48b562568fb759",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#lab-results-tracker"
         },
         {
@@ -3829,7 +3829,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-83a9944df53218875fa1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#lab-results-tracker"
         },
         {
@@ -3837,7 +3837,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c34a2423086474554d1b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#lab-results-tracker"
         },
         {
@@ -3845,7 +3845,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-79974301e6bbb17bf1fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#lab-results-tracker"
         },
         {
@@ -3853,7 +3853,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-60fb9a7fb7d40e5be25d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#lab-results-tracker"
         }
       ],
@@ -4193,7 +4193,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-513ef0655a51940d2819",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#ehr-migration"
         },
         {
@@ -4201,7 +4201,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cc43fbf30c41f017b4b8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#ehr-migration"
         },
         {
@@ -4209,7 +4209,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-872c599aa9b5f8582f5b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#ehr-migration"
         },
         {
@@ -4217,7 +4217,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cbe46a15b91dbf7cd81d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#ehr-migration"
         },
         {
@@ -4225,7 +4225,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-049ee6a2ecef139ed611",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#ehr-migration"
         },
         {
@@ -4233,7 +4233,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ba47f85e5209b69425ca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#ehr-migration"
         },
         {
@@ -4241,7 +4241,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed327fc0987eab29fd6b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#ehr-migration"
         },
         {
@@ -4249,7 +4249,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ba6dbf894f6a885b5812",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#ehr-migration"
         }
       ],
@@ -4595,7 +4595,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6c3a6c1102cccfae7d84",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-engagement"
         },
         {
@@ -4603,7 +4603,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4bc3763693a4344bed7b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-engagement"
         },
         {
@@ -4611,7 +4611,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-525c3101ad7ae960b0cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-engagement"
         },
         {
@@ -4619,7 +4619,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ea915a00291d1bd30e5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-engagement"
         },
         {
@@ -4627,7 +4627,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-28fb02cb2eb929953f6c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-engagement"
         },
         {
@@ -4635,7 +4635,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e377600a35ae1da09ea2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-engagement"
         },
         {
@@ -4643,7 +4643,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a008a10dfa1ebe05b7c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-engagement"
         },
         {
@@ -4651,7 +4651,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0412e5c7a6917bd9167a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#patient-engagement"
         }
       ],
@@ -5003,7 +5003,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3b0257f80c5ca9a91bc2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#surgical-scheduler"
         },
         {
@@ -5011,7 +5011,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-35728d297f383456b2d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#surgical-scheduler"
         },
         {
@@ -5019,7 +5019,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d48ddca7bccb495b0a04",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#surgical-scheduler"
         },
         {
@@ -5027,7 +5027,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-37cda4a2399ac18346db",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#surgical-scheduler"
         },
         {
@@ -5035,7 +5035,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1e6f3966f68a6af8e650",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#surgical-scheduler"
         },
         {
@@ -5043,7 +5043,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e79b96a078b91cbd9924",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#surgical-scheduler"
         },
         {
@@ -5051,7 +5051,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3a9993b3220c7e816afc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#surgical-scheduler"
         },
         {
@@ -5059,7 +5059,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2086c0d7e2dc08860e3f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#surgical-scheduler"
         }
       ],
@@ -5405,7 +5405,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0cc0b17bd0ef39ff443",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-device-tracker"
         },
         {
@@ -5413,7 +5413,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3c6860173e83161237c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-device-tracker"
         },
         {
@@ -5421,7 +5421,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de50175517bfc232aaf5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-device-tracker"
         },
         {
@@ -5429,7 +5429,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2e98964f95decf1515db",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-device-tracker"
         },
         {
@@ -5437,7 +5437,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d1561f84796771c476b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-device-tracker"
         },
         {
@@ -5445,7 +5445,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-42c33d066213b399a056",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-device-tracker"
         },
         {
@@ -5453,7 +5453,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-056cfb70c7dae40c51f4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-device-tracker"
         },
         {
@@ -5461,7 +5461,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-78816dd9d810b96999bd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#medical-device-tracker"
         }
       ],
@@ -5805,7 +5805,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bb8cb7add72ce4b798cd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-analytics-elite"
         },
         {
@@ -5813,7 +5813,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-061496b01de668e6d5d4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-analytics-elite"
         },
         {
@@ -5821,7 +5821,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2d6bd6ad843bdc50f966",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-analytics-elite"
         },
         {
@@ -5829,7 +5829,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e9d7723059581861a4ea",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-analytics-elite"
         },
         {
@@ -5837,7 +5837,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2278acada79b7cffb5da",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-analytics-elite"
         },
         {
@@ -5845,7 +5845,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c45b3a53c34d73ca94d0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-analytics-elite"
         },
         {
@@ -5853,7 +5853,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d94cdcad5423c61cde0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-analytics-elite"
         },
         {
@@ -5861,7 +5861,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-80d337fe16ea2c16e33a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#health-analytics-elite"
         }
       ],
@@ -6207,7 +6207,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb1459feae8d1680e734",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#emergency-triage"
         },
         {
@@ -6215,7 +6215,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-78a3f2035c66d567ea0d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#emergency-triage"
         },
         {
@@ -6223,7 +6223,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ef9e88779a834c7b146a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#emergency-triage"
         },
         {
@@ -6231,7 +6231,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d0fc2308d34731f42541",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#emergency-triage"
         },
         {
@@ -6239,7 +6239,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c1dcb8a4a5736fc8e58e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#emergency-triage"
         },
         {
@@ -6247,7 +6247,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b42d398d33ed837e3587",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#emergency-triage"
         },
         {
@@ -6255,7 +6255,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cd6c94890df0e7039233",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#emergency-triage"
         },
         {
@@ -6263,7 +6263,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f79830d809543a9258c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#emergency-triage"
         }
       ],
@@ -6603,7 +6603,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fefe38274cd647f2066e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#mental-health-screen"
         },
         {
@@ -6611,7 +6611,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d8977ade812f03a45960",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#mental-health-screen"
         },
         {
@@ -6619,7 +6619,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-503a8468cff91347309d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#mental-health-screen"
         },
         {
@@ -6627,7 +6627,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a272cc27140d6245a833",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#mental-health-screen"
         },
         {
@@ -6635,7 +6635,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-24baa34079817400ceff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#mental-health-screen"
         },
         {
@@ -6643,7 +6643,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-efb836459b64c1de94bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#mental-health-screen"
         },
         {
@@ -6651,7 +6651,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7c50af1e634acb0714ad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#mental-health-screen"
         },
         {
@@ -6659,7 +6659,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e41724e0660d143edd1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#mental-health-screen"
         }
       ],
@@ -6999,7 +6999,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-568284f81df1a438df46",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#vaccine-tracker"
         },
         {
@@ -7007,7 +7007,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b4f0346547924a4f18ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#vaccine-tracker"
         },
         {
@@ -7015,7 +7015,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3435f83284295f7a93e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#vaccine-tracker"
         },
         {
@@ -7023,7 +7023,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d8d9116511a9f3aa1b6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#vaccine-tracker"
         },
         {
@@ -7031,7 +7031,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-358f43688191fcde4776",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#vaccine-tracker"
         },
         {
@@ -7039,7 +7039,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4959fa4538758cff2ca8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#vaccine-tracker"
         },
         {
@@ -7047,7 +7047,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9580d6034cb6a01a49c4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#vaccine-tracker"
         },
         {
@@ -7055,7 +7055,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-efb8379bb91d7f2672f6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#vaccine-tracker"
         }
       ],
@@ -7395,7 +7395,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-34f20cf121e05e8dc727",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#chronic-care-mgr"
         },
         {
@@ -7403,7 +7403,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4fe04066b5c9d144ffb8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#chronic-care-mgr"
         },
         {
@@ -7411,7 +7411,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-56a6639e85418feb862c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#chronic-care-mgr"
         },
         {
@@ -7419,7 +7419,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dcbd9c7c382a806dfeee",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#chronic-care-mgr"
         },
         {
@@ -7427,7 +7427,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e236ccf225d052ac853d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#chronic-care-mgr"
         },
         {
@@ -7435,7 +7435,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a97f8f3faac5b516b031",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#chronic-care-mgr"
         },
         {
@@ -7443,7 +7443,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-49910a45d5338a95681f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#chronic-care-mgr"
         },
         {
@@ -7451,7 +7451,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-55eb922a3d6e80f92813",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#chronic-care-mgr"
         }
       ],
@@ -7797,7 +7797,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4bbfd1c409cf9906729d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#credentialing-ai"
         },
         {
@@ -7805,7 +7805,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-592c3b836b1e7bb245a1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#credentialing-ai"
         },
         {
@@ -7813,7 +7813,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-01fa222fba6e424d5348",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#credentialing-ai"
         },
         {
@@ -7821,7 +7821,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aa6906b9424236e6d9c9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#credentialing-ai"
         },
         {
@@ -7829,7 +7829,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3a8da68f5251a171108d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#credentialing-ai"
         },
         {
@@ -7837,7 +7837,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b3849f0dadef1f9026eb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#credentialing-ai"
         },
         {
@@ -7845,7 +7845,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bdf40cd95f9279ec3a2f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#credentialing-ai"
         },
         {
@@ -7853,7 +7853,7 @@
           "source": "App_bots/DreamHealth.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb2d2f40a23cc20eb854",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamHealth.json#credentialing-ai"
         }
       ],

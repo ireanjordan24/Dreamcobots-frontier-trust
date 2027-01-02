@@ -214,7 +214,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2367c4bbe5f83fadbf5b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#crop-planner"
         },
         {
@@ -222,7 +222,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0612766d78fa431bb70c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#crop-planner"
         },
         {
@@ -230,7 +230,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15504871bd6e384b6b78",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#crop-planner"
         },
         {
@@ -238,7 +238,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-50e2a4a70c739da86d48",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#crop-planner"
         },
         {
@@ -246,7 +246,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d1afdbe2f96b7fb7d802",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#crop-planner"
         },
         {
@@ -254,7 +254,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2cd2dd160f90e3203a16",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#crop-planner"
         },
         {
@@ -262,7 +262,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fe0bcea40a367577999c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#crop-planner"
         },
         {
@@ -270,7 +270,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85d297d9da1e72aa9814",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#crop-planner"
         }
       ],
@@ -615,7 +615,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-14ce9ebd7b8eaff2cf5b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#livestock-tracker"
         },
         {
@@ -623,7 +623,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-838ce106ecb28e38fd75",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#livestock-tracker"
         },
         {
@@ -631,7 +631,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-880e4d02b7f5a1421a66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#livestock-tracker"
         },
         {
@@ -639,7 +639,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d424444db79b5a9e5736",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#livestock-tracker"
         },
         {
@@ -647,7 +647,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4ea337eb82b7935f16ea",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#livestock-tracker"
         },
         {
@@ -655,7 +655,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-86ed638e015c0b20e840",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#livestock-tracker"
         },
         {
@@ -663,7 +663,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-78cfd903e8a657e11a67",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#livestock-tracker"
         },
         {
@@ -671,7 +671,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9ee94c9e642e9805af44",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#livestock-tracker"
         }
       ],
@@ -1011,7 +1011,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-84d7b9aa17838714a181",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#supply-chain-ag"
         },
         {
@@ -1019,7 +1019,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-088d58eb03c5775cb15a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#supply-chain-ag"
         },
         {
@@ -1027,7 +1027,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f747edfa4332f86198c6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#supply-chain-ag"
         },
         {
@@ -1035,7 +1035,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-70a09321c5c19b302b02",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#supply-chain-ag"
         },
         {
@@ -1043,7 +1043,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-617a78e89a0e599f3473",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#supply-chain-ag"
         },
         {
@@ -1051,7 +1051,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2cdc707744c68b8efeaa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#supply-chain-ag"
         },
         {
@@ -1059,7 +1059,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2df5f8fd982c42f99696",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#supply-chain-ag"
         },
         {
@@ -1067,7 +1067,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d5d60133957ce31e191a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#supply-chain-ag"
         }
       ],
@@ -1406,7 +1406,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2c6d490abf7c3cd82c83",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#weather-farming"
         },
         {
@@ -1414,7 +1414,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-44be79fd7de8fd5bf539",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#weather-farming"
         },
         {
@@ -1422,7 +1422,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3159ce935eace07b514d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#weather-farming"
         },
         {
@@ -1430,7 +1430,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bbe0e49f9659f6dbbe4f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#weather-farming"
         },
         {
@@ -1438,7 +1438,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3416b1ffa029747e17c2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#weather-farming"
         },
         {
@@ -1446,7 +1446,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cda4ce20c93be2f7ebc9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#weather-farming"
         },
         {
@@ -1454,7 +1454,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-74fff071bde23323e8f6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#weather-farming"
         },
         {
@@ -1462,7 +1462,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9921554e2e39a7574743",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#weather-farming"
         }
       ],
@@ -1801,7 +1801,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e4bd08345b2ddbc20135",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#soil-analyzer"
         },
         {
@@ -1809,7 +1809,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2f86df83b27b9fcefafd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#soil-analyzer"
         },
         {
@@ -1817,7 +1817,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4f5279d63d4da67f1e40",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#soil-analyzer"
         },
         {
@@ -1825,7 +1825,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b94f60259cd9a5da0230",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#soil-analyzer"
         },
         {
@@ -1833,7 +1833,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30d4d26d0a2734f0b3c8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#soil-analyzer"
         },
         {
@@ -1841,7 +1841,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c95e2ae7f0c26f67ae4f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#soil-analyzer"
         },
         {
@@ -1849,7 +1849,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-764575f2bd1a2aa0f8d2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#soil-analyzer"
         },
         {
@@ -1857,7 +1857,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e2e43bb239db80f6345f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#soil-analyzer"
         }
       ],
@@ -2200,7 +2200,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-681af0ef55ce7556a0c1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#irrigation-ai"
         },
         {
@@ -2208,7 +2208,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bfe861d1b1deab24110f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#irrigation-ai"
         },
         {
@@ -2216,7 +2216,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-855347c05630fdbbfaf7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#irrigation-ai"
         },
         {
@@ -2224,7 +2224,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15ab2b1aabd7713088d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#irrigation-ai"
         },
         {
@@ -2232,7 +2232,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cf6ae99bbcdc93fae019",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#irrigation-ai"
         },
         {
@@ -2240,7 +2240,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-da50094581c433c26642",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#irrigation-ai"
         },
         {
@@ -2248,7 +2248,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c45d5afdba7ea445dc49",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#irrigation-ai"
         },
         {
@@ -2256,7 +2256,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-164b10568f6b2d23f608",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#irrigation-ai"
         }
       ],
@@ -2599,7 +2599,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d0f46abdb3fd53aed0a6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#pest-disease-scout"
         },
         {
@@ -2607,7 +2607,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-33c7d3b69281911115b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#pest-disease-scout"
         },
         {
@@ -2615,7 +2615,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b0daf93235e299fc1572",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#pest-disease-scout"
         },
         {
@@ -2623,7 +2623,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8f15d7307f777619278b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#pest-disease-scout"
         },
         {
@@ -2631,7 +2631,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8fb0bdeb81393816f707",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#pest-disease-scout"
         },
         {
@@ -2639,7 +2639,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9c081ec7a48f32871f48",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#pest-disease-scout"
         },
         {
@@ -2647,7 +2647,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c4605aa34c8305f1c70",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#pest-disease-scout"
         },
         {
@@ -2655,7 +2655,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2f4a8400ad6b7648c40f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#pest-disease-scout"
         }
       ],
@@ -3004,7 +3004,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-24f9356baf1df74485f9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#harvest-planner"
         },
         {
@@ -3012,7 +3012,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-577bb1e2f364ea9a97c7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#harvest-planner"
         },
         {
@@ -3020,7 +3020,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b245bc604cf9693b81d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#harvest-planner"
         },
         {
@@ -3028,7 +3028,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1ca4c72db837c6b36c73",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#harvest-planner"
         },
         {
@@ -3036,7 +3036,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-732348eca303d35f2803",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#harvest-planner"
         },
         {
@@ -3044,7 +3044,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-108febe37f27a6aec691",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#harvest-planner"
         },
         {
@@ -3052,7 +3052,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-96784ebf54f6543e9d1b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#harvest-planner"
         },
         {
@@ -3060,7 +3060,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-19073de75405cfe8dbbf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#harvest-planner"
         }
       ],
@@ -3403,7 +3403,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85d9b40d80c4d255b1c6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#dairy-manager"
         },
         {
@@ -3411,7 +3411,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2febf5a0ad85fafeeee4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#dairy-manager"
         },
         {
@@ -3419,7 +3419,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-695596d3c35fe5e15440",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#dairy-manager"
         },
         {
@@ -3427,7 +3427,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7b374d93ddc0eb20c72f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#dairy-manager"
         },
         {
@@ -3435,7 +3435,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dcbeb7ca72fd3d40a694",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#dairy-manager"
         },
         {
@@ -3443,7 +3443,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-54f86407302b56565233",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#dairy-manager"
         },
         {
@@ -3451,7 +3451,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3663c82905b78643a91c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#dairy-manager"
         },
         {
@@ -3459,7 +3459,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-79e8401e14f0523c4ead",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#dairy-manager"
         }
       ],
@@ -3799,7 +3799,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ff43df9308cb4ea0a255",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#grain-marketing"
         },
         {
@@ -3807,7 +3807,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c317cecd9bfe306b52a0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#grain-marketing"
         },
         {
@@ -3815,7 +3815,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a4883a22884799311b3c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#grain-marketing"
         },
         {
@@ -3823,7 +3823,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-77c21b1812ed98b6c2f3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#grain-marketing"
         },
         {
@@ -3831,7 +3831,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-326704602f16c667f54f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#grain-marketing"
         },
         {
@@ -3839,7 +3839,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0ce02410085ba1534097",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#grain-marketing"
         },
         {
@@ -3847,7 +3847,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0b8f1acb978e7c1382a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#grain-marketing"
         },
         {
@@ -3855,7 +3855,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-568c3cff490c98ea1a60",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#grain-marketing"
         }
       ],
@@ -4193,7 +4193,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c1b878d1349a37f38018",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#precision-ag"
         },
         {
@@ -4201,7 +4201,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20fbb0a1e9835d1f4028",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#precision-ag"
         },
         {
@@ -4209,7 +4209,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-35df6287f9e6da0e6a47",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#precision-ag"
         },
         {
@@ -4217,7 +4217,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d45abff680dc54fb2fde",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#precision-ag"
         },
         {
@@ -4225,7 +4225,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7f02bb621fd8d66571e9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#precision-ag"
         },
         {
@@ -4233,7 +4233,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b8ca223bdb2128b6ad3c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#precision-ag"
         },
         {
@@ -4241,7 +4241,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b7e78f380ab31d5b6c11",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#precision-ag"
         },
         {
@@ -4249,7 +4249,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-10cae75a713f80e7bcc1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#precision-ag"
         }
       ],
@@ -4604,7 +4604,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b1ec1e8ef865a245917d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-accounting"
         },
         {
@@ -4612,7 +4612,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4b38c80a3a4d6aaeccb5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-accounting"
         },
         {
@@ -4620,7 +4620,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f82629a22e5762f82c01",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-accounting"
         },
         {
@@ -4628,7 +4628,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-10ef926c6d53958209f1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-accounting"
         },
         {
@@ -4636,7 +4636,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fcbcdf70f9dc9a594cf2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-accounting"
         },
         {
@@ -4644,7 +4644,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f13df6ec23823a09125c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-accounting"
         },
         {
@@ -4652,7 +4652,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-78fddb42f1d75b06a761",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-accounting"
         },
         {
@@ -4660,7 +4660,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5395c01b1cb2c8ad8ceb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-accounting"
         }
       ],
@@ -5006,7 +5006,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5be755a02ae6e3eb3559",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#ag-analytics-elite"
         },
         {
@@ -5014,7 +5014,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d53eb1e5c489274799bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#ag-analytics-elite"
         },
         {
@@ -5022,7 +5022,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-80c00d2d6ab6f821d806",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#ag-analytics-elite"
         },
         {
@@ -5030,7 +5030,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1efe48447ee4ca632a98",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#ag-analytics-elite"
         },
         {
@@ -5038,7 +5038,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c522f7fe23c062628bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#ag-analytics-elite"
         },
         {
@@ -5046,7 +5046,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-89c24aaa301bbdaf5250",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#ag-analytics-elite"
         },
         {
@@ -5054,7 +5054,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5a05b344f416ecee07f4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#ag-analytics-elite"
         },
         {
@@ -5062,7 +5062,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9b3d450b6ca1b7900c6b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#ag-analytics-elite"
         }
       ],
@@ -5399,7 +5399,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-874e9da52dba2bfbf323",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#vertical-farm"
         },
         {
@@ -5407,7 +5407,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d6df32d70ea20864fd05",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#vertical-farm"
         },
         {
@@ -5415,7 +5415,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ddeaa5a5c9b56b1d0513",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#vertical-farm"
         },
         {
@@ -5423,7 +5423,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1daf4670dc488a9d3c75",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#vertical-farm"
         },
         {
@@ -5431,7 +5431,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-173b31724e7b93b93e79",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#vertical-farm"
         },
         {
@@ -5439,7 +5439,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-375b28c53ccabf786258",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#vertical-farm"
         },
         {
@@ -5447,7 +5447,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c960559a8337547df841",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#vertical-farm"
         },
         {
@@ -5455,7 +5455,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-621bee9b78911a45a2f7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#vertical-farm"
         }
       ],
@@ -5792,7 +5792,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-58609b53bc624dcb1dba",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-safety-check"
         },
         {
@@ -5800,7 +5800,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fd153d2112be84ede123",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-safety-check"
         },
         {
@@ -5808,7 +5808,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-452fce15e1695d511091",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-safety-check"
         },
         {
@@ -5816,7 +5816,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-79dcf6c63f6a7e701d96",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-safety-check"
         },
         {
@@ -5824,7 +5824,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5b9e41e4328125142ad0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-safety-check"
         },
         {
@@ -5832,7 +5832,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a0f3d17a66331579fe8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-safety-check"
         },
         {
@@ -5840,7 +5840,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c4b535c24bec78710c66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-safety-check"
         },
         {
@@ -5848,7 +5848,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b7a5471bd8e9fdb861ec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#farm-safety-check"
         }
       ],
@@ -6187,7 +6187,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6c408a3b1cbc304184cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#market-price-alert"
         },
         {
@@ -6195,7 +6195,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d845f3ff3a16d69975ef",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#market-price-alert"
         },
         {
@@ -6203,7 +6203,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b8e9aa0e03fd23c3f4dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#market-price-alert"
         },
         {
@@ -6211,7 +6211,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c3cd41d47fe67f37b971",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#market-price-alert"
         },
         {
@@ -6219,7 +6219,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0f421f1adeca26e034c8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#market-price-alert"
         },
         {
@@ -6227,7 +6227,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d2be187f9daba6b574f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#market-price-alert"
         },
         {
@@ -6235,7 +6235,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b5c0b37407dcc24543cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#market-price-alert"
         },
         {
@@ -6243,7 +6243,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd0d2067249ea2e8b12e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#market-price-alert"
         }
       ],
@@ -6582,7 +6582,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3961ede93d3b76179cdc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#fertilizer-calc"
         },
         {
@@ -6590,7 +6590,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f483ca7cd388061ffe3c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#fertilizer-calc"
         },
         {
@@ -6598,7 +6598,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9366d08bf5efe10f69d5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#fertilizer-calc"
         },
         {
@@ -6606,7 +6606,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8fda6f4b705484dd7e51",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#fertilizer-calc"
         },
         {
@@ -6614,7 +6614,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9b2428a56581f3969d52",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#fertilizer-calc"
         },
         {
@@ -6622,7 +6622,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-32fa0e4051cd75bf1b53",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#fertilizer-calc"
         },
         {
@@ -6630,7 +6630,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66aee5f35bd61ac25777",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#fertilizer-calc"
         },
         {
@@ -6638,7 +6638,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9f68ec1f700ea293b481",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#fertilizer-calc"
         }
       ],
@@ -6981,7 +6981,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-34cff9af3b75f9807549",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#aquaculture-mgr"
         },
         {
@@ -6989,7 +6989,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-35feaa9534a8422ec449",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#aquaculture-mgr"
         },
         {
@@ -6997,7 +6997,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fde1e9ff50a10ac27145",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#aquaculture-mgr"
         },
         {
@@ -7005,7 +7005,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0affbe611f601a5d040f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#aquaculture-mgr"
         },
         {
@@ -7013,7 +7013,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-29cea0e02b7590e80965",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#aquaculture-mgr"
         },
         {
@@ -7021,7 +7021,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4da32b75519032b6f14b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#aquaculture-mgr"
         },
         {
@@ -7029,7 +7029,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c4d98d02b565f3c93e5d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#aquaculture-mgr"
         },
         {
@@ -7037,7 +7037,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-314a2d04ea77e771c7c7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#aquaculture-mgr"
         }
       ],
@@ -7374,7 +7374,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b18a2c86976372e786df",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#drone-scouting"
         },
         {
@@ -7382,7 +7382,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-05427747c2d1328405ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#drone-scouting"
         },
         {
@@ -7390,7 +7390,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9099b96dbb095769e115",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#drone-scouting"
         },
         {
@@ -7398,7 +7398,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aa25ff2f24b04b5a4022",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#drone-scouting"
         },
         {
@@ -7406,7 +7406,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-44bafc9fce807946c4ff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#drone-scouting"
         },
         {
@@ -7414,7 +7414,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43a3903fe58de1a57be9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#drone-scouting"
         },
         {
@@ -7422,7 +7422,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-34d2123449cde1dbfdcd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#drone-scouting"
         },
         {
@@ -7430,7 +7430,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e23e0a65aaa419a460b8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#drone-scouting"
         }
       ],
@@ -7779,7 +7779,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5e808b352df10bf43847",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#greenhouse-controller"
         },
         {
@@ -7787,7 +7787,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a55f5bdb0717a7f12223",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#greenhouse-controller"
         },
         {
@@ -7795,7 +7795,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-45cfd349877f13e8f0d3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#greenhouse-controller"
         },
         {
@@ -7803,7 +7803,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eaa667fb0de3848e7e9e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#greenhouse-controller"
         },
         {
@@ -7811,7 +7811,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-757d0ef07471e652eced",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#greenhouse-controller"
         },
         {
@@ -7819,7 +7819,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-495483d4e51c25596068",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#greenhouse-controller"
         },
         {
@@ -7827,7 +7827,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b0e914acc7bbc47693ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#greenhouse-controller"
         },
         {
@@ -7835,7 +7835,7 @@
           "source": "App_bots/DreamAgriculture.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9a88f9ff66cf1a4446cd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAgriculture.json#greenhouse-controller"
         }
       ],

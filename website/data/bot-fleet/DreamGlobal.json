@@ -212,7 +212,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ebec63bbdec67bc79d44",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-payments"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-71c68c9a7d4f471c4a8c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-payments"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-328c32568d8201494e5c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-payments"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fff8c4b579ff083ee4f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-payments"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-45b14c5157e74bb99f44",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-payments"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-260dd01e97d34bfc9b6e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-payments"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-35c929708232b4a5792a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-payments"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1aa73b2444ac170e21dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-payments"
         }
       ],
@@ -638,7 +638,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1186970a41324b6a6097",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-ma"
         },
         {
@@ -646,7 +646,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9217330537fc9d76b89b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-ma"
         },
         {
@@ -654,7 +654,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-37605ed747f1e5986600",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-ma"
         },
         {
@@ -662,7 +662,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-083f1be399972a42eac8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-ma"
         },
         {
@@ -670,7 +670,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dc75a94d86640911f004",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-ma"
         },
         {
@@ -678,7 +678,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3746c2f42405d75d747c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-ma"
         },
         {
@@ -686,7 +686,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a37cd7c20cd2dd10a168",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-ma"
         },
         {
@@ -694,7 +694,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e0b31a515172bb99a6f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cross-border-ma"
         }
       ],
@@ -1073,7 +1073,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-712c30d82844d54b62aa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#currency-hedging"
         },
         {
@@ -1081,7 +1081,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-07670956dbe58085faa0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#currency-hedging"
         },
         {
@@ -1089,7 +1089,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ffa7484c7949bc96c2b4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#currency-hedging"
         },
         {
@@ -1097,7 +1097,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cdb50589f1782d46f5a1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#currency-hedging"
         },
         {
@@ -1105,7 +1105,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-011c7d3e84b078b5ec1e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#currency-hedging"
         },
         {
@@ -1113,7 +1113,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-84be67ad83378c4bdc79",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#currency-hedging"
         },
         {
@@ -1121,7 +1121,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a859f37f954ac5c7176b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#currency-hedging"
         },
         {
@@ -1129,7 +1129,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-999eda16bab858dda70e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#currency-hedging"
         }
       ],
@@ -1545,7 +1545,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5e0f31221cbf6bed61d5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-tax"
         },
         {
@@ -1553,7 +1553,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b19b86b5c424801fbf07",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-tax"
         },
         {
@@ -1561,7 +1561,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-237138046be18307d830",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-tax"
         },
         {
@@ -1569,7 +1569,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3854fdb821c8a996529c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-tax"
         },
         {
@@ -1577,7 +1577,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-466d16799224390df044",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-tax"
         },
         {
@@ -1585,7 +1585,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d5cadf82127654aff9d5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-tax"
         },
         {
@@ -1593,7 +1593,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-40edc5064969cd43dd81",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-tax"
         },
         {
@@ -1601,7 +1601,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-624a1953c5a5fd2d2715",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-tax"
         }
       ],
@@ -2022,7 +2022,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-19b8093f3a52890a8c59",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-compliance"
         },
         {
@@ -2030,7 +2030,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-21057a508d207eb6f23d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-compliance"
         },
         {
@@ -2038,7 +2038,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1eefdcde5c726d63a60c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-compliance"
         },
         {
@@ -2046,7 +2046,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d71cc0193cf591078ee6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-compliance"
         },
         {
@@ -2054,7 +2054,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b94a3448777baba7417c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-compliance"
         },
         {
@@ -2062,7 +2062,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ebf34e04ebd7f591d387",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-compliance"
         },
         {
@@ -2070,7 +2070,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fdd34d724bb077bf8d9d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-compliance"
         },
         {
@@ -2078,7 +2078,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4e2d445c0528dc14d2d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-compliance"
         }
       ],
@@ -2437,7 +2437,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-617527c327b45bd7b99e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-supply-chain"
         },
         {
@@ -2445,7 +2445,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-acea2fbd926a4c666f37",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-supply-chain"
         },
         {
@@ -2453,7 +2453,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-133c0399b1f05350cae6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-supply-chain"
         },
         {
@@ -2461,7 +2461,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7900261bbedaf93c3c93",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-supply-chain"
         },
         {
@@ -2469,7 +2469,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de68108fc4236f7cde4c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-supply-chain"
         },
         {
@@ -2477,7 +2477,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd00c1f7497fb9439b05",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-supply-chain"
         },
         {
@@ -2485,7 +2485,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4502079fb933b8d95dbf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-supply-chain"
         },
         {
@@ -2493,7 +2493,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c93866c23b47d58fc02e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-supply-chain"
         }
       ],
@@ -2908,7 +2908,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b210dff4cf02df73cf7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-ip"
         },
         {
@@ -2916,7 +2916,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1fb8b704989d9d8559ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-ip"
         },
         {
@@ -2924,7 +2924,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-095c5d62dd30d4887539",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-ip"
         },
         {
@@ -2932,7 +2932,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a645635ce938ac0488d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-ip"
         },
         {
@@ -2940,7 +2940,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f032a765706a1355fc34",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-ip"
         },
         {
@@ -2948,7 +2948,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1649e05ba7071979de4a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-ip"
         },
         {
@@ -2956,7 +2956,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7033bbf1d187c12063ec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-ip"
         },
         {
@@ -2964,7 +2964,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-81fcaa77009ac2845b38",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#global-ip"
         }
       ],
@@ -3382,7 +3382,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7bcf2f5e8ef2033b5213",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#localization"
         },
         {
@@ -3390,7 +3390,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8847cae7772a482049c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#localization"
         },
         {
@@ -3398,7 +3398,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f6cb093ece911006c799",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#localization"
         },
         {
@@ -3406,7 +3406,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6eee0f2bc7abaa285d90",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#localization"
         },
         {
@@ -3414,7 +3414,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-81b0994550054e120e18",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#localization"
         },
         {
@@ -3422,7 +3422,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fd1871a9c5e4203c3aff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#localization"
         },
         {
@@ -3430,7 +3430,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-484df6fbd83414ff5044",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#localization"
         },
         {
@@ -3438,7 +3438,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7e0457c2ea8f04e236a9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#localization"
         }
       ],
@@ -3817,7 +3817,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8467cd90d20ad82b24b4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#market-entry"
         },
         {
@@ -3825,7 +3825,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-928bbc7a0b6833a3a728",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#market-entry"
         },
         {
@@ -3833,7 +3833,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-099c2994c11124b25097",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#market-entry"
         },
         {
@@ -3841,7 +3841,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-23fc420c298b10e02769",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#market-entry"
         },
         {
@@ -3849,7 +3849,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-186e3f14131387a37c1b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#market-entry"
         },
         {
@@ -3857,7 +3857,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b0b80d09385285c21d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#market-entry"
         },
         {
@@ -3865,7 +3865,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1df2d0e00f47bcb494b5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#market-entry"
         },
         {
@@ -3873,7 +3873,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-52139b32f3e82447ac80",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#market-entry"
         }
       ],
@@ -4288,7 +4288,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1f09faea7cdf342b6700",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#trade-finance"
         },
         {
@@ -4296,7 +4296,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-583d9826be21d9c7bbe0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#trade-finance"
         },
         {
@@ -4304,7 +4304,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-581dd0dc13759acf274a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#trade-finance"
         },
         {
@@ -4312,7 +4312,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-070fcbbe639d8c741a03",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#trade-finance"
         },
         {
@@ -4320,7 +4320,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4c8e162907685dd20f6b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#trade-finance"
         },
         {
@@ -4328,7 +4328,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9903ad6c113e8293a80b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#trade-finance"
         },
         {
@@ -4336,7 +4336,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-289e624836ebad5e917a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#trade-finance"
         },
         {
@@ -4344,7 +4344,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-38311806b8b106ba5085",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#trade-finance"
         }
       ],
@@ -4723,7 +4723,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5e7dcf354e0817677024",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#customs-tariffs"
         },
         {
@@ -4731,7 +4731,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b90aabc307b5ed5c8a54",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#customs-tariffs"
         },
         {
@@ -4739,7 +4739,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f42374136bcd0be85c6b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#customs-tariffs"
         },
         {
@@ -4747,7 +4747,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13e8d269e5a0089d16f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#customs-tariffs"
         },
         {
@@ -4755,7 +4755,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ce74cbd8c75430d25219",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#customs-tariffs"
         },
         {
@@ -4763,7 +4763,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f2423ce3e5ceda622ed4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#customs-tariffs"
         },
         {
@@ -4771,7 +4771,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-04a32bba428e4d98745b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#customs-tariffs"
         },
         {
@@ -4779,7 +4779,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d746576efe5e2aae85da",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#customs-tariffs"
         }
       ],
@@ -5200,7 +5200,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e6d46da7fb66fe28c93",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-hr"
         },
         {
@@ -5208,7 +5208,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0fd279319cc85b45cd15",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-hr"
         },
         {
@@ -5216,7 +5216,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-96364ba140b55e5ea2bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-hr"
         },
         {
@@ -5224,7 +5224,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb58bde8d328cabc82bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-hr"
         },
         {
@@ -5232,7 +5232,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e1d8295f77dfa2f5f4a2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-hr"
         },
         {
@@ -5240,7 +5240,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20fdbc4d6646ec09cfc8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-hr"
         },
         {
@@ -5248,7 +5248,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8306a81deb080f338952",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-hr"
         },
         {
@@ -5256,7 +5256,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-78308a3d19043ad46030",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-hr"
         }
       ],
@@ -5671,7 +5671,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-28a0f6ea25cdff9de29d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#export-docs"
         },
         {
@@ -5679,7 +5679,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cdda4ea4daf3470cf053",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#export-docs"
         },
         {
@@ -5687,7 +5687,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9b80e200c4e3f870b53c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#export-docs"
         },
         {
@@ -5695,7 +5695,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8e5007817f271cba81f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#export-docs"
         },
         {
@@ -5703,7 +5703,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0010159c67b01bc6ff28",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#export-docs"
         },
         {
@@ -5711,7 +5711,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-95c7fe5e69951f7d709e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#export-docs"
         },
         {
@@ -5719,7 +5719,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-969b838c89908ca911b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#export-docs"
         },
         {
@@ -5727,7 +5727,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9095a8e8efcf266436a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#export-docs"
         }
       ],
@@ -6148,7 +6148,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c2d4dbc8dd7099451cb7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cultural-intel"
         },
         {
@@ -6156,7 +6156,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-28d297cad413ed6f441e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cultural-intel"
         },
         {
@@ -6164,7 +6164,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b50c5000d59499a7cbda",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cultural-intel"
         },
         {
@@ -6172,7 +6172,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-33bbff5e7e2bd0d5d423",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cultural-intel"
         },
         {
@@ -6180,7 +6180,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-af424215a6eca9377b4a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cultural-intel"
         },
         {
@@ -6188,7 +6188,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3bd059af2853d21335e2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cultural-intel"
         },
         {
@@ -6196,7 +6196,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-28285572d3e18a156217",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cultural-intel"
         },
         {
@@ -6204,7 +6204,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c03ccdfe9e3082e3ee77",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#cultural-intel"
         }
       ],
@@ -6619,7 +6619,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9ae34efaed4e2316c55a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-franchise"
         },
         {
@@ -6627,7 +6627,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8366d1866246d399897d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-franchise"
         },
         {
@@ -6635,7 +6635,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2ea73e3d008a54f6f7df",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-franchise"
         },
         {
@@ -6643,7 +6643,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e93fd74a8d53d4a93903",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-franchise"
         },
         {
@@ -6651,7 +6651,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a87ccfc449799f79b155",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-franchise"
         },
         {
@@ -6659,7 +6659,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9554241cd4c9bfbd1698",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-franchise"
         },
         {
@@ -6667,7 +6667,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a2bd7c8d08b4ea28f88",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-franchise"
         },
         {
@@ -6675,7 +6675,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6c03aa22cde5589f40cb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#intl-franchise"
         }
       ],
@@ -7098,7 +7098,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-425520bdebd95276a7dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#travel-agency"
         },
         {
@@ -7106,7 +7106,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6b68565b864d8b819892",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#travel-agency"
         },
         {
@@ -7114,7 +7114,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-945631f97d412fc96aab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#travel-agency"
         },
         {
@@ -7122,7 +7122,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-97882151c8cd937f22cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#travel-agency"
         },
         {
@@ -7130,7 +7130,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9bec4b95fba7df5f91fe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#travel-agency"
         },
         {
@@ -7138,7 +7138,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ca1424c97d0eda56e491",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#travel-agency"
         },
         {
@@ -7146,7 +7146,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-73a0bb20a47df01883df",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#travel-agency"
         },
         {
@@ -7154,7 +7154,7 @@
           "source": "App_bots/DreamGlobal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-424cba077c76f3aa832b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamGlobal.json#travel-agency"
         }
       ],

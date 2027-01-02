@@ -204,7 +204,7 @@
           "source": "App_bots/DreamAffiliate.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-708a0be886688b0ae9c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAffiliate.json#offer-researcher"
         }
       ],
@@ -532,7 +532,7 @@
           "source": "App_bots/DreamAffiliate.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-14379a4a6b6a1bf5372e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAffiliate.json#disclosure-checker"
         }
       ],
@@ -860,7 +860,7 @@
           "source": "App_bots/DreamAffiliate.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-93576c89693a07fe240a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAffiliate.json#creative-tester"
         }
       ],
@@ -1188,7 +1188,7 @@
           "source": "App_bots/DreamAffiliate.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1468fbdc7e27ab4dd383",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAffiliate.json#partner-tracker"
         }
       ],
@@ -1516,7 +1516,7 @@
           "source": "App_bots/DreamAffiliate.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d101e8143a0fc1b4e540",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAffiliate.json#payout-reconciler"
         }
       ],

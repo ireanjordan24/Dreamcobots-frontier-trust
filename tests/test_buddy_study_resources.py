@@ -20,6 +20,8 @@ class BuddyStudyResourcesTests(unittest.TestCase):
             self.assertIsInstance(payload.get("resources"), list, f"Invalid resources list: {file_path}")
             for row in payload["resources"]:
                 self.assertGreaterEqual(len(row), 6)
+                self.assertIsInstance(row[5], str)
+                self.assertTrue(row[5].strip())
                 self.assertIsInstance(row[0], int)
                 self.assertTrue(row[3].startswith(("https://", "http://")))
                 canonical = row[3].strip().rstrip("/").lower()

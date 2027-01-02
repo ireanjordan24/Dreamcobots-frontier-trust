@@ -212,7 +212,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e24c4a2197cfcd2ad66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#clv-anomaly-detector"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e2faa23fcca58e2bc3ec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#clv-anomaly-detector"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f4d506800d59b44f90af",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#clv-anomaly-detector"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8fdcbb63aa0b2f63fbcb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#clv-anomaly-detector"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d054eb9240fff62da460",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#clv-anomaly-detector"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dff46c6ddf9bed23dd88",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#clv-anomaly-detector"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b81752c630e1398c5285",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#clv-anomaly-detector"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f524f12e5a9ca7e6599d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#clv-anomaly-detector"
         }
       ],
@@ -605,7 +605,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5755d9552f959a67162c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cohort-segmentation"
         },
         {
@@ -613,7 +613,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e2f918ff8e1947bdc51e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cohort-segmentation"
         },
         {
@@ -621,7 +621,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3de03b0e9ac7d0023916",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cohort-segmentation"
         },
         {
@@ -629,7 +629,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-69ca9071cddc163b48d9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cohort-segmentation"
         },
         {
@@ -637,7 +637,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4f726cc1eb1bf34859c1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cohort-segmentation"
         },
         {
@@ -645,7 +645,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7cba819b34640d951cb0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cohort-segmentation"
         },
         {
@@ -653,7 +653,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-182124f015304981ecae",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cohort-segmentation"
         },
         {
@@ -661,7 +661,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de89b2742bff4a7d8d84",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cohort-segmentation"
         }
       ],
@@ -1004,7 +1004,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae020b7a0f5ee9952377",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#retention-risk-ai"
         },
         {
@@ -1012,7 +1012,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-08429f4235d45393d585",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#retention-risk-ai"
         },
         {
@@ -1020,7 +1020,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-88a08515c5138613a3a5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#retention-risk-ai"
         },
         {
@@ -1028,7 +1028,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-16f9a75f3987560b1614",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#retention-risk-ai"
         },
         {
@@ -1036,7 +1036,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aba26ba906891e6f80fc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#retention-risk-ai"
         },
         {
@@ -1044,7 +1044,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bac39b351d30775adc47",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#retention-risk-ai"
         },
         {
@@ -1052,7 +1052,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4d9d708dc7407085df89",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#retention-risk-ai"
         },
         {
@@ -1060,7 +1060,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0b489f39d1ecbe18e480",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#retention-risk-ai"
         }
       ],
@@ -1400,7 +1400,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5ed0751cc31902ae01a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#conversion-funnel"
         },
         {
@@ -1408,7 +1408,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-42663b4a1d58e6bc72f5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#conversion-funnel"
         },
         {
@@ -1416,7 +1416,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a1c060a983b2be6fff5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#conversion-funnel"
         },
         {
@@ -1424,7 +1424,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-49e4291fb6970e6c9137",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#conversion-funnel"
         },
         {
@@ -1432,7 +1432,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9719a4b0274c185366ee",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#conversion-funnel"
         },
         {
@@ -1440,7 +1440,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ccee59116b4a4cdc61bf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#conversion-funnel"
         },
         {
@@ -1448,7 +1448,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b0f0da5c0bbd004fae6d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#conversion-funnel"
         },
         {
@@ -1456,7 +1456,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7c219561dcb607c3124b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#conversion-funnel"
         }
       ],
@@ -1799,7 +1799,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-64a4607edae88f157270",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feature-adoption"
         },
         {
@@ -1807,7 +1807,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e09527fcfd9194980d21",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feature-adoption"
         },
         {
@@ -1815,7 +1815,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5b5599640348da046683",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feature-adoption"
         },
         {
@@ -1823,7 +1823,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1fb70d70115875286fa5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feature-adoption"
         },
         {
@@ -1831,7 +1831,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ea474718554adeb03bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feature-adoption"
         },
         {
@@ -1839,7 +1839,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fff891943ed74038a1c5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feature-adoption"
         },
         {
@@ -1847,7 +1847,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2d2f4f11c2f72868d823",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feature-adoption"
         },
         {
@@ -1855,7 +1855,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-76ecf88b8e67a17073b3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feature-adoption"
         }
       ],
@@ -2204,7 +2204,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f69af5d934c252a7b8e6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#campaign-roi-analyzer"
         },
         {
@@ -2212,7 +2212,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f2d8f9ea7b617bc683cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#campaign-roi-analyzer"
         },
         {
@@ -2220,7 +2220,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ae2cc975fefc3d84b62",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#campaign-roi-analyzer"
         },
         {
@@ -2228,7 +2228,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30b2d0e4ca57fc510026",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#campaign-roi-analyzer"
         },
         {
@@ -2236,7 +2236,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7c6204683966fd265947",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#campaign-roi-analyzer"
         },
         {
@@ -2244,7 +2244,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2cb9c0b5c7822e566572",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#campaign-roi-analyzer"
         },
         {
@@ -2252,7 +2252,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1637e4ce87a363400b0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#campaign-roi-analyzer"
         },
         {
@@ -2260,7 +2260,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-af413e8ff75f46b122fb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#campaign-roi-analyzer"
         }
       ],
@@ -2603,7 +2603,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b0f3e75f2763eba92a0c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#demand-fluctuation"
         },
         {
@@ -2611,7 +2611,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4c24b88ec8ae97273e3a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#demand-fluctuation"
         },
         {
@@ -2619,7 +2619,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-84086d83cbbb871cc49d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#demand-fluctuation"
         },
         {
@@ -2627,7 +2627,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d5ce575cf486d1b9fe3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#demand-fluctuation"
         },
         {
@@ -2635,7 +2635,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2fb9d534030c51c3f267",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#demand-fluctuation"
         },
         {
@@ -2643,7 +2643,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-14b66611fc1c8a9e20cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#demand-fluctuation"
         },
         {
@@ -2651,7 +2651,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-50e76b1f9fda3974ac44",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#demand-fluctuation"
         },
         {
@@ -2659,7 +2659,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-02cc5d8db4b873f2c4ad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#demand-fluctuation"
         }
       ],
@@ -3002,7 +3002,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-69b2bf916524d14eee2f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#micro-segment-cluster"
         },
         {
@@ -3010,7 +3010,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f2e3d366c6fec99dd734",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#micro-segment-cluster"
         },
         {
@@ -3018,7 +3018,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd12d42eadf5f6f8aa7b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#micro-segment-cluster"
         },
         {
@@ -3026,7 +3026,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-af32a50acdadc4934f79",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#micro-segment-cluster"
         },
         {
@@ -3034,7 +3034,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6b5ba2fbb109d793ea9e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#micro-segment-cluster"
         },
         {
@@ -3042,7 +3042,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c5319728b85f05a6cf9b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#micro-segment-cluster"
         },
         {
@@ -3050,7 +3050,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-50fe9b46a3148aff8d81",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#micro-segment-cluster"
         },
         {
@@ -3058,7 +3058,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e65a0c66d23805865e57",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#micro-segment-cluster"
         }
       ],
@@ -3403,7 +3403,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dc7376ceb5c5a8916a76",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#churn-mitigation"
         },
         {
@@ -3411,7 +3411,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3a464e549c18cdce7758",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#churn-mitigation"
         },
         {
@@ -3419,7 +3419,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de1f1749dc2129377e7e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#churn-mitigation"
         },
         {
@@ -3427,7 +3427,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9f1778664df3a70b9ddf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#churn-mitigation"
         },
         {
@@ -3435,7 +3435,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-93fad262793fa541faa9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#churn-mitigation"
         },
         {
@@ -3443,7 +3443,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f9e882beb6ed9d364214",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#churn-mitigation"
         },
         {
@@ -3451,7 +3451,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e920f9316e28f90b1af7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#churn-mitigation"
         },
         {
@@ -3459,7 +3459,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-870fbd2c99c4fbb407c3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#churn-mitigation"
         }
       ],
@@ -3803,7 +3803,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aa657d008802a4384ff3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feedback-sentiment"
         },
         {
@@ -3811,7 +3811,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9d073d7667acde175e59",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feedback-sentiment"
         },
         {
@@ -3819,7 +3819,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aa5b004e70bb91b12fe7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feedback-sentiment"
         },
         {
@@ -3827,7 +3827,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-783582b3706478246ac2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feedback-sentiment"
         },
         {
@@ -3835,7 +3835,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f84185f83ff53c8e10dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feedback-sentiment"
         },
         {
@@ -3843,7 +3843,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2f45d5975839a77ba746",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feedback-sentiment"
         },
         {
@@ -3851,7 +3851,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d19e880995f8a5e973b7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feedback-sentiment"
         },
         {
@@ -3859,7 +3859,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-966484309077022c31f9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#feedback-sentiment"
         }
       ],
@@ -4202,7 +4202,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3234dd13c4b04f203520",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#brand-perception-monitor"
         },
         {
@@ -4210,7 +4210,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aea171302170c9e76b68",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#brand-perception-monitor"
         },
         {
@@ -4218,7 +4218,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eda9034926c2ebe1f09a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#brand-perception-monitor"
         },
         {
@@ -4226,7 +4226,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-da681de2414249e3ff5f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#brand-perception-monitor"
         },
         {
@@ -4234,7 +4234,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0dc36e79deb57aa010a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#brand-perception-monitor"
         },
         {
@@ -4242,7 +4242,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-885856b1f0cccd6fdd46",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#brand-perception-monitor"
         },
         {
@@ -4250,7 +4250,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-114c834556eeddf6e04a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#brand-perception-monitor"
         },
         {
@@ -4258,7 +4258,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b3eb3699beb503deb0e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#brand-perception-monitor"
         }
       ],
@@ -4615,7 +4615,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a2ca3f9c7a84c1de09a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-trend-detector"
         },
         {
@@ -4623,7 +4623,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0d74b5c77d2937a4ee64",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-trend-detector"
         },
         {
@@ -4631,7 +4631,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-455ca3b23a68344c4584",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-trend-detector"
         },
         {
@@ -4639,7 +4639,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e326c98dffa2e11ade43",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-trend-detector"
         },
         {
@@ -4647,7 +4647,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6b65726f8263eff46c90",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-trend-detector"
         },
         {
@@ -4655,7 +4655,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-320a2725e30cc94174f7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-trend-detector"
         },
         {
@@ -4663,7 +4663,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2492f355c6c4bd1cca78",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-trend-detector"
         },
         {
@@ -4671,7 +4671,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7bfa9b11b2bc57e32654",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-trend-detector"
         }
       ],
@@ -5008,7 +5008,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-55bd875dfb140c575023",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#journey-bottleneck"
         },
         {
@@ -5016,7 +5016,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-22aa030d4d6830023b7e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#journey-bottleneck"
         },
         {
@@ -5024,7 +5024,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-94f6df3a1a7bc77f00dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#journey-bottleneck"
         },
         {
@@ -5032,7 +5032,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-630399d5cf4ba9a23bcd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#journey-bottleneck"
         },
         {
@@ -5040,7 +5040,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2beaa3221ace4f40337e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#journey-bottleneck"
         },
         {
@@ -5048,7 +5048,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15f5a34a347b18c9da20",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#journey-bottleneck"
         },
         {
@@ -5056,7 +5056,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4bf5dea6eb34aff1d11b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#journey-bottleneck"
         },
         {
@@ -5064,7 +5064,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2a05cff06738f4498256",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#journey-bottleneck"
         }
       ],
@@ -5415,7 +5415,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fba0de8797495df3b884",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cac-optimizer"
         },
         {
@@ -5423,7 +5423,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c69f980de7ea7dc9af48",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cac-optimizer"
         },
         {
@@ -5431,7 +5431,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed7a036749ae6cd21807",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cac-optimizer"
         },
         {
@@ -5439,7 +5439,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-225317bee978e06ba126",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cac-optimizer"
         },
         {
@@ -5447,7 +5447,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-56f056a9c58406f2bdbe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cac-optimizer"
         },
         {
@@ -5455,7 +5455,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ef75c38f172ecbbaf26",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cac-optimizer"
         },
         {
@@ -5463,7 +5463,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1116ed3509cd4bf59e48",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cac-optimizer"
         },
         {
@@ -5471,7 +5471,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f289bb173583169c5cce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#cac-optimizer"
         }
       ],
@@ -5814,7 +5814,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d712f9846490142a948",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-per-cohort"
         },
         {
@@ -5822,7 +5822,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6c32e8275e864768c392",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-per-cohort"
         },
         {
@@ -5830,7 +5830,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c150fc19ab3720f5ef82",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-per-cohort"
         },
         {
@@ -5838,7 +5838,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c86b0c6acab9be573339",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-per-cohort"
         },
         {
@@ -5846,7 +5846,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4c2aa87c8fcab7ac860c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-per-cohort"
         },
         {
@@ -5854,7 +5854,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-75bb00fb3df6c113d79b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-per-cohort"
         },
         {
@@ -5862,7 +5862,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8800ccc43595f59e648b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-per-cohort"
         },
         {
@@ -5870,7 +5870,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-62114faf595c6793ee56",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-per-cohort"
         }
       ],
@@ -6214,7 +6214,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c62f2656ea57b68dcd93",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#loyalty-impact-sim"
         },
         {
@@ -6222,7 +6222,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8696a94bcfa410220314",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#loyalty-impact-sim"
         },
         {
@@ -6230,7 +6230,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cf11841e98633cd80e5d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#loyalty-impact-sim"
         },
         {
@@ -6238,7 +6238,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b4a74be34b8187d2fba3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#loyalty-impact-sim"
         },
         {
@@ -6246,7 +6246,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-36edc6f1a31e91cf6253",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#loyalty-impact-sim"
         },
         {
@@ -6254,7 +6254,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb5a86dc3174f044aea4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#loyalty-impact-sim"
         },
         {
@@ -6262,7 +6262,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e326f1d577d9b1951a31",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#loyalty-impact-sim"
         },
         {
@@ -6270,7 +6270,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f506102520f1dfe70e8c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#loyalty-impact-sim"
         }
       ],
@@ -6619,7 +6619,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-261f55d1603cf7710cf3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#product-market-fit"
         },
         {
@@ -6627,7 +6627,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a4d65fa4ccfdaf1642e8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#product-market-fit"
         },
         {
@@ -6635,7 +6635,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-185434114be51d1cf28e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#product-market-fit"
         },
         {
@@ -6643,7 +6643,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1827b4d500e4244f88d7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#product-market-fit"
         },
         {
@@ -6651,7 +6651,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a7ac9a2cd832aa767927",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#product-market-fit"
         },
         {
@@ -6659,7 +6659,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6d18eee89c3560d1d954",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#product-market-fit"
         },
         {
@@ -6667,7 +6667,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d5b75dbca1d4d84e954",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#product-market-fit"
         },
         {
@@ -6675,7 +6675,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d2680e0e538215292fd0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#product-market-fit"
         }
       ],
@@ -7018,7 +7018,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dfe8b5ec2c92a6a4bfa1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#competitive-benchmark"
         },
         {
@@ -7026,7 +7026,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3b28de2d6fa1766945b7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#competitive-benchmark"
         },
         {
@@ -7034,7 +7034,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-649d068c92b51658e489",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#competitive-benchmark"
         },
         {
@@ -7042,7 +7042,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f60f05f4e9e9f4a7e24",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#competitive-benchmark"
         },
         {
@@ -7050,7 +7050,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13b965f097275038fd38",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#competitive-benchmark"
         },
         {
@@ -7058,7 +7058,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-45c708c3aec1d6dcbbd3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#competitive-benchmark"
         },
         {
@@ -7066,7 +7066,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e8d6fd7d2d5996811ae0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#competitive-benchmark"
         },
         {
@@ -7074,7 +7074,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c6b940c9b90f623eb3b2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#competitive-benchmark"
         }
       ],
@@ -7411,7 +7411,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-295f31ecbb0f9dc334e3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-opp-scorer"
         },
         {
@@ -7419,7 +7419,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-955c52f30acb25159d6d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-opp-scorer"
         },
         {
@@ -7427,7 +7427,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2f0f6e819f8859a5e193",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-opp-scorer"
         },
         {
@@ -7435,7 +7435,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-12df2af7842ed6825f42",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-opp-scorer"
         },
         {
@@ -7443,7 +7443,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f11af193ed13d0841e71",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-opp-scorer"
         },
         {
@@ -7451,7 +7451,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-606ec1ce5d99381d02e1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-opp-scorer"
         },
         {
@@ -7459,7 +7459,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cccebe55c567dd45dbac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-opp-scorer"
         },
         {
@@ -7467,7 +7467,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c8a70975762fadd2b710",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-opp-scorer"
         }
       ],
@@ -7804,7 +7804,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8dc7a9028698e5c3de57",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#predictive-engagement"
         },
         {
@@ -7812,7 +7812,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4131a3c3cabd0c744003",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#predictive-engagement"
         },
         {
@@ -7820,7 +7820,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1ddc5a0d7317e3ee921f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#predictive-engagement"
         },
         {
@@ -7828,7 +7828,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d7fd154025a40ffac43d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#predictive-engagement"
         },
         {
@@ -7836,7 +7836,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b81241be143c6f330c1d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#predictive-engagement"
         },
         {
@@ -7844,7 +7844,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-27d4979041423718a199",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#predictive-engagement"
         },
         {
@@ -7852,7 +7852,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a961298b1cd0c83d1843",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#predictive-engagement"
         },
         {
@@ -7860,7 +7860,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e8fd4649c9a608135029",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#predictive-engagement"
         }
       ],
@@ -8215,7 +8215,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c081ae814c2019f2fbda",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#multichannel-customer"
         },
         {
@@ -8223,7 +8223,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-18f217fd808c30ebbb4d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#multichannel-customer"
         },
         {
@@ -8231,7 +8231,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8681583a6e87c858c3f5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#multichannel-customer"
         },
         {
@@ -8239,7 +8239,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7192fef4e6a07cc4bdb3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#multichannel-customer"
         },
         {
@@ -8247,7 +8247,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb814849a3c4442ebff5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#multichannel-customer"
         },
         {
@@ -8255,7 +8255,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fdbeedf4d07744391d6f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#multichannel-customer"
         },
         {
@@ -8263,7 +8263,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-566e59664986a93f92c1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#multichannel-customer"
         },
         {
@@ -8271,7 +8271,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5f214df5cede52f6e430",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#multichannel-customer"
         }
       ],
@@ -8616,7 +8616,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31d5f45f000e803bd9ba",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#behavioral-anomaly-alert"
         },
         {
@@ -8624,7 +8624,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-22ed909b8347f4416c8e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#behavioral-anomaly-alert"
         },
         {
@@ -8632,7 +8632,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dfcb50f0f263c7de3d91",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#behavioral-anomaly-alert"
         },
         {
@@ -8640,7 +8640,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-83cb5f6d55ffded3f5b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#behavioral-anomaly-alert"
         },
         {
@@ -8648,7 +8648,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-676f0484dac36f63c073",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#behavioral-anomaly-alert"
         },
         {
@@ -8656,7 +8656,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a64b0721c5d11aa54d9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#behavioral-anomaly-alert"
         },
         {
@@ -8664,7 +8664,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3dc1fd0bffe7c9de18be",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#behavioral-anomaly-alert"
         },
         {
@@ -8672,7 +8672,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fc8068d21f9717f51167",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#behavioral-anomaly-alert"
         }
       ],
@@ -9015,7 +9015,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-997ca41650d1d26b58ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-journey-optimizer"
         },
         {
@@ -9023,7 +9023,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ffea667e16049af8e79a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-journey-optimizer"
         },
         {
@@ -9031,7 +9031,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aa4060d350260af9c300",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-journey-optimizer"
         },
         {
@@ -9039,7 +9039,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ec4181d4a78920676e14",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-journey-optimizer"
         },
         {
@@ -9047,7 +9047,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13e6ce6afdbf3aa9abcc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-journey-optimizer"
         },
         {
@@ -9055,7 +9055,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-48ff5f79dd85af517993",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-journey-optimizer"
         },
         {
@@ -9063,7 +9063,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-786ef50adf5f4b0ef506",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-journey-optimizer"
         },
         {
@@ -9071,7 +9071,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43671ba074729a9bff80",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#revenue-journey-optimizer"
         }
       ],
@@ -9416,7 +9416,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-42ceadea1397b73e1b25",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-pattern-detector"
         },
         {
@@ -9424,7 +9424,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8c332d4c1a617422e39",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-pattern-detector"
         },
         {
@@ -9432,7 +9432,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-edd0ea0a7b4fd39a214a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-pattern-detector"
         },
         {
@@ -9440,7 +9440,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c51b646aa31aff46510b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-pattern-detector"
         },
         {
@@ -9448,7 +9448,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-75807d4912857ee90a19",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-pattern-detector"
         },
         {
@@ -9456,7 +9456,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-00e8b5f19c5b363360d1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-pattern-detector"
         },
         {
@@ -9464,7 +9464,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d4fa3bb983143135be60",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-pattern-detector"
         },
         {
@@ -9472,7 +9472,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-67f942bf7fb9e36b78d0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#emerging-pattern-detector"
         }
       ],
@@ -9809,7 +9809,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8dbfd81f98206a52442",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-intel-dashboard"
         },
         {
@@ -9817,7 +9817,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4f4faed7d55ec12eb4ae",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-intel-dashboard"
         },
         {
@@ -9825,7 +9825,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9374994ba80e268a8a41",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-intel-dashboard"
         },
         {
@@ -9833,7 +9833,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d0c6d509b73ca0053c4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-intel-dashboard"
         },
         {
@@ -9841,7 +9841,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a30465a00de8fe401516",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-intel-dashboard"
         },
         {
@@ -9849,7 +9849,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-52f320bfef85b810f55a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-intel-dashboard"
         },
         {
@@ -9857,7 +9857,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-04ba66791777f2b11d63",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-intel-dashboard"
         },
         {
@@ -9865,7 +9865,7 @@
           "source": "App_bots/DreamCustIntel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a52b75634ccb92a385f5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamCustIntel.json#market-intel-dashboard"
         }
       ],

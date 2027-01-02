@@ -212,7 +212,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ce7e737a727a743ec135",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fleet-tracker"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3f19d867163555e80fad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fleet-tracker"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-03a58d50d8c743a67ab9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fleet-tracker"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae39f30769e4680a4ae5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fleet-tracker"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bad34a5bc04afd3f5dc8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fleet-tracker"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-646ff05a5c9386c3947a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fleet-tracker"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a51ca966413ff71512e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fleet-tracker"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ebff5636f37b087cf2dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fleet-tracker"
         }
       ],
@@ -605,7 +605,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85b952e59877b1096fc0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#route-optimizer"
         },
         {
@@ -613,7 +613,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0f91ca6f3925ffcf7bdd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#route-optimizer"
         },
         {
@@ -621,7 +621,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a625fb75926300aa625f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#route-optimizer"
         },
         {
@@ -629,7 +629,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b078f8bbf93e56499d8d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#route-optimizer"
         },
         {
@@ -637,7 +637,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ba197fa7fbf1aa2b61c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#route-optimizer"
         },
         {
@@ -645,7 +645,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eedd56b71ef7302cb71b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#route-optimizer"
         },
         {
@@ -653,7 +653,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b7fe468f9d58bd50e810",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#route-optimizer"
         },
         {
@@ -661,7 +661,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e34da1fb45c6a9cd0a29",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#route-optimizer"
         }
       ],
@@ -998,7 +998,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-87f43296fe1b98d61376",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#freight-broker"
         },
         {
@@ -1006,7 +1006,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b9f8f375533ce1c8b65b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#freight-broker"
         },
         {
@@ -1014,7 +1014,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-629301b609b7dbda1d02",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#freight-broker"
         },
         {
@@ -1022,7 +1022,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9066e124911305f22664",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#freight-broker"
         },
         {
@@ -1030,7 +1030,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dfdc0e47c1d7428d9ece",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#freight-broker"
         },
         {
@@ -1038,7 +1038,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb75a04dfbd322222035",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#freight-broker"
         },
         {
@@ -1046,7 +1046,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30172694b4c72fc04904",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#freight-broker"
         },
         {
@@ -1054,7 +1054,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4acc16c4b840866f1d5f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#freight-broker"
         }
       ],
@@ -1397,7 +1397,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-322145e5694fdc90023e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#last-mile-ai"
         },
         {
@@ -1405,7 +1405,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e3c550e0a849c0e7bbe9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#last-mile-ai"
         },
         {
@@ -1413,7 +1413,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-22538e1b0e9f357c7290",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#last-mile-ai"
         },
         {
@@ -1421,7 +1421,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d4c52a4a58302e5e8049",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#last-mile-ai"
         },
         {
@@ -1429,7 +1429,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dfe14108f0a8ec649958",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#last-mile-ai"
         },
         {
@@ -1437,7 +1437,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ccc6c9b980c155bc7041",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#last-mile-ai"
         },
         {
@@ -1445,7 +1445,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-126a94f566afca7873d2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#last-mile-ai"
         },
         {
@@ -1453,7 +1453,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-da81bbf9930f4d505e31",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#last-mile-ai"
         }
       ],
@@ -1790,7 +1790,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3cf70ef9ea3c14a207e3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#dispatch-center"
         },
         {
@@ -1798,7 +1798,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1ed2391763faf2a5dcdc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#dispatch-center"
         },
         {
@@ -1806,7 +1806,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a90d3b17e05a12d59b4a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#dispatch-center"
         },
         {
@@ -1814,7 +1814,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-06af1cc5f95b35b52d58",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#dispatch-center"
         },
         {
@@ -1822,7 +1822,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-63abb100b501039ab596",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#dispatch-center"
         },
         {
@@ -1830,7 +1830,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-45535e88c2f77865b56a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#dispatch-center"
         },
         {
@@ -1838,7 +1838,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-172c1fe357d6dbb17d21",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#dispatch-center"
         },
         {
@@ -1846,7 +1846,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d65ccb2902121008a3ed",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#dispatch-center"
         }
       ],
@@ -2183,7 +2183,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-435027473cdad645b79e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-compliance"
         },
         {
@@ -2191,7 +2191,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3131d964035e0e8eb34b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-compliance"
         },
         {
@@ -2199,7 +2199,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2eb53d80824f61f4cec8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-compliance"
         },
         {
@@ -2207,7 +2207,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c5c82864e04356d07a25",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-compliance"
         },
         {
@@ -2215,7 +2215,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fbd8dfd1634a19a76ca5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-compliance"
         },
         {
@@ -2223,7 +2223,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b52cb70ad7ed7e5be06",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-compliance"
         },
         {
@@ -2231,7 +2231,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-379b6e06b44d8f0ae117",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-compliance"
         },
         {
@@ -2239,7 +2239,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-da7a84888f4954549b32",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-compliance"
         }
       ],
@@ -2582,7 +2582,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a2829e197345022118bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#tms-integrator"
         },
         {
@@ -2590,7 +2590,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3016099c60085cda9ba6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#tms-integrator"
         },
         {
@@ -2598,7 +2598,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a19327c67fd20cd557d2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#tms-integrator"
         },
         {
@@ -2606,7 +2606,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4105a01285a1c3d71219",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#tms-integrator"
         },
         {
@@ -2614,7 +2614,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85522661c1ed916e349b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#tms-integrator"
         },
         {
@@ -2622,7 +2622,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d6b7a9804877c3fb287e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#tms-integrator"
         },
         {
@@ -2630,7 +2630,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7a8cd8a597472dff9153",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#tms-integrator"
         },
         {
@@ -2638,7 +2638,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a88a98604a1c74fff64c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#tms-integrator"
         }
       ],
@@ -2987,7 +2987,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ca203c318937ebd47740",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#cold-chain-monitor"
         },
         {
@@ -2995,7 +2995,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6cdf378fa4193a840b83",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#cold-chain-monitor"
         },
         {
@@ -3003,7 +3003,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-935304b836bed52e3f36",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#cold-chain-monitor"
         },
         {
@@ -3011,7 +3011,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d32d08009ccb093b42d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#cold-chain-monitor"
         },
         {
@@ -3019,7 +3019,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1f576d578cf4f6aab489",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#cold-chain-monitor"
         },
         {
@@ -3027,7 +3027,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a471e96ab8c4340c35ec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#cold-chain-monitor"
         },
         {
@@ -3035,7 +3035,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-243eb6c2f6482638b8c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#cold-chain-monitor"
         },
         {
@@ -3043,7 +3043,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-37117c15ff5fee181120",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#cold-chain-monitor"
         }
       ],
@@ -3386,7 +3386,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7dbc86c591c15ec4b86f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fuel-optimizer"
         },
         {
@@ -3394,7 +3394,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-14e9837e772bc96950b6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fuel-optimizer"
         },
         {
@@ -3402,7 +3402,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d7e62670f56a5969eb16",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fuel-optimizer"
         },
         {
@@ -3410,7 +3410,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-67f46675206adb85ec59",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fuel-optimizer"
         },
         {
@@ -3418,7 +3418,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-df7751281141cf68c0cd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fuel-optimizer"
         },
         {
@@ -3426,7 +3426,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f03d9fed1d39b6353b3c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fuel-optimizer"
         },
         {
@@ -3434,7 +3434,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30f4f0f820b13e7a74a0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fuel-optimizer"
         },
         {
@@ -3442,7 +3442,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2860c4b9191983712837",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#fuel-optimizer"
         }
       ],
@@ -3779,7 +3779,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-057203133aaeaead32ff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#trailer-tracker"
         },
         {
@@ -3787,7 +3787,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e3eadc42926a30c1be28",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#trailer-tracker"
         },
         {
@@ -3795,7 +3795,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-541a817072dc648b7d66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#trailer-tracker"
         },
         {
@@ -3803,7 +3803,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ee6cb75ffc5782f4dacd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#trailer-tracker"
         },
         {
@@ -3811,7 +3811,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5fefc4449638ef455e76",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#trailer-tracker"
         },
         {
@@ -3819,7 +3819,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ac2936ec5ee9b9e38c5a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#trailer-tracker"
         },
         {
@@ -3827,7 +3827,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f180fb576c2a4b50f56d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#trailer-tracker"
         },
         {
@@ -3835,7 +3835,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2000302453e2e633c5a3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#trailer-tracker"
         }
       ],
@@ -4172,7 +4172,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b7125cf1eaec48a1f0d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#customs-clearance"
         },
         {
@@ -4180,7 +4180,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1c2d11481c6a997c6268",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#customs-clearance"
         },
         {
@@ -4188,7 +4188,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-505d0420dfd92a27b7b5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#customs-clearance"
         },
         {
@@ -4196,7 +4196,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3c5196369bed81499143",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#customs-clearance"
         },
         {
@@ -4204,7 +4204,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae9290836e7c5eb4c212",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#customs-clearance"
         },
         {
@@ -4212,7 +4212,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-98acc2799f6fb321bfc9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#customs-clearance"
         },
         {
@@ -4220,7 +4220,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-552d63aba33f1a597f6f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#customs-clearance"
         },
         {
@@ -4228,7 +4228,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b7ff2e928275e5a1a8c5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#customs-clearance"
         }
       ],
@@ -4572,7 +4572,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-880ed4447132a8735e5a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#transport-analytics-elite"
         },
         {
@@ -4580,7 +4580,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7003b5981872c3868bbd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#transport-analytics-elite"
         },
         {
@@ -4588,7 +4588,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cf83f54a707f452b0a9d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#transport-analytics-elite"
         },
         {
@@ -4596,7 +4596,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c420082fbc10a399e854",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#transport-analytics-elite"
         },
         {
@@ -4604,7 +4604,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5f69fa4a0fbf1d9d8115",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#transport-analytics-elite"
         },
         {
@@ -4612,7 +4612,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-68073743142b319238f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#transport-analytics-elite"
         },
         {
@@ -4620,7 +4620,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b884587fb769703ded58",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#transport-analytics-elite"
         },
         {
@@ -4628,7 +4628,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5da6a286aa51ff4d16c2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#transport-analytics-elite"
         }
       ],
@@ -4971,7 +4971,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9f3992963b0206dd3f37",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#autonomous-fleet"
         },
         {
@@ -4979,7 +4979,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3653afb5da9bf58a17a8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#autonomous-fleet"
         },
         {
@@ -4987,7 +4987,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-186035690be92fba1236",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#autonomous-fleet"
         },
         {
@@ -4995,7 +4995,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-54e2c815c21f8e56ac44",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#autonomous-fleet"
         },
         {
@@ -5003,7 +5003,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bcb2e1a0ebd70c0a309b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#autonomous-fleet"
         },
         {
@@ -5011,7 +5011,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-075e5a10fca395ecef8c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#autonomous-fleet"
         },
         {
@@ -5019,7 +5019,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-47c2c668ef1d8222fbb6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#autonomous-fleet"
         },
         {
@@ -5027,7 +5027,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9cb25972a51be94ec3fd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#autonomous-fleet"
         }
       ],
@@ -5370,7 +5370,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-89ed3d336c29f27361d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#delivery-rating"
         },
         {
@@ -5378,7 +5378,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-09442fc4c4621aad6bbf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#delivery-rating"
         },
         {
@@ -5386,7 +5386,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31f92d7c38b8884a062b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#delivery-rating"
         },
         {
@@ -5394,7 +5394,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-33d63190641248b4f75a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#delivery-rating"
         },
         {
@@ -5402,7 +5402,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-928e8a4e2aecf4b52d58",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#delivery-rating"
         },
         {
@@ -5410,7 +5410,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-60cc0a67da3b132da556",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#delivery-rating"
         },
         {
@@ -5418,7 +5418,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c7887626e407aa152fa6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#delivery-rating"
         },
         {
@@ -5426,7 +5426,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1276ae8286fb239d8730",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#delivery-rating"
         }
       ],
@@ -5765,7 +5765,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bc85db4a4680b2d0764e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#load-calculator"
         },
         {
@@ -5773,7 +5773,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2c7abd7cce22fa2fe0cb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#load-calculator"
         },
         {
@@ -5781,7 +5781,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f69ec6af47addc825aa6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#load-calculator"
         },
         {
@@ -5789,7 +5789,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c1f949e33c2d70964e5f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#load-calculator"
         },
         {
@@ -5797,7 +5797,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8525b93fbe6c6458dc82",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#load-calculator"
         },
         {
@@ -5805,7 +5805,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fbee168b26d86fec7cff",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#load-calculator"
         },
         {
@@ -5813,7 +5813,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-01e0bd0d3323cff06ddc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#load-calculator"
         },
         {
@@ -5821,7 +5821,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a18185c763348cf0c53d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#load-calculator"
         }
       ],
@@ -6158,7 +6158,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-49b8e1e8fe547e55e6b8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#shipment-visibility"
         },
         {
@@ -6166,7 +6166,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-33d5fd8f86027d02997e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#shipment-visibility"
         },
         {
@@ -6174,7 +6174,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43d5f2326a1853719c81",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#shipment-visibility"
         },
         {
@@ -6182,7 +6182,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2896251e2b5e8caae42d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#shipment-visibility"
         },
         {
@@ -6190,7 +6190,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e1f9b18a77ed9737b9ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#shipment-visibility"
         },
         {
@@ -6198,7 +6198,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ad6868cfa08946c984d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#shipment-visibility"
         },
         {
@@ -6206,7 +6206,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4946d6d534f0ba184066",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#shipment-visibility"
         },
         {
@@ -6214,7 +6214,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e80a85b99d809dc7d397",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#shipment-visibility"
         }
       ],
@@ -6557,7 +6557,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e3645d8406ab48db45c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-training-ai"
         },
         {
@@ -6565,7 +6565,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-497f1fd1f74569c5a8a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-training-ai"
         },
         {
@@ -6573,7 +6573,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30e075663ffed42f716e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-training-ai"
         },
         {
@@ -6581,7 +6581,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-957e7a75db4f3fc58b91",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-training-ai"
         },
         {
@@ -6589,7 +6589,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1634f2349fb1343f8baa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-training-ai"
         },
         {
@@ -6597,7 +6597,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-51bfc45cf697c601a1b3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-training-ai"
         },
         {
@@ -6605,7 +6605,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cf82055fe9648dcde4a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-training-ai"
         },
         {
@@ -6613,7 +6613,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-748439cb33deb591dfb9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#driver-training-ai"
         }
       ],
@@ -6956,7 +6956,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-baa121459106dfb74151",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#vehicle-maintenance"
         },
         {
@@ -6964,7 +6964,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d70788e513b13304cd4c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#vehicle-maintenance"
         },
         {
@@ -6972,7 +6972,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-96ab9fa06be79888ddee",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#vehicle-maintenance"
         },
         {
@@ -6980,7 +6980,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-474d64bf727602b2f6b1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#vehicle-maintenance"
         },
         {
@@ -6988,7 +6988,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de10585ccb928347697c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#vehicle-maintenance"
         },
         {
@@ -6996,7 +6996,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-711fb373920cafc0b501",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#vehicle-maintenance"
         },
         {
@@ -7004,7 +7004,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-787999e3538fc86ce19a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#vehicle-maintenance"
         },
         {
@@ -7012,7 +7012,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-73f9a1be51d429c77549",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#vehicle-maintenance"
         }
       ],
@@ -7349,7 +7349,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5571dc0ce0a4381e019f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#intermodal-coordinator"
         },
         {
@@ -7357,7 +7357,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bae9d9c215aa9e8c75bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#intermodal-coordinator"
         },
         {
@@ -7365,7 +7365,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-02a3a4f95cfdd0ec1f88",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#intermodal-coordinator"
         },
         {
@@ -7373,7 +7373,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-964760f75f7cd4537211",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#intermodal-coordinator"
         },
         {
@@ -7381,7 +7381,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fc0cfb417e03fad897a6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#intermodal-coordinator"
         },
         {
@@ -7389,7 +7389,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e12540120cf473e846c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#intermodal-coordinator"
         },
         {
@@ -7397,7 +7397,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a261f7dd6e27066ff3c3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#intermodal-coordinator"
         },
         {
@@ -7405,7 +7405,7 @@
           "source": "App_bots/DreamTransport.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-77136d5d570c766f1a05",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTransport.json#intermodal-coordinator"
         }
       ],
