@@ -23,5 +23,5 @@
     "npm run production:readiness:strict"
   ],
   "schema": "dreamco.command_center.release_readiness.v1",
-  "source_sha256": "36df63e3f532d189fa49306fde113c30cad5e0a8f4d775dabaf2636e9af7afd7"
+  "source_sha256": "630c48ff9ebe6d1051372731b0e6a258fb2300c89db9bf5cbb90d06d350928df"
 }

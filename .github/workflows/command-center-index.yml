@@ -2,61 +2,110 @@ name: Command Center Data Contract
 
 on:
   pull_request:
-    paths:
-      - "App_bots/**"
-      - "original-bots/**"
-      - "config/**"
-      - "tools/generate_command_center_data.py"
-      - "tests/test_command_center_data.py"
-      - "command-center/data/**"
-      - "website/data/command-center/**"
-      - ".github/workflows/**"
   push:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: command-center-data-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  deterministic-data:
+  publish-owner-pr-data:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          fetch-depth: 0
           persist-credentials: true
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
+      - name: Install repository dependencies
+        run: npm ci
       - name: Verify generator tests
         run: python3 -m unittest tests.test_command_center_data
-      - name: Regenerate command-center data on owner PR
-        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
-        run: python3 tools/generate_command_center_data.py
-      - name: Commit generated command-center data to owner PR branch
-        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
+      - name: Regenerate command-center and DreamSearch data
+        run: |
+          python3 tools/generate_command_center_data.py
+          npx tsx tools/generate_dreamco_search_index.ts
+      - name: Commit generated command-center data to owner PR branch without force push
         env:
           HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
-          git add command-center/data/*.json website/data/command-center/*.json
-          if git diff --cached --quiet -- command-center/data/ website/data/command-center/; then
-            echo "Command-center data is already current."
+          git add command-center/data/*.json website/data/command-center/*.json config/generated/dreamco_search_index.json website/data/dreamco-search-index.js reports/DREAMCO_SEARCH_INDEX.md
+          if git diff --cached --quiet; then
+            echo "Command-center and DreamSearch data are already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: regenerate canonical command-center data"
-          git fetch origin "${HEAD_BRANCH}"
-          git rebase FETCH_HEAD
-          git push origin "HEAD:${HEAD_BRANCH}"
+          git commit -m "chore: regenerate canonical command-center and DreamSearch data"
+          for attempt in 1 2 3; do
+            git fetch origin "${HEAD_BRANCH}"
+            if ! git rebase "origin/${HEAD_BRANCH}"; then
+              git rebase --abort || true
+              echo "Command-center data conflicts with a newer PR head; refusing to force-push." >&2
+              exit 1
+            fi
+            if git push origin "HEAD:${HEAD_BRANCH}"; then
+              exit 0
+            fi
+            echo "PR branch advanced during publication; retrying (attempt ${attempt}/3)." >&2
+          done
+          echo "Could not publish command-center data after three non-force attempts." >&2
+          exit 1
 
+  deterministic-data:
+    needs: publish-owner-pr-data
+    if: ${{ always() && (needs.publish-owner-pr-data.result == 'success' || needs.publish-owner-pr-data.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Refresh owner PR checkout after generated data publication
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'ireanjordan24'
+        env:
+          HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git fetch origin "${HEAD_BRANCH}"
+          git checkout -B "${HEAD_BRANCH}" "origin/${HEAD_BRANCH}"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install repository dependencies
+        run: npm ci
+      - name: Verify generator tests
+        run: python3 -m unittest tests.test_command_center_data
       - name: Verify generated data is current
-        run: python3 tools/generate_command_center_data.py --check
+        run: |
+          python3 tools/generate_command_center_data.py --check
+          npm run buddy:search
       - name: Verify command-center route and controls
         run: node --test tests/command-center-page.test.mjs
       - name: Verify JSON syntax
         run: |
-          for file in command-center/data/*.json website/data/command-center/*.json; do
+          for file in command-center/data/*.json website/data/command-center/*.json config/generated/dreamco_search_index.json; do
             python3 -m json.tool "$file" >/dev/null
           done

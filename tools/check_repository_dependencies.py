@@ -37,10 +37,25 @@ def python_files() -> list[Path]:
     )
 
 
+GENERATED_PYTHON_PACKAGE_GENERATORS = {
+    "runtime": "tools/compile_md_bots.py",
+}
+
+
+def generated_python_roots(root: Path = ROOT) -> set[str]:
+    """Recognize repository-local packages whose checked-in generator creates them."""
+    return {
+        package
+        for package, generator in GENERATED_PYTHON_PACKAGE_GENERATORS.items()
+        if (root / generator).is_file()
+    }
+
+
 def local_python_roots() -> set[str]:
     roots = {path.stem for path in ROOT.glob("*.py")}
     roots.update(path.name for path in ROOT.iterdir() if path.is_dir() and not path.name.startswith("."))
     roots.update(path.stem for path in python_files())
+    roots.update(generated_python_roots())
     return roots
 
 

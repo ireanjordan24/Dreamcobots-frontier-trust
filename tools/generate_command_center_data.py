@@ -94,8 +94,18 @@ def source_digest(paths: Iterable[Path]) -> str:
     return checksum.hexdigest()
 
 
+GENERATED_RUN_EVIDENCE = {
+    "config/generated/actions-health-report.json",
+    "config/generated/actions-live-health.json",
+    "reports/ACTIONS_HEALTH_REPORT.md",
+    "reports/ACTIONS_LIVE_HEALTH.md",
+    "website/data/actions-health-report.json",
+    "website/data/actions-live-health.json",
+}
+
+
 def repository_files() -> list[Path]:
-    """Return reproducible evidence files, excluding machine-local ignored data."""
+    """Return reproducible evidence files, excluding volatile run evidence."""
     try:
         result = subprocess.run(
             ["git", "ls-files", "-z"],
@@ -113,6 +123,7 @@ def repository_files() -> list[Path]:
             for path in candidates
             if path.is_file()
             and not any(part in IGNORED_PARTS for part in path.relative_to(ROOT).parts)
+            and path.relative_to(ROOT).as_posix() not in GENERATED_RUN_EVIDENCE
             and COMMAND_DATA not in path.parents
             and WEBSITE_DATA not in path.parents
         ),

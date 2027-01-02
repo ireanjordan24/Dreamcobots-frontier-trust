@@ -11,13 +11,14 @@ import json
 import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 from buddy.learning.benchmark_progress import BenchmarkResult, mastery_ready, progress
 from buddy.learning.learning_history import append_event, capability_trend, summarize
 from tools.record_buddy_benchmark_learning import main as record_main
-import sys
-
-ROOT = Path(__file__).resolve().parents[1]
 OUT_JSON = ROOT / "config" / "generated" / "buddy-learning-proof.json"
 OUT_MD = ROOT / "reports" / "BUDDY_LEARNING_PROOF.md"
 HISTORY = ROOT / "evidence" / "buddy-learning-history.jsonl"
