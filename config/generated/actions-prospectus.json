@@ -1773,6 +1773,7 @@
         "Checkout",
         "Set up Python",
         "Validate Buddy OS Python contracts",
+        "Test workflow failure-handling contracts",
         "Validate repository test inventory",
         "Detect accidental secret-like strings",
         "Record changed-file risk signals",
