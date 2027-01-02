@@ -1,0 +1,4 @@
+{"capability_id": "proof.sandbox-retest", "external_assistance": false, "native_success": false, "note": "synthetic sandbox miss", "phase": "baseline_fail", "promote": false, "verified": false}
+{"capability_id": "proof.sandbox-retest", "external_assistance": false, "native_success": true, "note": "synthetic sandbox pass", "phase": "native_retest_1", "promote": false, "verified": true}
+{"capability_id": "proof.sandbox-retest", "external_assistance": false, "native_success": true, "note": "synthetic sandbox pass", "phase": "native_retest_2", "promote": false, "verified": true}
+{"capability_id": "proof.sandbox-retest", "external_assistance": false, "native_success": true, "note": "synthetic sandbox pass", "phase": "native_retest_3", "promote": true, "verified": true}

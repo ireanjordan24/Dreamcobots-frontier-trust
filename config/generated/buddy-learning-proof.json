@@ -1,0 +1,72 @@
+{
+  "schema": "dreamco.buddy_learning_proof.v1",
+  "generated_at": "2027-01-02T04:53:02.965370+00:00",
+  "claim": "Buddy recorded a verified native-pass-rate increase on a sandbox capability. This is loop evidence, not a claim that private model weights were updated.",
+  "cycle": {
+    "capability_id": "proof.sandbox-retest",
+    "before": {
+      "summary": {
+        "events": 1,
+        "verified": 0,
+        "promoted": 0,
+        "native_verified": 0,
+        "external_assisted": 0,
+        "native_solve_rate": 0.0,
+        "external_assistance_rate": 0.0
+      },
+      "trend": {
+        "capability_id": "proof.sandbox-retest",
+        "verified": 0,
+        "native_verified": 0,
+        "promoted": false,
+        "latest_verified": null
+      },
+      "progress": {
+        "attempts": 1.0,
+        "pass_rate": 0.0,
+        "native_pass_rate": 0.0
+      }
+    },
+    "after": {
+      "summary": {
+        "events": 4,
+        "verified": 3,
+        "promoted": 1,
+        "native_verified": 3,
+        "external_assisted": 0,
+        "native_solve_rate": 1.0,
+        "external_assistance_rate": 0.0
+      },
+      "trend": {
+        "capability_id": "proof.sandbox-retest",
+        "verified": 3,
+        "native_verified": 3,
+        "promoted": true,
+        "latest_verified": {
+          "capability_id": "proof.sandbox-retest",
+          "external_assistance": false,
+          "native_success": true,
+          "note": "synthetic sandbox pass",
+          "phase": "native_retest_3",
+          "promote": true,
+          "verified": true
+        }
+      },
+      "progress": {
+        "attempts": 4.0,
+        "pass_rate": 0.75,
+        "native_pass_rate": 0.75
+      }
+    },
+    "mastery_ready": true,
+    "learning_delta_proven": true,
+    "history_path": "evidence/buddy-learning-history.jsonl"
+  },
+  "recorder": {
+    "recorder_ok": true,
+    "records": 1,
+    "schema": "dreamco.buddy.benchmark_learning_evidence.v1"
+  },
+  "history_sha256": "02ded0990501afca0850ef47de10a0169baf0b5af249ed61eb1d92ccfa0bfbc9",
+  "proven": true
+}
