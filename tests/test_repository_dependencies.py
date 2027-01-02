@@ -1,9 +1,13 @@
+import json
 import unittest
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
 
 from tools.check_repository_dependencies import (
     audit_dependencies,
     declared_python_roots,
+    generated_python_roots,
     python_import_locations,
     standard_library_roots,
 )
@@ -24,6 +28,16 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
         self.assertIn("requirements-tools.txt", manifests)
         self.assertIn("openpyxl", roots)
 
+    def test_generated_runtime_package_is_local_only_when_its_generator_exists(self) -> None:
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "tools").mkdir()
+            self.assertNotIn("runtime", generated_python_roots(root))
+            (root / "tools" / "compile_md_bots.py").write_text("# generator\n", encoding="utf-8")
+            self.assertIn("runtime", generated_python_roots(root))
+
 
     def test_governed_node_tests_use_failure_visible_reporter(self) -> None:
         package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
@@ -34,7 +48,7 @@ class RepositoryDependencyAuditTest(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as directory:
             source = Path(directory) / "example.py"
-            source.write_text("import runtime\\n", encoding="utf-8")
+            source.write_text("import runtime\n", encoding="utf-8")
             locations = python_import_locations([source])
             self.assertEqual(locations["runtime"], [str(source)])
 

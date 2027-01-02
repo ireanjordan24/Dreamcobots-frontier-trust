@@ -124430,6 +124430,7 @@
     "interactive_local_calculators": 1051,
     "legacy_division_formula_references": 2200,
     "roi_calculators": 1051,
+    "supplemental_profiles_excluded": 50,
     "unique_calculator_ids": 1051
   },
   "template_counts": {

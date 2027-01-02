@@ -13,6 +13,11 @@ from tools.prove_buddy_learning import main  # noqa: E402
 
 
 class ProveBuddyLearningTest(unittest.TestCase):
+    def test_script_bootstraps_repository_root_before_buddy_imports(self):
+        source = (ROOT / "tools" / "prove_buddy_learning.py").read_text(encoding="utf-8")
+        self.assertIn("sys.path.insert(0, str(ROOT))", source)
+        self.assertLess(source.index("sys.path.insert(0, str(ROOT))"), source.index("from buddy.learning"))
+
     def test_proof_pack_shows_learning_delta(self):
         self.assertEqual(main(), 0)
         payload = json.loads((ROOT / "config" / "generated" / "buddy-learning-proof.json").read_text())

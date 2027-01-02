@@ -178,7 +178,8 @@
     },
     "rollup": "^4.62.2",
     "picomatch": "4.0.5",
-    "postcss-selector-parser": "6.1.5"
+    "postcss-selector-parser": "6.1.6",
+    "es-toolkit": "^1.53.1"
   },
   "optionalDependencies": {
     "bufferutil": "^4.0.8"
