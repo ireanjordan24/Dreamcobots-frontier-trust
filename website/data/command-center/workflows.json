@@ -1054,7 +1054,7 @@
     }
   ],
   "schema": "dreamco.command_center.workflows.v1",
-  "source_sha256": "74e5bc753eb8f75b19f575bca9e9a26de8a588f24874ba6595f20e42380794ab",
+  "source_sha256": "59f944730e24cf1483b4237a4e64ad1bfcee08d8b811e15e7b8d6b6268e6adf8",
   "summary": {
     "live_runs_checked": 0,
     "workflow_definitions": 87
