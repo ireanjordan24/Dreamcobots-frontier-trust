@@ -204,7 +204,7 @@
           "source": "App_bots/DreamTravel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b3e35cf5da15e566ad4c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTravel.json#itinerary-builder"
         }
       ],
@@ -532,7 +532,7 @@
           "source": "App_bots/DreamTravel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-70685421cb295d2b8f0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTravel.json#visa-checklist"
         }
       ],
@@ -862,7 +862,7 @@
           "source": "App_bots/DreamTravel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb8db2fcefba4bb518fc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTravel.json#budget-trip"
         }
       ],
@@ -1190,7 +1190,7 @@
           "source": "App_bots/DreamTravel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-94ca5cce705a325686f9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTravel.json#vendor-compare"
         }
       ],
@@ -1518,7 +1518,7 @@
           "source": "App_bots/DreamTravel.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d3eb2eb3b45b1fd03142",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamTravel.json#offline-pack"
         }
       ],

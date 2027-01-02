@@ -204,7 +204,7 @@
           "source": "App_bots/DreamFoundry.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-26935333a5782affc377",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFoundry.json#track-chooser"
         }
       ],
@@ -532,7 +532,7 @@
           "source": "App_bots/DreamFoundry.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-21cbae6bdc9b8b6bbe46",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFoundry.json#lora-plan"
         }
       ],
@@ -860,7 +860,7 @@
           "source": "App_bots/DreamFoundry.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-efce2b7d40cc6484a899",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFoundry.json#rag-index"
         }
       ],
@@ -1188,7 +1188,7 @@
           "source": "App_bots/DreamFoundry.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ee5baa6cc252562ad873",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFoundry.json#eval-card"
         }
       ],
@@ -1518,7 +1518,7 @@
           "source": "App_bots/DreamFoundry.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3dd89b354f3d64982a6c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFoundry.json#model-card"
         }
       ],

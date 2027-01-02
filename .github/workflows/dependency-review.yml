@@ -22,7 +22,7 @@ jobs:
         id: dependency-changes
         shell: bash
         run: |
-          if git diff --name-only "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" | grep -Eq '(^|/)(package.json|package-lock.json|npm-shrinkwrap.json|requirements[^/]*\\.txt|pyproject.toml|poetry.lock|Pipfile.lock|Cargo.toml|Cargo.lock|go.mod|go.sum|Gemfile.lock|composer.lock|packages.lock.json)'; then
+          if git diff --name-only "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" | grep -Eq '(^|/)(package.json|package-lock.json|npm-shrinkwrap.json|requirements[^/]*\.txt|pyproject.toml|poetry.lock|Pipfile.lock|Cargo.toml|Cargo.lock|go.mod|go.sum|Gemfile.lock|composer.lock|packages.lock.json)$'; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -67,7 +67,7 @@ jobs:
             npm ci --ignore-scripts
             npm audit --audit-level=low
           fi
-          mapfile -t requirements_files < <(git ls-files | grep -E '(^|/)requirements[^/]*\\.txt$' || true)
+          mapfile -t requirements_files < <(git ls-files | grep -E '(^|/)requirements[^/]*\.txt$' || true)
           if [ "${#requirements_files[@]}" -gt 0 ]; then
             python -m pip install --disable-pip-version-check pip-audit
             for manifest in "${requirements_files[@]}"; do

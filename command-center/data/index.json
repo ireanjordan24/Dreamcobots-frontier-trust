@@ -10,19 +10,19 @@
       "bytes": 705113,
       "name": "bots.json",
       "schema": "dreamco.command_center.bots.v1",
-      "sha256": "fa1320823dc1b332159b87f1b225311a2884d65730ebf301c6a5d6ada4beec4a"
+      "sha256": "08440470fa066367d6ded70db5d8bc26ffceaf6f8af8faab0f5ea5d86e56417d"
     },
     {
       "bytes": 2516353,
       "name": "capabilities.json",
       "schema": "dreamco.command_center.capabilities.v1",
-      "sha256": "6d43ec9d755e56ebc7af6d5c1009c94a966a389f3d6ada6cec63ab0634ba1422"
+      "sha256": "01d62aefaacdf6bc4b1cc3091d052bf06e4701277d254bc318a9c12f7e7b0445"
     },
     {
       "bytes": 46260,
       "name": "divisions.json",
       "schema": "dreamco.command_center.divisions.v1",
-      "sha256": "d361e8aeddcc74d855d6c75d3bc7a08732b717df8b6a21a773d3d3bdeb541a1a"
+      "sha256": "3684ce5df6e18b8305220ea1634083232c90ea3a00567137496e3cff6f555eb1"
     },
     {
       "bytes": 848,
@@ -40,13 +40,13 @@
       "bytes": 1139,
       "name": "system-health.json",
       "schema": "dreamco.command_center.system_health.v1",
-      "sha256": "ec4fd977588d35b44cb7d919117546a4d02a7f8f08436afa7be123439396697e"
+      "sha256": "bfd899504660264203e2d517b2f819143aded00413273f56166090805b3f3674"
     },
     {
       "bytes": 31760,
       "name": "workflows.json",
       "schema": "dreamco.command_center.workflows.v1",
-      "sha256": "aba0f619cc9ed7360224db0e000ffcbe1493d069598493d46c318a294edb52b5"
+      "sha256": "8621e327b10ee8802d9148324037712d138fd951510f568623103769f65b1fd0"
     }
   ],
   "evidence_taxonomy": [
@@ -58,7 +58,7 @@
     "production_verified"
   ],
   "schema": "dreamco.command_center.index.v1",
-  "source_sha256": "2daff2fbafd7b070f1a76e42e78ec75e95c50021e0890808238e87fd8882d2e2",
+  "source_sha256": "af93647a2bcefd2ac1e7c3314e0c0ad15a5d8e71c29ed639842ad910e985ef9b",
   "summary": {
     "artifacts": 8,
     "benchmark_programs": 13,

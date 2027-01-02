@@ -212,7 +212,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f5082bb0de9ed5b1368a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-routing-engine"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-17b5a75ad9141e0519bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-routing-engine"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fcbb8f9ffd2a28406727",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-routing-engine"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d731f72c65254b4b065f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-routing-engine"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f82dbd233d4f70a27620",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-routing-engine"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b5652d7afb624531fd7e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-routing-engine"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a0ba6f18cbf5dae8a2f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-routing-engine"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-95d038706345d9674f02",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-routing-engine"
         }
       ],
@@ -691,7 +691,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dca1f83b89c0061d153e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#finetune-orchestrator"
         },
         {
@@ -699,7 +699,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-922151c1f558b1fbfbbb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#finetune-orchestrator"
         },
         {
@@ -707,7 +707,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b1fb88cca78c87b065bf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#finetune-orchestrator"
         },
         {
@@ -715,7 +715,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-be4ed1145cc7dd00c01e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#finetune-orchestrator"
         },
         {
@@ -723,7 +723,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f0476aec8fecfe7187bf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#finetune-orchestrator"
         },
         {
@@ -731,7 +731,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6746d82af4585d37ca59",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#finetune-orchestrator"
         },
         {
@@ -739,7 +739,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-37bb701a008376ed5538",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#finetune-orchestrator"
         },
         {
@@ -747,7 +747,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-33303620a68507cbb72c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#finetune-orchestrator"
         }
       ],
@@ -1170,7 +1170,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-da05e5593b23e5b7de81",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-governance-hub"
         },
         {
@@ -1178,7 +1178,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e81c5b4d8ac5b22f70a3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-governance-hub"
         },
         {
@@ -1186,7 +1186,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5596b1fd2e5912064617",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-governance-hub"
         },
         {
@@ -1194,7 +1194,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9eda00617231e03f6827",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-governance-hub"
         },
         {
@@ -1202,7 +1202,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5dfca1af0029dbd60a8a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-governance-hub"
         },
         {
@@ -1210,7 +1210,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5715ab33058ae265c17f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-governance-hub"
         },
         {
@@ -1218,7 +1218,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31ba95f95d367c49fab8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-governance-hub"
         },
         {
@@ -1226,7 +1226,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-96f99b1fbc7ad061118e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-governance-hub"
         }
       ],
@@ -1655,7 +1655,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13a9e563045768e0380b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#llm-cost-optimizer"
         },
         {
@@ -1663,7 +1663,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-29c4539d03c1b41b6740",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#llm-cost-optimizer"
         },
         {
@@ -1671,7 +1671,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d96f46db70c2473bbf99",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#llm-cost-optimizer"
         },
         {
@@ -1679,7 +1679,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a0345ad09e93e2040b0e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#llm-cost-optimizer"
         },
         {
@@ -1687,7 +1687,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f6e82142d0402a5518e8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#llm-cost-optimizer"
         },
         {
@@ -1695,7 +1695,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-39e01c5ce331f6cc0b4c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#llm-cost-optimizer"
         },
         {
@@ -1703,7 +1703,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a266b1ce79016b176d6c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#llm-cost-optimizer"
         },
         {
@@ -1711,7 +1711,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-07bca68dcd667f22f872",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#llm-cost-optimizer"
         }
       ],
@@ -2134,7 +2134,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e4f3e3e7c5a4b8e59999",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#latency-optimizer"
         },
         {
@@ -2142,7 +2142,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a9039f39afcf3ec6701d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#latency-optimizer"
         },
         {
@@ -2150,7 +2150,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-13f40e442fda05402486",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#latency-optimizer"
         },
         {
@@ -2158,7 +2158,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a692e10c8f9622a5fe3f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#latency-optimizer"
         },
         {
@@ -2166,7 +2166,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f07ae9804095dc2a6ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#latency-optimizer"
         },
         {
@@ -2174,7 +2174,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8da7c5ffb8dae0a8713",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#latency-optimizer"
         },
         {
@@ -2182,7 +2182,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-162966af79fd9bc93058",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#latency-optimizer"
         },
         {
@@ -2190,7 +2190,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cf4d16e3146e0db2c73f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#latency-optimizer"
         }
       ],
@@ -2626,7 +2626,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b92bc6a1039353c245c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#token-billing"
         },
         {
@@ -2634,7 +2634,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-da570da16e89d0f2f12f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#token-billing"
         },
         {
@@ -2642,7 +2642,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eac560368567f23bf0f9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#token-billing"
         },
         {
@@ -2650,7 +2650,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-206b3ac3cd90ce511c0b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#token-billing"
         },
         {
@@ -2658,7 +2658,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-358b51ed8182413627a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#token-billing"
         },
         {
@@ -2666,7 +2666,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7872d1a3c67b1f7391bd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#token-billing"
         },
         {
@@ -2674,7 +2674,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fd2c640bf3552b35d5ef",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#token-billing"
         },
         {
@@ -2682,7 +2682,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2d68969fdf06a06ca340",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#token-billing"
         }
       ],
@@ -3097,7 +3097,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6fc59ba4198ac44749dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-security-scanner"
         },
         {
@@ -3105,7 +3105,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ff98d64379b0d87bf697",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-security-scanner"
         },
         {
@@ -3113,7 +3113,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a30e61747a51492e609",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-security-scanner"
         },
         {
@@ -3121,7 +3121,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-041f6909bb8bdcc1dd5b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-security-scanner"
         },
         {
@@ -3129,7 +3129,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ec93f61fed1336c37036",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-security-scanner"
         },
         {
@@ -3137,7 +3137,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-52bb6083b8c7dae810dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-security-scanner"
         },
         {
@@ -3145,7 +3145,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5113a5e211f9bee88318",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-security-scanner"
         },
         {
@@ -3153,7 +3153,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a0d6afb54b1be92c8530",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ai-security-scanner"
         }
       ],
@@ -3613,7 +3613,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9733dff0f3f99106a206",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#data-quality-engine"
         },
         {
@@ -3621,7 +3621,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d518333d0d6cae8a7d4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#data-quality-engine"
         },
         {
@@ -3629,7 +3629,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0178f5363cc0d5c8cb6a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#data-quality-engine"
         },
         {
@@ -3637,7 +3637,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e15d9084897dd29b1761",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#data-quality-engine"
         },
         {
@@ -3645,7 +3645,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-95388ec5216b2f1dd545",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#data-quality-engine"
         },
         {
@@ -3653,7 +3653,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7a3da8dfffe92c35f4fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#data-quality-engine"
         },
         {
@@ -3661,7 +3661,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7af2fa65d1cde122b460",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#data-quality-engine"
         },
         {
@@ -3669,7 +3669,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e634abd9d863c9d6018f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#data-quality-engine"
         }
       ],
@@ -4126,7 +4126,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f004cfa650c616ac861f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#fairness-auditor"
         },
         {
@@ -4134,7 +4134,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9b71ed618715fcb55cd4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#fairness-auditor"
         },
         {
@@ -4142,7 +4142,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dd76a357874f08cc1471",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#fairness-auditor"
         },
         {
@@ -4150,7 +4150,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6a80c313cdcde0730d29",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#fairness-auditor"
         },
         {
@@ -4158,7 +4158,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-46a151746dcb5f74a182",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#fairness-auditor"
         },
         {
@@ -4166,7 +4166,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-79e80da9a505b2e95a3e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#fairness-auditor"
         },
         {
@@ -4174,7 +4174,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a336dcd01567f1586cd3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#fairness-auditor"
         },
         {
@@ -4182,7 +4182,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d655a9a31a4ed6063187",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#fairness-auditor"
         }
       ],
@@ -4603,7 +4603,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0ec24dfd77e1b4808801",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#deployment-manager"
         },
         {
@@ -4611,7 +4611,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d95f3159861e48b0ff6e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#deployment-manager"
         },
         {
@@ -4619,7 +4619,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ee2913b86136bd09cd3c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#deployment-manager"
         },
         {
@@ -4627,7 +4627,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f4dce498b0851f6791ef",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#deployment-manager"
         },
         {
@@ -4635,7 +4635,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8b5dc745210e14d79271",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#deployment-manager"
         },
         {
@@ -4643,7 +4643,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-321b1fdeec2e36543e29",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#deployment-manager"
         },
         {
@@ -4651,7 +4651,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b26d574f961907f94ec5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#deployment-manager"
         },
         {
@@ -4659,7 +4659,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-caea1f17a0ecaae8d656",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#deployment-manager"
         }
       ],
@@ -5098,7 +5098,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8411b8a4e0d943910ff9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#orchestration-engine"
         },
         {
@@ -5106,7 +5106,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ff0fa8b8510247f8e98f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#orchestration-engine"
         },
         {
@@ -5114,7 +5114,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ab4a3bd8c13552da6f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#orchestration-engine"
         },
         {
@@ -5122,7 +5122,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8284bcb446afaad0404c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#orchestration-engine"
         },
         {
@@ -5130,7 +5130,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0191f9620d65a1e4aab8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#orchestration-engine"
         },
         {
@@ -5138,7 +5138,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e3f3ed55ce4b84b63f43",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#orchestration-engine"
         },
         {
@@ -5146,7 +5146,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c62267aea91a78036fbb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#orchestration-engine"
         },
         {
@@ -5154,7 +5154,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dde07719af38852a6242",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#orchestration-engine"
         }
       ],
@@ -5611,7 +5611,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d75f8bf478de0efe7e69",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#api-monetization"
         },
         {
@@ -5619,7 +5619,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4805cc48dae3975baf70",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#api-monetization"
         },
         {
@@ -5627,7 +5627,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e2b4a2beb4a064148203",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#api-monetization"
         },
         {
@@ -5635,7 +5635,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4e8c5f026768e540a07a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#api-monetization"
         },
         {
@@ -5643,7 +5643,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d754382479a9f572daa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#api-monetization"
         },
         {
@@ -5651,7 +5651,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-520086b7a68d364067dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#api-monetization"
         },
         {
@@ -5659,7 +5659,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-59f2fe8475cfe699930e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#api-monetization"
         },
         {
@@ -5667,7 +5667,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b4839738093134c199db",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#api-monetization"
         }
       ],
@@ -6082,7 +6082,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a5ca1103b2f7886e5a9e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#drift-detector"
         },
         {
@@ -6090,7 +6090,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-061de99307c837fbc381",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#drift-detector"
         },
         {
@@ -6098,7 +6098,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20208d58ba74d2054493",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#drift-detector"
         },
         {
@@ -6106,7 +6106,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f15de8f479b1f5fb5cf1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#drift-detector"
         },
         {
@@ -6114,7 +6114,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b8bc73299d62ca912276",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#drift-detector"
         },
         {
@@ -6122,7 +6122,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4fe5f1427e87011e187c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#drift-detector"
         },
         {
@@ -6130,7 +6130,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c551a3aae645d6a9c7ef",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#drift-detector"
         },
         {
@@ -6138,7 +6138,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3685702c5ae8aefd9c11",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#drift-detector"
         }
       ],
@@ -6565,7 +6565,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3388a7ecca34616d3843",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ml-cicd"
         },
         {
@@ -6573,7 +6573,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f31f45ac2ef32031533e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ml-cicd"
         },
         {
@@ -6581,7 +6581,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-edf7f303e6dddabcc395",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ml-cicd"
         },
         {
@@ -6589,7 +6589,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-60bc8ad67250ef2c3e8f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ml-cicd"
         },
         {
@@ -6597,7 +6597,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eca75559935e9dab22fe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ml-cicd"
         },
         {
@@ -6605,7 +6605,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31ed7447e337fd2e491a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ml-cicd"
         },
         {
@@ -6613,7 +6613,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e6bddaa7cb4bbc15c312",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ml-cicd"
         },
         {
@@ -6621,7 +6621,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2dd34a4af7a4c5612d9f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#ml-cicd"
         }
       ],
@@ -7058,7 +7058,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-37eda9dfc34746ab0541",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#resource-forecaster"
         },
         {
@@ -7066,7 +7066,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bb302eeff376db435b15",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#resource-forecaster"
         },
         {
@@ -7074,7 +7074,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-acfd8c1b7ca38d258c25",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#resource-forecaster"
         },
         {
@@ -7082,7 +7082,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2bb94f4083442eb4f952",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#resource-forecaster"
         },
         {
@@ -7090,7 +7090,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2665dd6f6b0e54891fab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#resource-forecaster"
         },
         {
@@ -7098,7 +7098,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c932fb115f4bff38bfe6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#resource-forecaster"
         },
         {
@@ -7106,7 +7106,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed3cd8e1feb7cbc9cc62",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#resource-forecaster"
         },
         {
@@ -7114,7 +7114,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-590fc8e7385c7b53c955",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#resource-forecaster"
         }
       ],
@@ -7543,7 +7543,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-78977016cbc5e73e8b4e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#whitelabel-publisher"
         },
         {
@@ -7551,7 +7551,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-491a1fa23236529f24ba",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#whitelabel-publisher"
         },
         {
@@ -7559,7 +7559,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-03ad710cb03c73f12ddd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#whitelabel-publisher"
         },
         {
@@ -7567,7 +7567,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-98496b242bb4ca904319",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#whitelabel-publisher"
         },
         {
@@ -7575,7 +7575,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8842c977ec369e76365",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#whitelabel-publisher"
         },
         {
@@ -7583,7 +7583,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-528ac7cbc8381ef8d427",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#whitelabel-publisher"
         },
         {
@@ -7591,7 +7591,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a60a62b8c4cbe1d15a7d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#whitelabel-publisher"
         },
         {
@@ -7599,7 +7599,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a4a912accda08584fb86",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#whitelabel-publisher"
         }
       ],
@@ -8021,7 +8021,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-989114cf412cf3a6a246",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#marketplace-sync"
         },
         {
@@ -8029,7 +8029,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7afe66cc8dac099fc01b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#marketplace-sync"
         },
         {
@@ -8037,7 +8037,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e7f96834a18d77bdd3a5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#marketplace-sync"
         },
         {
@@ -8045,7 +8045,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-61fc7569ef1fbcdbd991",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#marketplace-sync"
         },
         {
@@ -8053,7 +8053,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-029e72a7d30eb2d06aac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#marketplace-sync"
         },
         {
@@ -8061,7 +8061,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1ab147a6c2a95567b00d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#marketplace-sync"
         },
         {
@@ -8069,7 +8069,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e6896d11e7a505f18019",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#marketplace-sync"
         },
         {
@@ -8077,7 +8077,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31ab90e5911a5d0e9dca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#marketplace-sync"
         }
       ],
@@ -8507,7 +8507,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7a8a9d51c280a5a69ab2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#multi-tenant-scaler"
         },
         {
@@ -8515,7 +8515,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-075f127b15bc201bd052",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#multi-tenant-scaler"
         },
         {
@@ -8523,7 +8523,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e2ddcb51a40f4fc773a0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#multi-tenant-scaler"
         },
         {
@@ -8531,7 +8531,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c65d0348db7d9615111a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#multi-tenant-scaler"
         },
         {
@@ -8539,7 +8539,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-116ea610b2c4e82f42a1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#multi-tenant-scaler"
         },
         {
@@ -8547,7 +8547,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dd905f94abae367328a7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#multi-tenant-scaler"
         },
         {
@@ -8555,7 +8555,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-265c79c5b2cde7be4361",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#multi-tenant-scaler"
         },
         {
@@ -8563,7 +8563,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a7d081003ce6b247468f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#multi-tenant-scaler"
         }
       ],
@@ -8978,7 +8978,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb526cdcc6b4d890cba8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#benchmark-runner"
         },
         {
@@ -8986,7 +8986,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8fb0d64d343f63601eb0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#benchmark-runner"
         },
         {
@@ -8994,7 +8994,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1bb2c87d4b57c9fcf9c7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#benchmark-runner"
         },
         {
@@ -9002,7 +9002,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-88023200f93922140ba6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#benchmark-runner"
         },
         {
@@ -9010,7 +9010,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d464e9912ab9176cafbe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#benchmark-runner"
         },
         {
@@ -9018,7 +9018,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3f76bdfb1df02e7a50e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#benchmark-runner"
         },
         {
@@ -9026,7 +9026,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a65cd81e8f660d5b9eaa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#benchmark-runner"
         },
         {
@@ -9034,7 +9034,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4fe0736667e2e92f7bc1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#benchmark-runner"
         }
       ],
@@ -9463,7 +9463,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-81e8994c08bae9b288c9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#sla-monitor"
         },
         {
@@ -9471,7 +9471,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-50bf2347db84ba11f940",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#sla-monitor"
         },
         {
@@ -9479,7 +9479,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1320f53699bca002fcbe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#sla-monitor"
         },
         {
@@ -9487,7 +9487,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e2f9acb97da8f9ee7af2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#sla-monitor"
         },
         {
@@ -9495,7 +9495,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7e28a3496b5af13cc778",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#sla-monitor"
         },
         {
@@ -9503,7 +9503,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15eeb9d4e70a15c27858",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#sla-monitor"
         },
         {
@@ -9511,7 +9511,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1df9ba9606187c887968",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#sla-monitor"
         },
         {
@@ -9519,7 +9519,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5391f4055f8f22390dd7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#sla-monitor"
         }
       ],
@@ -9976,7 +9976,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab275875fd9dc39e4e59",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#compliance-scanner"
         },
         {
@@ -9984,7 +9984,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0dbb75950a1daed1b3cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#compliance-scanner"
         },
         {
@@ -9992,7 +9992,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2e6665709b229aa972c0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#compliance-scanner"
         },
         {
@@ -10000,7 +10000,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9fde57dff8b7eddb12f6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#compliance-scanner"
         },
         {
@@ -10008,7 +10008,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d01721715273b56a202",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#compliance-scanner"
         },
         {
@@ -10016,7 +10016,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d66e0da4e84c6ed7f2f6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#compliance-scanner"
         },
         {
@@ -10024,7 +10024,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-452ed59e2dbde16eefe4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#compliance-scanner"
         },
         {
@@ -10032,7 +10032,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9b54483742cf5fbba023",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#compliance-scanner"
         }
       ],
@@ -10499,7 +10499,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c692dddc9f11af485b85",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-lifecycle"
         },
         {
@@ -10507,7 +10507,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3975231da5df7bdada51",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-lifecycle"
         },
         {
@@ -10515,7 +10515,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-74adf0a01ae94787fa56",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-lifecycle"
         },
         {
@@ -10523,7 +10523,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-367903fec558fd315fb9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-lifecycle"
         },
         {
@@ -10531,7 +10531,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f31e03af6e9f601dda73",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-lifecycle"
         },
         {
@@ -10539,7 +10539,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d3e9532f3e2ef1614f83",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-lifecycle"
         },
         {
@@ -10547,7 +10547,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0af96fbfa5fba5e2da20",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-lifecycle"
         },
         {
@@ -10555,7 +10555,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d5602da16da65d113af4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#model-lifecycle"
         }
       ],
@@ -10984,7 +10984,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b1fa662a53ee101f5ebd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#prompt-engineer"
         },
         {
@@ -10992,7 +10992,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7ca5eb6f24c6f042931f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#prompt-engineer"
         },
         {
@@ -11000,7 +11000,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8269aaa5bb1faac03e66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#prompt-engineer"
         },
         {
@@ -11008,7 +11008,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8e6668d7276dc9c2edaf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#prompt-engineer"
         },
         {
@@ -11016,7 +11016,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-947cdfaf278f27b645bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#prompt-engineer"
         },
         {
@@ -11024,7 +11024,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5795aa839f6ec7c3ddbd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#prompt-engineer"
         },
         {
@@ -11032,7 +11032,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d976bdd8b1e6fcf49341",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#prompt-engineer"
         },
         {
@@ -11040,7 +11040,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f967fdbf09794375b4b3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#prompt-engineer"
         }
       ],
@@ -11497,7 +11497,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-00db26c9a443e1cc3ca3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#vector-db-optimizer"
         },
         {
@@ -11505,7 +11505,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-81b9ab00916d3f05e7f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#vector-db-optimizer"
         },
         {
@@ -11513,7 +11513,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-41da8d2b33ea6679207c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#vector-db-optimizer"
         },
         {
@@ -11521,7 +11521,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3d5286a8f8aeab6fba35",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#vector-db-optimizer"
         },
         {
@@ -11529,7 +11529,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7cb0b214f7ae1a62d612",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#vector-db-optimizer"
         },
         {
@@ -11537,7 +11537,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-80af27e21450b11f20f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#vector-db-optimizer"
         },
         {
@@ -11545,7 +11545,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c99c1a04a2d93477b06e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#vector-db-optimizer"
         },
         {
@@ -11553,7 +11553,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ce38ec78b70eb0cecbd2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#vector-db-optimizer"
         }
       ],
@@ -11982,7 +11982,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4cbaede96e70a131ea20",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#experiment-tracker"
         },
         {
@@ -11990,7 +11990,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0f2ab508f71340ec012b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#experiment-tracker"
         },
         {
@@ -11998,7 +11998,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6311f1a1022b7b775b00",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#experiment-tracker"
         },
         {
@@ -12006,7 +12006,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e59a276b18890328dab2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#experiment-tracker"
         },
         {
@@ -12014,7 +12014,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2dc13a66edc7bba9c642",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#experiment-tracker"
         },
         {
@@ -12022,7 +12022,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9f59fc17c99f7be6ad6e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#experiment-tracker"
         },
         {
@@ -12030,7 +12030,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1a6e8ab69596784c98b5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#experiment-tracker"
         },
         {
@@ -12038,7 +12038,7 @@
           "source": "App_bots/DreamAIInfra.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b4d0167b672a42a6ab64",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamAIInfra.json#experiment-tracker"
         }
       ],

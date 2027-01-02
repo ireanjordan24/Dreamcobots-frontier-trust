@@ -212,7 +212,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3fb151f0f530c2f4c527",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-change-auto"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0566dfd447a76418e9bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-change-auto"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ac3eec176480384b0e12",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-change-auto"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a4eab503ee5f69de8140",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-change-auto"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fe034917b5c91e8f5157",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-change-auto"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2189882332414094c529",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-change-auto"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a157f1a008936405bf6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-change-auto"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-721e0a8b1eed31750b35",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-change-auto"
         }
       ],
@@ -615,7 +615,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cab7ec204e6ca429cb95",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-kpi-monitor"
         },
         {
@@ -623,7 +623,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9fad2bbffa806949dfc9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-kpi-monitor"
         },
         {
@@ -631,7 +631,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-02ace51b397a3a380de9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-kpi-monitor"
         },
         {
@@ -639,7 +639,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae09a94be8c844f1a9aa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-kpi-monitor"
         },
         {
@@ -647,7 +647,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3cdc9cfae67ad319d3ec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-kpi-monitor"
         },
         {
@@ -655,7 +655,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a3915cac6bbcb422cbba",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-kpi-monitor"
         },
         {
@@ -663,7 +663,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5e2581dec2c1e03fbf56",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-kpi-monitor"
         },
         {
@@ -671,7 +671,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9ed3efb6035d2fe01f7e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-kpi-monitor"
         }
       ],
@@ -1011,7 +1011,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-48224467b9e575211550",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-contract-lifecycle"
         },
         {
@@ -1019,7 +1019,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-efb7b6aff370cafd0648",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-contract-lifecycle"
         },
         {
@@ -1027,7 +1027,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab8fcf69c52974eb9ba2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-contract-lifecycle"
         },
         {
@@ -1035,7 +1035,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66653cf292c05f6c0d44",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-contract-lifecycle"
         },
         {
@@ -1043,7 +1043,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a8a28d30c991085372b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-contract-lifecycle"
         },
         {
@@ -1051,7 +1051,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ecf6d96aeb8c3b975200",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-contract-lifecycle"
         },
         {
@@ -1059,7 +1059,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7faaea274300b111a99e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-contract-lifecycle"
         },
         {
@@ -1067,7 +1067,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e9d1601e41a7ebbce7c2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-contract-lifecycle"
         }
       ],
@@ -1414,7 +1414,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4d7214d72ad3425d710a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-risk-scorer"
         },
         {
@@ -1422,7 +1422,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-12556f60643fb42bebc7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-risk-scorer"
         },
         {
@@ -1430,7 +1430,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e24232a25ebe7495c2a6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-risk-scorer"
         },
         {
@@ -1438,7 +1438,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2954820a1cf76311280a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-risk-scorer"
         },
         {
@@ -1446,7 +1446,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9524259e52669e28144f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-risk-scorer"
         },
         {
@@ -1454,7 +1454,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-994d1084b8544c52d2a8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-risk-scorer"
         },
         {
@@ -1462,7 +1462,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3d4c401789c995da467e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-risk-scorer"
         },
         {
@@ -1470,7 +1470,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-72dd329be6af4cf2f613",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-risk-scorer"
         }
       ],
@@ -1819,7 +1819,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bbecc954e623c5a96bd1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ip-monitor"
         },
         {
@@ -1827,7 +1827,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d50f0070f4d50e9d1850",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ip-monitor"
         },
         {
@@ -1835,7 +1835,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f102a0de1af048a6c13b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ip-monitor"
         },
         {
@@ -1843,7 +1843,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31f6b9586010430fd461",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ip-monitor"
         },
         {
@@ -1851,7 +1851,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-319fde3c2eda2cd3a651",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ip-monitor"
         },
         {
@@ -1859,7 +1859,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5e52d02aec6e0221055a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ip-monitor"
         },
         {
@@ -1867,7 +1867,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-52451c9182e886815f9b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ip-monitor"
         },
         {
@@ -1875,7 +1875,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-df7531b3640e2839f282",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ip-monitor"
         }
       ],
@@ -2218,7 +2218,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-611ffb2508ea39dbaaab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ethics-violation-detector"
         },
         {
@@ -2226,7 +2226,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-976f4d88525f6033ac51",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ethics-violation-detector"
         },
         {
@@ -2234,7 +2234,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-06013eae17ebb4b4a768",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ethics-violation-detector"
         },
         {
@@ -2242,7 +2242,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e3fd970da64ffe8f98c4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ethics-violation-detector"
         },
         {
@@ -2250,7 +2250,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-64313a38f91d8eb82495",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ethics-violation-detector"
         },
         {
@@ -2258,7 +2258,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c666ff6eae1b376aea0e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ethics-violation-detector"
         },
         {
@@ -2266,7 +2266,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1e945c7eab839eea7067",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ethics-violation-detector"
         },
         {
@@ -2274,7 +2274,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-27f8bbc026e46d576101",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#ethics-violation-detector"
         }
       ],
@@ -2620,7 +2620,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-803afd76c9bd458f44c1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-dashboard"
         },
         {
@@ -2628,7 +2628,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d2bef887805cc4ef9874",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-dashboard"
         },
         {
@@ -2636,7 +2636,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31fd6c1813be3ab4fda7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-dashboard"
         },
         {
@@ -2644,7 +2644,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-161188ef63a95ec1998c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-dashboard"
         },
         {
@@ -2652,7 +2652,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-733fa2653f6dbd551f0a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-dashboard"
         },
         {
@@ -2660,7 +2660,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-673ec9312b7c22b1dda2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-dashboard"
         },
         {
@@ -2668,7 +2668,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e98513c1a097b7c88066",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-dashboard"
         },
         {
@@ -2676,7 +2676,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6c34e1f624e0da3193a8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-dashboard"
         }
       ],
@@ -3022,7 +3022,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0d789788566a46cdc868",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#policy-deviation-alerts"
         },
         {
@@ -3030,7 +3030,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-735e340c0727a2b9978d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#policy-deviation-alerts"
         },
         {
@@ -3038,7 +3038,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3c7d4324ca259f69e7c7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#policy-deviation-alerts"
         },
         {
@@ -3046,7 +3046,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f104ca3ad89684537f0d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#policy-deviation-alerts"
         },
         {
@@ -3054,7 +3054,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2a886d2feea9548322e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#policy-deviation-alerts"
         },
         {
@@ -3062,7 +3062,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-44a7ab1f0f2a5059a3e8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#policy-deviation-alerts"
         },
         {
@@ -3070,7 +3070,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ea4b5f2d817de01a4151",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#policy-deviation-alerts"
         },
         {
@@ -3078,7 +3078,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c3eff36c52aa2fcc2227",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#policy-deviation-alerts"
         }
       ],
@@ -3430,7 +3430,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8a84de796b610e4c79d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-jurisdiction-compliance"
         },
         {
@@ -3438,7 +3438,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f5f813e172c2432ee01c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-jurisdiction-compliance"
         },
         {
@@ -3446,7 +3446,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-92c50f0bf39b622d736f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-jurisdiction-compliance"
         },
         {
@@ -3454,7 +3454,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3172b90c635372934d12",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-jurisdiction-compliance"
         },
         {
@@ -3462,7 +3462,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a2162bc6a83d3c1e2908",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-jurisdiction-compliance"
         },
         {
@@ -3470,7 +3470,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-25f7c1d73586ec061f4c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-jurisdiction-compliance"
         },
         {
@@ -3478,7 +3478,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cd963249ad8c5ce338e3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-jurisdiction-compliance"
         },
         {
@@ -3486,7 +3486,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d552d8804a163146ee23",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-jurisdiction-compliance"
         }
       ],
@@ -3832,7 +3832,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d23d4d5349fd0df5c691",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#sla-compliance-tracker"
         },
         {
@@ -3840,7 +3840,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0267d4b7ac72ac151576",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#sla-compliance-tracker"
         },
         {
@@ -3848,7 +3848,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-061cabb86d9106eec7bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#sla-compliance-tracker"
         },
         {
@@ -3856,7 +3856,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dd46ec8399db5b5d6ad6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#sla-compliance-tracker"
         },
         {
@@ -3864,7 +3864,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-06de93d1439c25254677",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#sla-compliance-tracker"
         },
         {
@@ -3872,7 +3872,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1f5558a9d53333568a1d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#sla-compliance-tracker"
         },
         {
@@ -3880,7 +3880,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-233c2a4fd7bdf901479b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#sla-compliance-tracker"
         },
         {
@@ -3888,7 +3888,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6de1527b0fd75f02808f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#sla-compliance-tracker"
         }
       ],
@@ -4234,7 +4234,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dca5a1f8224f7b3d0008",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-audit-reports"
         },
         {
@@ -4242,7 +4242,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4597d6c974e5f3b77858",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-audit-reports"
         },
         {
@@ -4250,7 +4250,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-baf69bacae7c942d568a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-audit-reports"
         },
         {
@@ -4258,7 +4258,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3bc51878ba239e56a94b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-audit-reports"
         },
         {
@@ -4266,7 +4266,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5bef2f8a94a6d8c8aa68",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-audit-reports"
         },
         {
@@ -4274,7 +4274,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-283a1a17ed6910b44fb0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-audit-reports"
         },
         {
@@ -4282,7 +4282,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-67f9738a288d7c1e9bdc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-audit-reports"
         },
         {
@@ -4290,7 +4290,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c4f5baa4b44e677fb627",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-audit-reports"
         }
       ],
@@ -4636,7 +4636,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4825fca24dd5177112e2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#litigation-exposure-ai"
         },
         {
@@ -4644,7 +4644,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb98fe4e4199bd43046c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#litigation-exposure-ai"
         },
         {
@@ -4652,7 +4652,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-71fbc55dd8172dcefd46",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#litigation-exposure-ai"
         },
         {
@@ -4660,7 +4660,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0d7a4070cdb7725342f7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#litigation-exposure-ai"
         },
         {
@@ -4668,7 +4668,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3e124911f6f932cbd48e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#litigation-exposure-ai"
         },
         {
@@ -4676,7 +4676,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-366de0de5029c6c2555c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#litigation-exposure-ai"
         },
         {
@@ -4684,7 +4684,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3906badb8a52a03c811",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#litigation-exposure-ai"
         },
         {
@@ -4692,7 +4692,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ad9894fce3f9c536dcfb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#litigation-exposure-ai"
         }
       ],
@@ -5038,7 +5038,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-616bd33f28e1e82d14bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contract-loophole"
         },
         {
@@ -5046,7 +5046,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bea8fe7c39f1ff5013bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contract-loophole"
         },
         {
@@ -5054,7 +5054,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0f9ffe3a11c1a06a0d92",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contract-loophole"
         },
         {
@@ -5062,7 +5062,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f984c1806e68624c07d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contract-loophole"
         },
         {
@@ -5070,7 +5070,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ec47f3ea51084de54a20",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contract-loophole"
         },
         {
@@ -5078,7 +5078,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-55f103035e7c8e6bf054",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contract-loophole"
         },
         {
@@ -5086,7 +5086,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a005f91a154d8d1b881f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contract-loophole"
         },
         {
@@ -5094,7 +5094,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-17bbebb1dd2f492310f7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contract-loophole"
         }
       ],
@@ -5435,7 +5435,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ddd4b0ff57ab936bbb71",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-anomaly"
         },
         {
@@ -5443,7 +5443,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9be18a0a0e9098ae286a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-anomaly"
         },
         {
@@ -5451,7 +5451,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-89c4f8e92e874dae0994",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-anomaly"
         },
         {
@@ -5459,7 +5459,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cc3e9c1449739474723f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-anomaly"
         },
         {
@@ -5467,7 +5467,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0aa150e55f1ef9880165",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-anomaly"
         },
         {
@@ -5475,7 +5475,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-be8ba1f462e6f4dad618",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-anomaly"
         },
         {
@@ -5483,7 +5483,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c71a1a67750333a13057",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-anomaly"
         },
         {
@@ -5491,7 +5491,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e6f8c2272c3b3533a782",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#governance-anomaly"
         }
       ],
@@ -5843,7 +5843,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-38fe66e16bfb06823591",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#dispute-detector"
         },
         {
@@ -5851,7 +5851,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d000228f0f3d43ab2ca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#dispute-detector"
         },
         {
@@ -5859,7 +5859,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-777253911f6ac4bbe687",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#dispute-detector"
         },
         {
@@ -5867,7 +5867,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f94a933c00908ebc3913",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#dispute-detector"
         },
         {
@@ -5875,7 +5875,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-34928836584a34c10339",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#dispute-detector"
         },
         {
@@ -5883,7 +5883,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0fdc272f445e18f886b2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#dispute-detector"
         },
         {
@@ -5891,7 +5891,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cbd4bb01f1da0d36b6da",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#dispute-detector"
         },
         {
@@ -5899,7 +5899,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d188ea66929e34f0a94d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#dispute-detector"
         }
       ],
@@ -6246,7 +6246,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b8d61397be616f86bad2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#multi-entity-policy"
         },
         {
@@ -6254,7 +6254,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e7ce2ba3ced0b06749e6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#multi-entity-policy"
         },
         {
@@ -6262,7 +6262,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-52e8d81fcc28a37453bf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#multi-entity-policy"
         },
         {
@@ -6270,7 +6270,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e4624a94853d439c4bb1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#multi-entity-policy"
         },
         {
@@ -6278,7 +6278,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-60c738f4aec3b2ac7a61",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#multi-entity-policy"
         },
         {
@@ -6286,7 +6286,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-73eec74821ead33989fd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#multi-entity-policy"
         },
         {
@@ -6294,7 +6294,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-098fd4716a70f7db20c3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#multi-entity-policy"
         },
         {
@@ -6302,7 +6302,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6e5190d59ddc15ac92c7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#multi-entity-policy"
         }
       ],
@@ -6648,7 +6648,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-781d6c73ff7074e3db08",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#risk-legal-recommender"
         },
         {
@@ -6656,7 +6656,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8911a784df0f64b20010",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#risk-legal-recommender"
         },
         {
@@ -6664,7 +6664,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1e6ec5dfbee83b010b08",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#risk-legal-recommender"
         },
         {
@@ -6672,7 +6672,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cdf095b89b8c95f1b0a9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#risk-legal-recommender"
         },
         {
@@ -6680,7 +6680,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-70bf6663be57cce2b196",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#risk-legal-recommender"
         },
         {
@@ -6688,7 +6688,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-48e8c64b3e78e024bb8a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#risk-legal-recommender"
         },
         {
@@ -6696,7 +6696,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3b7a776ae7f1357fd66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#risk-legal-recommender"
         },
         {
@@ -6704,7 +6704,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8016d35a95f18becfbd6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#risk-legal-recommender"
         }
       ],
@@ -7056,7 +7056,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-febaf3313d9401d291d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-policy-auto"
         },
         {
@@ -7064,7 +7064,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-68b4d4a5465e67a3cebc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-policy-auto"
         },
         {
@@ -7072,7 +7072,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d3747bb00f298b01049",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-policy-auto"
         },
         {
@@ -7080,7 +7080,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30cad541862f5c2f56da",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-policy-auto"
         },
         {
@@ -7088,7 +7088,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-04f70cd5a22390b6ed9d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-policy-auto"
         },
         {
@@ -7096,7 +7096,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-334e109d71bb0c1b9632",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-policy-auto"
         },
         {
@@ -7104,7 +7104,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-62fbc6188cccb8beb241",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-policy-auto"
         },
         {
@@ -7112,7 +7112,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-069a6540cc29d9c61a04",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-policy-auto"
         }
       ],
@@ -7458,7 +7458,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-240ab66e557a7eae29dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-trend-forecast"
         },
         {
@@ -7466,7 +7466,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bf1a91c864490f70066b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-trend-forecast"
         },
         {
@@ -7474,7 +7474,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5f452bc7ea37737017ea",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-trend-forecast"
         },
         {
@@ -7482,7 +7482,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-07b273128150cc8559a2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-trend-forecast"
         },
         {
@@ -7490,7 +7490,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0b3c6ed5d4f440f7c139",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-trend-forecast"
         },
         {
@@ -7498,7 +7498,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-859374b4636a6d332bb4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-trend-forecast"
         },
         {
@@ -7506,7 +7506,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9715db530bac901463e5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-trend-forecast"
         },
         {
@@ -7514,7 +7514,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-15d033a441d1a1a871b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#compliance-trend-forecast"
         }
       ],
@@ -7860,7 +7860,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6ddf06a1baa92f989d30",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-scenario-sim"
         },
         {
@@ -7868,7 +7868,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a37f89c94280d792857c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-scenario-sim"
         },
         {
@@ -7876,7 +7876,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-91dcc28867fa80d70f08",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-scenario-sim"
         },
         {
@@ -7884,7 +7884,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85f5458b60c89ce6dd7d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-scenario-sim"
         },
         {
@@ -7892,7 +7892,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a7d9f8901f572a24f2f4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-scenario-sim"
         },
         {
@@ -7900,7 +7900,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-755f679ed493ed953fcf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-scenario-sim"
         },
         {
@@ -7908,7 +7908,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6fd8529c83ae863176d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-scenario-sim"
         },
         {
@@ -7916,7 +7916,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-98d55e2749e11a33b7bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#legal-scenario-sim"
         }
       ],
@@ -8268,7 +8268,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fbc17deb5b3fb1178ca1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-reporter"
         },
         {
@@ -8276,7 +8276,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d5c9d6867559c10084d4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-reporter"
         },
         {
@@ -8284,7 +8284,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8458fb37bdba1592bdb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-reporter"
         },
         {
@@ -8292,7 +8292,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-77c8127c9878aaf7e748",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-reporter"
         },
         {
@@ -8300,7 +8300,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-db87ae2e348b3f52bdbb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-reporter"
         },
         {
@@ -8308,7 +8308,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-807435e63098c9c3de23",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-reporter"
         },
         {
@@ -8316,7 +8316,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b14cdbd276f23c5d1725",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-reporter"
         },
         {
@@ -8324,7 +8324,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-85447817cc82f338623e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#regulatory-reporter"
         }
       ],
@@ -8670,7 +8670,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-327be3cc9aa7e2524781",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-ethics-score"
         },
         {
@@ -8678,7 +8678,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1fae5b349b8ab85d699c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-ethics-score"
         },
         {
@@ -8686,7 +8686,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e6a56ffbb42af034e895",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-ethics-score"
         },
         {
@@ -8694,7 +8694,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-806e2e641b663141cc02",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-ethics-score"
         },
         {
@@ -8702,7 +8702,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-289b009a09a987c1bb8b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-ethics-score"
         },
         {
@@ -8710,7 +8710,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f9a8f61695fa12181ee7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-ethics-score"
         },
         {
@@ -8718,7 +8718,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-655dee90fa7c119be11b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-ethics-score"
         },
         {
@@ -8726,7 +8726,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f99feae56ce8353d3d4a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#enterprise-ethics-score"
         }
       ],
@@ -9066,7 +9066,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c7ddca2bcf528fe06727",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-entity-governance"
         },
         {
@@ -9074,7 +9074,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-304ed6e1926bf17ddaa3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-entity-governance"
         },
         {
@@ -9082,7 +9082,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9ba5257d051faef7b8a0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-entity-governance"
         },
         {
@@ -9090,7 +9090,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f18ba82fb56a041fcce3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-entity-governance"
         },
         {
@@ -9098,7 +9098,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-39eda843e035c92d5e9e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-entity-governance"
         },
         {
@@ -9106,7 +9106,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb2556c92b48db10bb81",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-entity-governance"
         },
         {
@@ -9114,7 +9114,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d723bdd63db021e75c7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-entity-governance"
         },
         {
@@ -9122,7 +9122,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3b6d0073be90d1b0ac58",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#cross-entity-governance"
         }
       ],
@@ -9480,7 +9480,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a2022f26f74b7eddfa0e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contractual-risk-sim"
         },
         {
@@ -9488,7 +9488,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2446b1fb405b06498700",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contractual-risk-sim"
         },
         {
@@ -9496,7 +9496,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e8be488a79f519f71a70",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contractual-risk-sim"
         },
         {
@@ -9504,7 +9504,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d23c3bb28f07d9a37400",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contractual-risk-sim"
         },
         {
@@ -9512,7 +9512,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-292258bcab17da2064dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contractual-risk-sim"
         },
         {
@@ -9520,7 +9520,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-523f7152b9125602fe59",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contractual-risk-sim"
         },
         {
@@ -9528,7 +9528,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e09ad682cb150ad5a18e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contractual-risk-sim"
         },
         {
@@ -9536,7 +9536,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2ab5e9ce9e8c6d3edebc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#contractual-risk-sim"
         }
       ],
@@ -9883,7 +9883,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-67a274ae058e806ff4a4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#supreme-compliance"
         },
         {
@@ -9891,7 +9891,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ff234c60b18a4c1ff4e9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#supreme-compliance"
         },
         {
@@ -9899,7 +9899,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-45242f1e6580667684f0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#supreme-compliance"
         },
         {
@@ -9907,7 +9907,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4ee746e403a6ffa76f7a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#supreme-compliance"
         },
         {
@@ -9915,7 +9915,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e088e5e2346558769438",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#supreme-compliance"
         },
         {
@@ -9923,7 +9923,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4d98436e46595339e644",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#supreme-compliance"
         },
         {
@@ -9931,7 +9931,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bfdea5995ddb75589098",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#supreme-compliance"
         },
         {
@@ -9939,7 +9939,7 @@
           "source": "App_bots/DreamLegal.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b1dc03920c8ac8e8c34c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamLegal.json#supreme-compliance"
         }
       ],

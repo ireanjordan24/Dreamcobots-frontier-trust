@@ -212,7 +212,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fa89a3674a3f5b1039ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#algo-trading"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-aaa43e96f96ce9989467",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#algo-trading"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a5eaa3351274aed2df3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#algo-trading"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a9c279f959ef468f665e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#algo-trading"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-73d3401c33476d280a78",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#algo-trading"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c91426cabc6b69108ed8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#algo-trading"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-41f1cc48e0c5aeb413d9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#algo-trading"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-844f6c2e6d1b69a36fc2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#algo-trading"
         }
       ],
@@ -683,7 +683,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8a9e4994a1201c0b23a9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hedge-fund-strategy"
         },
         {
@@ -691,7 +691,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0e8b263aecec0a23a03d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hedge-fund-strategy"
         },
         {
@@ -699,7 +699,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d3ce64ac29f291b89df3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hedge-fund-strategy"
         },
         {
@@ -707,7 +707,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9719390ced949abc7dd7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hedge-fund-strategy"
         },
         {
@@ -715,7 +715,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-824dd5cb20235d0bbc87",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hedge-fund-strategy"
         },
         {
@@ -723,7 +723,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b9cf200cbaa5235b6e5f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hedge-fund-strategy"
         },
         {
@@ -731,7 +731,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e0cecd45ae59b832b5fc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hedge-fund-strategy"
         },
         {
@@ -739,7 +739,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-65cf68e21d33a485fbb9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hedge-fund-strategy"
         }
       ],
@@ -1142,7 +1142,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3d4e2b2c5fdf32485ac0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hft-market-maker"
         },
         {
@@ -1150,7 +1150,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-170d7a0ea48b47684331",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hft-market-maker"
         },
         {
@@ -1158,7 +1158,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-95920c5eae096675a4ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hft-market-maker"
         },
         {
@@ -1166,7 +1166,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-af35c69674594fbe0715",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hft-market-maker"
         },
         {
@@ -1174,7 +1174,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dc84a8f3cd501fc92fda",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hft-market-maker"
         },
         {
@@ -1182,7 +1182,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f5abe234948e8c30770",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hft-market-maker"
         },
         {
@@ -1190,7 +1190,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1df24bd28db26ec8a0f9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hft-market-maker"
         },
         {
@@ -1198,7 +1198,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e3164eff872432d752f5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#hft-market-maker"
         }
       ],
@@ -1629,7 +1629,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-70915a5a568f0987f175",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#derivatives-strategy"
         },
         {
@@ -1637,7 +1637,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-61ccd5efb612436b3113",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#derivatives-strategy"
         },
         {
@@ -1645,7 +1645,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5fb22d9b4ffbefc8f2d2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#derivatives-strategy"
         },
         {
@@ -1653,7 +1653,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-35fff21ce28d57d60368",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#derivatives-strategy"
         },
         {
@@ -1661,7 +1661,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-89d78454937e1e93af89",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#derivatives-strategy"
         },
         {
@@ -1669,7 +1669,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f1e326f10af35531cf58",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#derivatives-strategy"
         },
         {
@@ -1677,7 +1677,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e11e933e7897bcb8dfb6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#derivatives-strategy"
         },
         {
@@ -1685,7 +1685,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2809f1fbf8122249b4fa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#derivatives-strategy"
         }
       ],
@@ -2088,7 +2088,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d012f4168cdac8088d9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#fx-arbitrage"
         },
         {
@@ -2096,7 +2096,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2572eef6b2f092da2661",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#fx-arbitrage"
         },
         {
@@ -2104,7 +2104,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f6764e428951470388d5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#fx-arbitrage"
         },
         {
@@ -2112,7 +2112,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1170b95dae92c1c959c5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#fx-arbitrage"
         },
         {
@@ -2120,7 +2120,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-59a71cf1c38110524709",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#fx-arbitrage"
         },
         {
@@ -2128,7 +2128,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ec8b29a48e11c20740dd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#fx-arbitrage"
         },
         {
@@ -2136,7 +2136,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2154160706ab15ede029",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#fx-arbitrage"
         },
         {
@@ -2144,7 +2144,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-351e9278680398752394",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#fx-arbitrage"
         }
       ],
@@ -2603,7 +2603,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-31a2c47017eb6025dd7f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#treasury-analyzer"
         },
         {
@@ -2611,7 +2611,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4ad580c13c5eced5eee6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#treasury-analyzer"
         },
         {
@@ -2619,7 +2619,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5acce1c2cb3db77d721c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#treasury-analyzer"
         },
         {
@@ -2627,7 +2627,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8201f6d3558f574d0f71",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#treasury-analyzer"
         },
         {
@@ -2635,7 +2635,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-acb4fb2edcd174b2b0d9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#treasury-analyzer"
         },
         {
@@ -2643,7 +2643,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-14d5025e47f065d3f385",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#treasury-analyzer"
         },
         {
@@ -2651,7 +2651,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-26d11e671043adaf82ad",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#treasury-analyzer"
         },
         {
@@ -2659,7 +2659,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d30177289938fd9ba46",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#treasury-analyzer"
         }
       ],
@@ -3120,7 +3120,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4595de5b1474767de6db",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#credit-underwriter"
         },
         {
@@ -3128,7 +3128,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de8f80fe57556229933a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#credit-underwriter"
         },
         {
@@ -3136,7 +3136,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a4ec0ed52779752d7c11",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#credit-underwriter"
         },
         {
@@ -3144,7 +3144,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-67868fe3f70155e757c2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#credit-underwriter"
         },
         {
@@ -3152,7 +3152,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2725ef0884b03b0fc7ec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#credit-underwriter"
         },
         {
@@ -3160,7 +3160,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-527a9da7827f604578a3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#credit-underwriter"
         },
         {
@@ -3168,7 +3168,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-50fed3132e0c418c638f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#credit-underwriter"
         },
         {
@@ -3176,7 +3176,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e3c72e9f87fcd22122b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#credit-underwriter"
         }
       ],
@@ -3538,7 +3538,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-682edf5dafa813eef88b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#insurance-fraud"
         },
         {
@@ -3546,7 +3546,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-527db8c1eb14d2b38ed7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#insurance-fraud"
         },
         {
@@ -3554,7 +3554,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-54e834e84059df9d4d34",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#insurance-fraud"
         },
         {
@@ -3562,7 +3562,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-be6e6de0141a559bbd21",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#insurance-fraud"
         },
         {
@@ -3570,7 +3570,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d21e7be8a5c280d6a671",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#insurance-fraud"
         },
         {
@@ -3578,7 +3578,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-caf981dbc781d5236ff6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#insurance-fraud"
         },
         {
@@ -3586,7 +3586,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1026d627c6332ca5dbcf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#insurance-fraud"
         },
         {
@@ -3594,7 +3594,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-edd2b135a94ba5b0ac8e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#insurance-fraud"
         }
       ],
@@ -3955,7 +3955,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8bd2c4817de4ba078911",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#venture-dealflow"
         },
         {
@@ -3963,7 +3963,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1605cdd4583007d5245c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#venture-dealflow"
         },
         {
@@ -3971,7 +3971,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-142855ed923f105d9187",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#venture-dealflow"
         },
         {
@@ -3979,7 +3979,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-03826735caacccc41c52",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#venture-dealflow"
         },
         {
@@ -3987,7 +3987,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a3e34a5035e7267438de",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#venture-dealflow"
         },
         {
@@ -3995,7 +3995,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-923e2d420c65257e2031",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#venture-dealflow"
         },
         {
@@ -4003,7 +4003,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dc45076724ccf7931954",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#venture-dealflow"
         },
         {
@@ -4011,7 +4011,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2adb26499852e1f1ef5a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#venture-dealflow"
         }
       ],
@@ -4400,7 +4400,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7b31052495653145a506",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#esg-optimizer"
         },
         {
@@ -4408,7 +4408,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f3ca4e845feb245b5ec6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#esg-optimizer"
         },
         {
@@ -4416,7 +4416,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b3bb3d0916585ba8a78f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#esg-optimizer"
         },
         {
@@ -4424,7 +4424,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ed5b7d664c55034cc014",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#esg-optimizer"
         },
         {
@@ -4432,7 +4432,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b3dcc47e447ab5522302",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#esg-optimizer"
         },
         {
@@ -4440,7 +4440,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9fd9cb542fb731165f2f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#esg-optimizer"
         },
         {
@@ -4448,7 +4448,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2d29f31e11b452d860e7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#esg-optimizer"
         },
         {
@@ -4456,7 +4456,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cd7fe12f09deaff6e2bf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#esg-optimizer"
         }
       ],
@@ -4817,7 +4817,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-954bbf475c8392177347",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#quant-backtester"
         },
         {
@@ -4825,7 +4825,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-689e9c2a9ae85fb2ba15",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#quant-backtester"
         },
         {
@@ -4833,7 +4833,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d83a13d3a346db937b2b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#quant-backtester"
         },
         {
@@ -4841,7 +4841,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ac08e9171a7c55e2b951",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#quant-backtester"
         },
         {
@@ -4849,7 +4849,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7b9650a6654c651cd32b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#quant-backtester"
         },
         {
@@ -4857,7 +4857,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0fdcec20916fd4396e67",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#quant-backtester"
         },
         {
@@ -4865,7 +4865,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f000f5c3209c7bd1f21f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#quant-backtester"
         },
         {
@@ -4873,7 +4873,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-01241a9f1f1ca95b3fdb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#quant-backtester"
         }
       ],
@@ -5296,7 +5296,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-429a5a4160646d548483",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#robo-advisor"
         },
         {
@@ -5304,7 +5304,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-38da3a1ceae1caeec0dc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#robo-advisor"
         },
         {
@@ -5312,7 +5312,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab6e2083f1d1d9319402",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#robo-advisor"
         },
         {
@@ -5320,7 +5320,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4fc648ee930b5dd6438f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#robo-advisor"
         },
         {
@@ -5328,7 +5328,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3bfa1472fac7bcf0f621",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#robo-advisor"
         },
         {
@@ -5336,7 +5336,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-69fcc8a14ca7e2ebf4f7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#robo-advisor"
         },
         {
@@ -5344,7 +5344,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-11580b331598a2448129",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#robo-advisor"
         },
         {
@@ -5352,7 +5352,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ee7b6e019f2eb7eb5b84",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#robo-advisor"
         }
       ],
@@ -5805,7 +5805,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de87ed6344afcde65956",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-anomaly"
         },
         {
@@ -5813,7 +5813,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4a10c04543a2dc9c83d5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-anomaly"
         },
         {
@@ -5821,7 +5821,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-969a5af92497149ed41b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-anomaly"
         },
         {
@@ -5829,7 +5829,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ca5f39ba291a6032401e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-anomaly"
         },
         {
@@ -5837,7 +5837,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2f8cd67a2022c07a7420",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-anomaly"
         },
         {
@@ -5845,7 +5845,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fc89d9f22bc2107b5d53",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-anomaly"
         },
         {
@@ -5853,7 +5853,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d7726c926c9d234d8289",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-anomaly"
         },
         {
@@ -5861,7 +5861,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4aa8be32f9789f612d4b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-anomaly"
         }
       ],
@@ -6320,7 +6320,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7a32131df7059e3b4a1a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#portfolio-rebalancer"
         },
         {
@@ -6328,7 +6328,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-effbfba7f9b3231f7065",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#portfolio-rebalancer"
         },
         {
@@ -6336,7 +6336,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-46511ebeaf876ca456b2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#portfolio-rebalancer"
         },
         {
@@ -6344,7 +6344,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5ba814b07b5de73d2c6d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#portfolio-rebalancer"
         },
         {
@@ -6352,7 +6352,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0c5765dd5d5f71a36f8a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#portfolio-rebalancer"
         },
         {
@@ -6360,7 +6360,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-42be08346835d232c8e1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#portfolio-rebalancer"
         },
         {
@@ -6368,7 +6368,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3dfa1c6582e2f95bbedb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#portfolio-rebalancer"
         },
         {
@@ -6376,7 +6376,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6c976e5310a496caac15",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#portfolio-rebalancer"
         }
       ],
@@ -6834,7 +6834,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f143af534394e0c0451d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#options-trader"
         },
         {
@@ -6842,7 +6842,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-17b84ba0b739d4b8cb87",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#options-trader"
         },
         {
@@ -6850,7 +6850,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-17d68367e261b6a11526",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#options-trader"
         },
         {
@@ -6858,7 +6858,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a173bad7ef7c7ad61618",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#options-trader"
         },
         {
@@ -6866,7 +6866,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b567862b82491a900985",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#options-trader"
         },
         {
@@ -6874,7 +6874,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4021ad83d5d6c811b87c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#options-trader"
         },
         {
@@ -6882,7 +6882,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ae0684b522719bfd67ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#options-trader"
         },
         {
@@ -6890,7 +6890,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ce34e481f7692d99d56b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#options-trader"
         }
       ],
@@ -7352,7 +7352,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-424d083b2e4f07b2b3ca",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#tax-optimizer"
         },
         {
@@ -7360,7 +7360,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a71a65126f0623b27a3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#tax-optimizer"
         },
         {
@@ -7368,7 +7368,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-20df22bc29fd9a1b87e2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#tax-optimizer"
         },
         {
@@ -7376,7 +7376,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2acc7bd7c252dab8790e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#tax-optimizer"
         },
         {
@@ -7384,7 +7384,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a626796f77284eb16adf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#tax-optimizer"
         },
         {
@@ -7392,7 +7392,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9266759b60d82b9cefae",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#tax-optimizer"
         },
         {
@@ -7400,7 +7400,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ec76c726410a593d987",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#tax-optimizer"
         },
         {
@@ -7408,7 +7408,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d6e931e9c75761d87674",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#tax-optimizer"
         }
       ],
@@ -7767,7 +7767,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5f3ecde56c950383b86d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#forex-trader"
         },
         {
@@ -7775,7 +7775,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8c759c5174ebc944ca1d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#forex-trader"
         },
         {
@@ -7783,7 +7783,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ba1ef01ff4a05f13e981",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#forex-trader"
         },
         {
@@ -7791,7 +7791,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6cc2fb11a3c687843ad7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#forex-trader"
         },
         {
@@ -7799,7 +7799,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-23f7d09e341ab70bb7c5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#forex-trader"
         },
         {
@@ -7807,7 +7807,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c599b6ab19e411ed53a1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#forex-trader"
         },
         {
@@ -7815,7 +7815,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a13c1423a46a2fdc506b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#forex-trader"
         },
         {
@@ -7823,7 +7823,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-457d90727b4a8a0ca2bc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#forex-trader"
         }
       ],
@@ -8269,7 +8269,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3e631acb8abbee1e68ea",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#etf-rotator"
         },
         {
@@ -8277,7 +8277,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d5c00da06fdcf2c1a3d1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#etf-rotator"
         },
         {
@@ -8285,7 +8285,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd591e3d0c46eb1edb94",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#etf-rotator"
         },
         {
@@ -8293,7 +8293,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a253793c15d84bb43315",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#etf-rotator"
         },
         {
@@ -8301,7 +8301,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2a14bfa10ba9f4417999",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#etf-rotator"
         },
         {
@@ -8309,7 +8309,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9e707efca57d397b6369",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#etf-rotator"
         },
         {
@@ -8317,7 +8317,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ce4a8342d12f0cab695e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#etf-rotator"
         },
         {
@@ -8325,7 +8325,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-16bfd88d497bdf192dfe",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#etf-rotator"
         }
       ],
@@ -8698,7 +8698,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-56865d0b14f1329ec694",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#bond-income"
         },
         {
@@ -8706,7 +8706,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4346943fda5d2adcad50",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#bond-income"
         },
         {
@@ -8714,7 +8714,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cbbf3e086e7d84be3e20",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#bond-income"
         },
         {
@@ -8722,7 +8722,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-92ef5e2f02f6e1af6afc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#bond-income"
         },
         {
@@ -8730,7 +8730,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-66e9494dc45bb3f7e582",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#bond-income"
         },
         {
@@ -8738,7 +8738,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-be7003e0337a3643a8bb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#bond-income"
         },
         {
@@ -8746,7 +8746,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f34d68027e57f25c956e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#bond-income"
         },
         {
@@ -8754,7 +8754,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-634ed4e9d4c0838e85ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#bond-income"
         }
       ],
@@ -9215,7 +9215,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1851e7c8192647c82c52",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-sentiment"
         },
         {
@@ -9223,7 +9223,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2067e42a7513cc6f7b19",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-sentiment"
         },
         {
@@ -9231,7 +9231,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bf6c7b7a410c61be416c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-sentiment"
         },
         {
@@ -9239,7 +9239,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d494a29aeaccf0f3a4ec",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-sentiment"
         },
         {
@@ -9247,7 +9247,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2f143ad222f88a5fce47",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-sentiment"
         },
         {
@@ -9255,7 +9255,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-30c2334830ca34206022",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-sentiment"
         },
         {
@@ -9263,7 +9263,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-771c04867523890bfbc0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-sentiment"
         },
         {
@@ -9271,7 +9271,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e23f0bf1825a68db7032",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#market-sentiment"
         }
       ],
@@ -9742,7 +9742,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2a392b8352b0bcb3aec2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#dividend-investor"
         },
         {
@@ -9750,7 +9750,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e9853decc5a2f00e3b2e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#dividend-investor"
         },
         {
@@ -9758,7 +9758,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-275f17563cceec14c775",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#dividend-investor"
         },
         {
@@ -9766,7 +9766,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fafe4c6cfe0fe8b6a282",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#dividend-investor"
         },
         {
@@ -9774,7 +9774,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3e0aaa99ae312038e8e5",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#dividend-investor"
         },
         {
@@ -9782,7 +9782,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1ea92e9d0dfacb1eb408",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#dividend-investor"
         },
         {
@@ -9790,7 +9790,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-16882e13964889533f96",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#dividend-investor"
         },
         {
@@ -9798,7 +9798,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e72040cc4220372ae04c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#dividend-investor"
         }
       ],
@@ -10187,7 +10187,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-123c28b946533cae786d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#penny-stock"
         },
         {
@@ -10195,7 +10195,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb5be4cef4dd74bb0bc0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#penny-stock"
         },
         {
@@ -10203,7 +10203,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d9b644dc0d9dca79832",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#penny-stock"
         },
         {
@@ -10211,7 +10211,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-de4e5623143617a4a8b6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#penny-stock"
         },
         {
@@ -10219,7 +10219,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5a0d03c232e6cbe931ab",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#penny-stock"
         },
         {
@@ -10227,7 +10227,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a0b376edbde59715132e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#penny-stock"
         },
         {
@@ -10235,7 +10235,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-384a8a7f5f263bc88d25",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#penny-stock"
         },
         {
@@ -10243,7 +10243,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-eb32242a4a40287f1ebf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#penny-stock"
         }
       ],
@@ -10644,7 +10644,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fd43db95398cc50efd2c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-trading"
         },
         {
@@ -10652,7 +10652,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-763f591c8c3bbf9453d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-trading"
         },
         {
@@ -10660,7 +10660,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2b90195c79719a9ff1ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-trading"
         },
         {
@@ -10668,7 +10668,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8cf15dc0447d14690fa9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-trading"
         },
         {
@@ -10676,7 +10676,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e371858aebc65ba6c472",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-trading"
         },
         {
@@ -10684,7 +10684,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7b9cfbc0a2fc70db6625",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-trading"
         },
         {
@@ -10692,7 +10692,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d84d7f550b29434557d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-trading"
         },
         {
@@ -10700,7 +10700,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e65fc4152087ef05b96a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-trading"
         }
       ],
@@ -11145,7 +11145,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4640a86af669c65dbb05",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-staking"
         },
         {
@@ -11153,7 +11153,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cf586e66677002274c63",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-staking"
         },
         {
@@ -11161,7 +11161,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-68959e778727575c3fb6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-staking"
         },
         {
@@ -11169,7 +11169,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-68efce7d02c4f4d2d0f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-staking"
         },
         {
@@ -11177,7 +11177,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fcbd31fd2a439f549576",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-staking"
         },
         {
@@ -11185,7 +11185,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5820e788502ed45e98b0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-staking"
         },
         {
@@ -11193,7 +11193,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fc840ff24fbdc71c3084",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-staking"
         },
         {
@@ -11201,7 +11201,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d0e041545283ffaa4cfa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#crypto-staking"
         }
       ],
@@ -11646,7 +11646,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9477ea279b06c39c4453",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#yield-farmer"
         },
         {
@@ -11654,7 +11654,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fece505d5b208131cdb3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#yield-farmer"
         },
         {
@@ -11662,7 +11662,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f2a8ec2e2572226c2b16",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#yield-farmer"
         },
         {
@@ -11670,7 +11670,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3e6a4d6ef2f655843e47",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#yield-farmer"
         },
         {
@@ -11678,7 +11678,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2c4195634b51c61f3e51",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#yield-farmer"
         },
         {
@@ -11686,7 +11686,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1bbbb364d04753babc50",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#yield-farmer"
         },
         {
@@ -11694,7 +11694,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9771a9cda547bfdcb0cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#yield-farmer"
         },
         {
@@ -11702,7 +11702,7 @@
           "source": "App_bots/DreamFinance.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-51cdc9ce11e873277958",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamFinance.json#yield-farmer"
         }
       ],

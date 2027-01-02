@@ -212,7 +212,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3ac4e88b1c9f8da2f6cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#blog-writer"
         },
         {
@@ -220,7 +220,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bcf48bdbb1cb3bf516d6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#blog-writer"
         },
         {
@@ -228,7 +228,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-53422ff83d54bbc8447a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#blog-writer"
         },
         {
@@ -236,7 +236,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dd734e1df1ad19f0419f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#blog-writer"
         },
         {
@@ -244,7 +244,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-77aa8223db1406e891ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#blog-writer"
         },
         {
@@ -252,7 +252,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5b2e509367a40ebe5fdd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#blog-writer"
         },
         {
@@ -260,7 +260,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a265dd26dd5566842b8a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#blog-writer"
         },
         {
@@ -268,7 +268,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-22127fc615c9d115ecc0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#blog-writer"
         }
       ],
@@ -737,7 +737,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ee1077d35a2e7cba0fed",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#brand-voice"
         },
         {
@@ -745,7 +745,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8323dd9d73d05e5e6e02",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#brand-voice"
         },
         {
@@ -753,7 +753,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fd871c5ff809f050ef13",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#brand-voice"
         },
         {
@@ -761,7 +761,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b98ad3f4dbb7d8e5ea6a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#brand-voice"
         },
         {
@@ -769,7 +769,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-35ccfcabe48ef388966c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#brand-voice"
         },
         {
@@ -777,7 +777,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd18fae1e05147172af2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#brand-voice"
         },
         {
@@ -785,7 +785,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1c15c2cc8d6a306c130d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#brand-voice"
         },
         {
@@ -793,7 +793,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3e8e0f593263bb5dfb3a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#brand-voice"
         }
       ],
@@ -1262,7 +1262,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-06f2fa1bffb80fde5a04",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-analytics"
         },
         {
@@ -1270,7 +1270,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-93102700cd39c0020b7c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-analytics"
         },
         {
@@ -1278,7 +1278,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-95ccd1842b6e79f58a4c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-analytics"
         },
         {
@@ -1286,7 +1286,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b43f41f5c46e1d11197",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-analytics"
         },
         {
@@ -1294,7 +1294,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4710bd05bab464ac5a41",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-analytics"
         },
         {
@@ -1302,7 +1302,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-284c849aae696a232080",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-analytics"
         },
         {
@@ -1310,7 +1310,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c8960546ba1cf047128e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-analytics"
         },
         {
@@ -1318,7 +1318,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-877b0cb7184dc999ba71",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-analytics"
         }
       ],
@@ -1773,7 +1773,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb5db3c6541061c3d2f2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#social-content"
         },
         {
@@ -1781,7 +1781,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-2805aad597534bdf06d8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#social-content"
         },
         {
@@ -1789,7 +1789,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1c0dc1ce683d8234140a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#social-content"
         },
         {
@@ -1797,7 +1797,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6e8f6a5d37fbedc3f587",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#social-content"
         },
         {
@@ -1805,7 +1805,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-988a68364d7e7566b1a1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#social-content"
         },
         {
@@ -1813,7 +1813,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8d4db4a2aea6005a78aa",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#social-content"
         },
         {
@@ -1821,7 +1821,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4d0f205d578573bfc0eb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#social-content"
         },
         {
@@ -1829,7 +1829,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a3cf74dc9e3e24818b43",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#social-content"
         }
       ],
@@ -2298,7 +2298,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-afaf1519523024138d55",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#video-script"
         },
         {
@@ -2306,7 +2306,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e00554d6510c695f13ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#video-script"
         },
         {
@@ -2314,7 +2314,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fbce7f5e8f884180a391",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#video-script"
         },
         {
@@ -2322,7 +2322,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4f86eea11776bc716f3b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#video-script"
         },
         {
@@ -2330,7 +2330,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7db7b8cb49fffb3a3303",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#video-script"
         },
         {
@@ -2338,7 +2338,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd8ff00ede92f9f58f30",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#video-script"
         },
         {
@@ -2346,7 +2346,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1edddccb2749bb74e4f8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#video-script"
         },
         {
@@ -2354,7 +2354,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d34028df42cb333905e3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#video-script"
         }
       ],
@@ -2824,7 +2824,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6df2289109cfe41fa2b3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#seo-optimizer"
         },
         {
@@ -2832,7 +2832,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ee61347063b025b2b03d",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#seo-optimizer"
         },
         {
@@ -2840,7 +2840,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0c8256ee20510c5edf82",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#seo-optimizer"
         },
         {
@@ -2848,7 +2848,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-1b73120b0abfeaefd56f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#seo-optimizer"
         },
         {
@@ -2856,7 +2856,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3434c84bcdaca238ef2a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#seo-optimizer"
         },
         {
@@ -2864,7 +2864,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f69e359405d1a2893a0c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#seo-optimizer"
         },
         {
@@ -2872,7 +2872,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ac19637a96e3ccbb17d3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#seo-optimizer"
         },
         {
@@ -2880,7 +2880,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bb1d94229ab8a47eddee",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#seo-optimizer"
         }
       ],
@@ -3343,7 +3343,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d5f8bb0853a53892b12f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#ad-copy"
         },
         {
@@ -3351,7 +3351,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e80974035d9bbc4c076a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#ad-copy"
         },
         {
@@ -3359,7 +3359,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-4ce144640c0d6b863738",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#ad-copy"
         },
         {
@@ -3367,7 +3367,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-43fec05b6ae65b1725ce",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#ad-copy"
         },
         {
@@ -3375,7 +3375,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-430bd67280037794502c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#ad-copy"
         },
         {
@@ -3383,7 +3383,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-d4bc6f35e5c5b0810948",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#ad-copy"
         },
         {
@@ -3391,7 +3391,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-306d1f4210157de6bb45",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#ad-copy"
         },
         {
@@ -3399,7 +3399,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b50a5b14d66249091942",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#ad-copy"
         }
       ],
@@ -3868,7 +3868,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b17634821492f59b1446",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#email-newsletter"
         },
         {
@@ -3876,7 +3876,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fb0b16d005fbdf926965",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#email-newsletter"
         },
         {
@@ -3884,7 +3884,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-fbed8c18449177406362",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#email-newsletter"
         },
         {
@@ -3892,7 +3892,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8ff3efffd21a6673da2c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#email-newsletter"
         },
         {
@@ -3900,7 +3900,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e1c5a3db26b968d378e0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#email-newsletter"
         },
         {
@@ -3908,7 +3908,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-efeb782844ad6ce856a8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#email-newsletter"
         },
         {
@@ -3916,7 +3916,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-09045235639a0a99ba0c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#email-newsletter"
         },
         {
@@ -3924,7 +3924,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-91d975cc2185c3820f04",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#email-newsletter"
         }
       ],
@@ -4389,7 +4389,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-18a028cbc5634704ce9c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#whitepaper-ebook"
         },
         {
@@ -4397,7 +4397,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ca2c49b115fc72f445e3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#whitepaper-ebook"
         },
         {
@@ -4405,7 +4405,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3b5f1a03021b2139c1ea",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#whitepaper-ebook"
         },
         {
@@ -4413,7 +4413,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b5346a39fc354d0f4a63",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#whitepaper-ebook"
         },
         {
@@ -4421,7 +4421,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-e38aea7a70a20d272f62",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#whitepaper-ebook"
         },
         {
@@ -4429,7 +4429,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0aee9f4f90302c2364f1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#whitepaper-ebook"
         },
         {
@@ -4437,7 +4437,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-52582e1415f64996cfd2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#whitepaper-ebook"
         },
         {
@@ -4445,7 +4445,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9719452ff3107d6c4bbb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#whitepaper-ebook"
         }
       ],
@@ -4908,7 +4908,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9dd1724d174169d50be1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#pr-press"
         },
         {
@@ -4916,7 +4916,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0cc3b8566b81f028fc98",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#pr-press"
         },
         {
@@ -4924,7 +4924,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7d0c168dab4ef6adeedd",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#pr-press"
         },
         {
@@ -4932,7 +4932,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a0d681bbc6c23f98b81a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#pr-press"
         },
         {
@@ -4940,7 +4940,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0a282fdb922d7c2adcf1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#pr-press"
         },
         {
@@ -4948,7 +4948,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-99aa079e9ae553675fc4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#pr-press"
         },
         {
@@ -4956,7 +4956,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b9a3f1196d7dd8249698",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#pr-press"
         },
         {
@@ -4964,7 +4964,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c166062b731313497cbf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#pr-press"
         }
       ],
@@ -5433,7 +5433,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-16db9c02e67bc18d2a00",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-calendar"
         },
         {
@@ -5441,7 +5441,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-0656a45e55519f9b1064",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-calendar"
         },
         {
@@ -5449,7 +5449,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-a8c42ac4cc770d07cf9c",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-calendar"
         },
         {
@@ -5457,7 +5457,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8e70d793f3c288b1ee2b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-calendar"
         },
         {
@@ -5465,7 +5465,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c8dacda3cdc2b42322ac",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-calendar"
         },
         {
@@ -5473,7 +5473,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c83218d8271554899cc1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-calendar"
         },
         {
@@ -5481,7 +5481,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-88a59140f335c25f7d66",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-calendar"
         },
         {
@@ -5489,7 +5489,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b66f22807104feef70cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#content-calendar"
         }
       ],
@@ -5951,7 +5951,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-70c4cd24e08de8379251",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#influencer-outreach"
         },
         {
@@ -5959,7 +5959,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5c339acdbded6e5b3d99",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#influencer-outreach"
         },
         {
@@ -5967,7 +5967,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f5d7a75081b27c43e5b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#influencer-outreach"
         },
         {
@@ -5975,7 +5975,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c42cdb6a4a68d0efcb7e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#influencer-outreach"
         },
         {
@@ -5983,7 +5983,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6f791dbb942d0272edb4",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#influencer-outreach"
         },
         {
@@ -5991,7 +5991,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7fe1ecbd210c974cca24",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#influencer-outreach"
         },
         {
@@ -5999,7 +5999,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-74f205be1a33c522715b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#influencer-outreach"
         },
         {
@@ -6007,7 +6007,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-7a390676a1b8c01c9e37",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#influencer-outreach"
         }
       ],
@@ -6471,7 +6471,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-263850fdd300f94aeea1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#product-description"
         },
         {
@@ -6479,7 +6479,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-dae9ab3d63e76129e914",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#product-description"
         },
         {
@@ -6487,7 +6487,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3d429216bf38829edfd8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#product-description"
         },
         {
@@ -6495,7 +6495,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5069b03f61bcbfa874c8",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#product-description"
         },
         {
@@ -6503,7 +6503,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f50effd011ef042c81f6",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#product-description"
         },
         {
@@ -6511,7 +6511,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-157eb5cc5cef69c84fcb",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#product-description"
         },
         {
@@ -6519,7 +6519,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3639afe32501cb99de90",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#product-description"
         },
         {
@@ -6527,7 +6527,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-116a46ae6d57dd47d8b2",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#product-description"
         }
       ],
@@ -6990,7 +6990,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-201d43f5e96a1f8231e1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#podcast-producer"
         },
         {
@@ -6998,7 +6998,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9d20e18bc398a020d2a9",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#podcast-producer"
         },
         {
@@ -7006,7 +7006,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-c1515db4f2ab00f29ece",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#podcast-producer"
         },
         {
@@ -7014,7 +7014,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-5d2f86f7db6535f04e95",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#podcast-producer"
         },
         {
@@ -7022,7 +7022,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-cadb26209992626eacf3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#podcast-producer"
         },
         {
@@ -7030,7 +7030,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-6b042632e00cf051f0db",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#podcast-producer"
         },
         {
@@ -7038,7 +7038,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ef0da775675967e665f1",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#podcast-producer"
         },
         {
@@ -7046,7 +7046,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-bd986fd2dd2f35662716",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#podcast-producer"
         }
       ],
@@ -7489,7 +7489,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-46961ad2df04fcc141da",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#visual-planner"
         },
         {
@@ -7497,7 +7497,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-996f11f9f07d90171ff3",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#visual-planner"
         },
         {
@@ -7505,7 +7505,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-98e3fc935b259de2e59f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#visual-planner"
         },
         {
@@ -7513,7 +7513,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-f58bda0bd4587a3ae1b7",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#visual-planner"
         },
         {
@@ -7521,7 +7521,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-06ce955462a8609ff09e",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#visual-planner"
         },
         {
@@ -7529,7 +7529,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-61a6a2c4069cb3f8c4d0",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#visual-planner"
         },
         {
@@ -7537,7 +7537,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-b0cc58cc21e752f37971",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#visual-planner"
         },
         {
@@ -7545,7 +7545,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-ab76e43ce2bba3521711",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#visual-planner"
         }
       ],
@@ -8004,7 +8004,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3a5a5bb0ca2253d18913",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#creative-writer"
         },
         {
@@ -8012,7 +8012,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-8a795b43a4cf843647cf",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#creative-writer"
         },
         {
@@ -8020,7 +8020,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-77146653ca2ac2608a8f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#creative-writer"
         },
         {
@@ -8028,7 +8028,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-28c903f588040dbbff4a",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#creative-writer"
         },
         {
@@ -8036,7 +8036,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-baaf64c348aed0f959cc",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#creative-writer"
         },
         {
@@ -8044,7 +8044,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-9846fa79c85901925d3f",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#creative-writer"
         },
         {
@@ -8052,7 +8052,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-3d4eb9fd103130c24446",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#creative-writer"
         },
         {
@@ -8060,7 +8060,7 @@
           "source": "App_bots/DreamContent.json",
           "evidence_level": "catalog_declared",
           "test_id": "capability-test-67c0cf68ded1b3d2153b",
-          "test_status": "reported_by_fleet_e2e",
+          "test_status": "not_yet_verified",
           "test_evidence": "website/data/bot-capability-tests/DreamContent.json#creative-writer"
         }
       ],

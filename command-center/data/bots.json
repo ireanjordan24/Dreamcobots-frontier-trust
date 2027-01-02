@@ -25008,7 +25008,7 @@
     "original-bots/systems/youtube-streaming-bot.md"
   ],
   "schema": "dreamco.command_center.bots.v1",
-  "source_sha256": "27b7f9f58028d06337e92f6b32ac398cec66f08dc1e63d910b267f3d457b0fc1",
+  "source_sha256": "055ea7d956a1216c8811612a84ffb5a3f59c37d3f29daf235f6345fac37174bb",
   "summary": {
     "preserved_original_bot_files": 21,
     "registered_bots": 1101
